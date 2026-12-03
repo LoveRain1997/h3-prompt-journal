@@ -4,9 +4,9 @@
 
 # 🎬 H3 Prompt Journal
 
-**MiniMax H3 视频/舞蹈提示词案例日记 —— 31 篇真实反推与实测，每篇附可直接粘贴的完整提示词。核心资产是[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)。**
+**MiniMax H3 视频/舞蹈提示词案例日记 —— 32 篇真实反推与实测，每篇附可直接粘贴的完整提示词。核心资产是[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)。**
 
-[![Cases](https://img.shields.io/badge/case_studies-31-blue)](./case-studies)
+[![Cases](https://img.shields.io/badge/case_studies-32-blue)](./case-studies)
 [![Library](https://img.shields.io/badge/🎯_首选入口-舞蹈动链_H3_库_518+_链-orange)](./case-studies/2026-10-dance-motion-chain-library/)
 [![Platform](https://img.shields.io/badge/model-MiniMax_H3-red)](https://github.com/MiniMax-AI/MiniMax-H3)
 [![Results](https://img.shields.io/badge/🎬_成片演示-X_文章页-1DA1F2)](https://x.com/LoveUolanda/articles)
@@ -86,7 +86,7 @@ case-studies/YYYY-MM-short-name/
 
 ## 🧭 案例导航
 
-> 先看核心资产 → **[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)**（518+ 条标准动作链，案例编舞的原料）；下面是按月份与主题展开的 31 篇案例。
+> 先看核心资产 → **[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)**（518+ 条标准动作链，案例编舞的原料）；下面是按月份与主题展开的 32 篇案例。
 
 ### 2026-08 · 基础篇：运镜、结构与多主体
 
@@ -137,6 +137,12 @@ case-studies/YYYY-MM-short-name/
 | — | [030 · Basketball Girl Cheer Dance MV (Four Independent Segments)](./case-studies/2026-11-basketball-girl-cheer-dance-mv-4-segment/) | 四段日系 K-pop 篮球应援舞 MV（50.04s · 150.50 BPM · 9:16）：Picture 1 全程全参考（金发短发不变）；歌词感知切 4 段零切词、每段自包含独立生成后期拼接，段间靠**局部特写开场匹配**（手掌/前臂/指尖）不靠模型续接；全程**虚空篮球 mime**——接球弧形空间/单手带动运球/五阶段投篮 follow-through，禁实体球特效球轨迹；全片折腕禁令；醉酒式物理运镜（贴鞋 25–35cm 起机、遮挡揭示、无角度标签）；附 ComfyUI 本地生成工作流（MiniMaxH3ReferenceToVideo + AddGuide 续接组）。🎬 [成片](./case-studies/2026-11-basketball-girl-cheer-dance-mv-4-segment/result-video.mp4) · 工作流上手文见 [docs](./docs/segmented-generation-guide.md) |
 | — | [031 · Fan Furen Indoor Guofeng Solo Dance (Nine Segments, Hero Director's Cut)](./case-studies/2026-11-fan-furen-indoor-guofeng-solo-dance-9-segment/) | 九段室内古风独舞 MV（86.592s · 105 BPM · 9:16 · 动作链与 Hero 导演版 Rev.1.1）：图 1 **人物与整个室内空间一起锁死**（明令禁止反打空间/墙面背后/画外结构，不重打光不改色温）；道具清零、空手舞蹈、歌词只做情绪不做道具清单、无歌词口型；每条动作按「预载支撑→发起→动力传递→峰值→惯性→制动→入口」七段式写；**四 Hero 技术族互不替代**——SEG03 点步翻身接探海 / SEG05 紫金冠式腾空腿弧 / SEG07 跪姿螺旋扫腿起身 / SEG09 斜向大跳落地终章延展；反旋转填充（禁无意义 360°、禁摄影机绕人代转）；SEG02–09 全部**局部特写开场**——前段末 0.3–0.5s 落一个身体局部、后段首帧该局部近景、0.9–1.25s 真实后退横移升降揭示，只做视觉匹配不做动作续接，Hero 前必恢复全身。🎬 [成片 360p](./case-studies/2026-11-fan-furen-indoor-guofeng-solo-dance-9-segment/result-video.mp4) |
 | <img src="case-studies/2026-11-action-motion-transfer-tutorial/picture-1-travelers-prayer-ribbons.png" width="160"> | [教程 · Action Motion Transfer（反推→切片→ComfyUI 出片）](./case-studies/2026-11-action-motion-transfer-tutorial/) | **双人动作迁移完整教程**：反推 skill 拆解白模舞参考 → 按乐句边界切 4 段（5.0/5.0/5.0/6.32s）→ ComfyUI 工作流传人物参考图与段片、设时长分辨率逐段生成 → 校验拼接。含参考分权规则、节点地图、上传/时间/分辨率逐项参数表、八项成片校验清单与翻车点；附可直接拖入的 `comfyui-workflow.json`、反推 skill 全文与本案例四段成品提示词。 |
+
+### 2026-12 · 时尚写真篇：单图双职务 / 微距流光 / 动作写真
+
+| 预览 | 案例 | 简介 |
+|:---:|---|---|
+| <img src="case-studies/2026-12-crystal-cave-fashion-editorial-three-segment/picture-1-crystal-cave-blue-white-fantasy-girl.png" width="160"> | [032 · Crystal Cave Fashion Editorial (Three Segments)](./case-studies/2026-12-crystal-cave-fashion-editorial-three-segment/) | 水晶洞窟蓝白幻想少女三段时尚写真 MV（44.664s · 9:16）：**一张参考图上传两次做双图分权**（图 1 锁脸/发饰/洞窟环境与暖琥珀色彩，图 2 锁全身比例/服装/赤脚/飘带）；SEG01 五组回眸写真吸附 169 BPM 乐句点，SEG02 眼→眨眼→颧骨→鼻尖→唇的完整流光微距接四组时装写真（流光只从原图暖琥珀/冷蓝白色彩关系提取），SEG03 十五秒十组时尚动作写真——完整受力链、低位腿线、侧身腰胯、背身回眸，**无音频参考、不虚构 BPM 或音乐切点**；写真段 settled pose + 微活性，动作段 initiation→peak→brake→release 两套语法分离。附生成前自检与剪辑纪律。 |
 
 ### 摄影机语言工具箱 · 双系统标准 ＋ 舞蹈动链 H3 库（★ 第一顺位）
 
