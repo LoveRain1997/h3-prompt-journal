@@ -13,14 +13,15 @@
 | 能力门控 | `analysis_status: COMPLETE(visual)`；`scope: visual+audio`；`audio_status: unavailable`（音轨存在，未核听歌词/曲种） |
 | 确认状态 | `interaction_status: waived`（批量归档授权；复述要点随 §1 交付） |
 | AIGC 总判定 | **3D 动漫渲染（MMD/UE 风格，非实拍真人）**；角色为建模二次元形象，场景为渲染雪景露台 |
+| 双人车道 | **B 呼应/交替为主**，牵手段转 **C 接触锁合**，收尾拥抱 **C**；无长段领舞—候场（A） |
 
 ### 1. 内容复述与叙事确认（minimax-h3-video-reverse）
 
 - **表达类型**：动作舞蹈 + 双人情感互动展示（混合，生日向纪念片段）。
-- **复述**：冬日雪后滨水露台上，两名二次元少女并肩站立——左侧浅蓝麻花辫女生穿米白针织开衫、浅蓝高领与格纹围巾；右侧深蓝短发贝雷帽女生穿灰色开衫、白毛衣与黑丝格裙。全片是一段慢节奏双人互动舞：先是各自面向镜头做指镜、头顶比心、托腮捂嘴等可爱手势，随后两人面对面牵手小步呼应，再并肩牵手缓步，最后手臂在头顶相接成拱，转身背对镜头相拥收尾。背景是水面、城市天际线与超高层塔楼，天空飘雪。目标保留：双人左右身份不互换、手势链的呼应关系、面对面→并肩→背身拥抱的队形弧线、结尾非对称/相拥收势。
+- **复述**：冬日雪后滨水露台上，两名二次元少女并肩而立——左侧浅蓝麻花辫女生穿米白针织开衫、浅蓝高领与格纹围巾；右侧深蓝短发贝雷帽女生穿灰色开衫、白毛衣与黑丝格裙。全片慢节奏双人互动舞：开场两人交替做指镜、头顶比心、托腮捂嘴等可爱手势；随后面对面牵手小步呼应，再并肩牵手缓步；最后手臂在头顶相接成拱，转身背对镜头相拥收尾。背景为水面、城市天际线与超高层塔楼，天空飘雪。目标保留：双人左右身份不互换、手势交替的先后关系、面对面→并肩→背身拥抱的队形弧线、结尾相拥收势。
 - **待确认点**：①对应角色 IP 名称（画面无字幕明示）②音轨是否为生日祝福向 BGM。
 - **用户答复**：未逐条回复（批量授权）。
-- **复述修订记录**：无。
+- **复述修订记录**：v2 车道复核后修订——开场非一人独舞一人候场，而是两人交替起手；中段牵手属接触锁合，非独立上身 routine。
 
 ### 2. 取证档案（video-to-h3-prompt）
 
@@ -28,8 +29,8 @@
 720×1280 竖屏 9:16，h264 + AAC，24.033s；容器时长=视觉时长，无旋转元数据，无变帧率迹象。
 
 #### 2.2 抽帧与判读记录
-- 1fps 总览 24 帧覆盖全片，建立「开场手势 → 手臂律动 → 面对面牵手 → 并肩行走 → 头顶合拱 → 背身拥抱」骨架；
-- 2fps 密帧 48 帧复核手势交替与牵手移步过渡；
+- 1fps 总览 24 帧建立「开场交替手势 → 交替挥臂 → 面对面牵手 → 并肩行走 → 近身互动 → 头顶合拱 → 背身拥抱」骨架；
+- 2fps 密帧 48 帧复核手势交替先后与牵手移步过渡；
 - 终核帧 1.0s（双人站姿+右侧 overhead heart）、23.2s（背身拥抱，浅蓝麻花辫过肩、双臂环腰背）；
 - 总览与密帧时间码一致，无帧漂移。
 
@@ -44,20 +45,25 @@
 - 结论：**3D 渲染动漫片**（非真人实拍，亦非 AI 视频生成）。
 - 证据：①人物为统一二次元建模比例，面部/发饰跨帧一致，无真人皮肤纹理与毛孔 ②针织面料、围巾毛球、裙摆格纹为材质渲染质感，雪粒为粒子层 ③露台木板、栏杆、水面倒影与天际线为静态渲染布景，光影柔和统一 ④无 morph 鬼影、纹理熔融、肢体断裂等 AI 生成伪影；动作连续平滑符合骨骼绑定动画特征。反证排查：未发现实拍噪点、自然皮肤高光与真实衣物褶皱随机性。
 
-### 3. 画面分析（逐段·按时间）
+### 3. 画面分析（逐段·按时间·含车道）
 
 - 色彩体系：冬日冷蓝主调（天空/水面 ≈#9ec6e8），米白 + 中灰服装双色对冲，格纹围巾黑白灰；地面暖橙反光（≈#d8a878）与冷蓝天光对冲；全片明度中高，飘雪点缀。右上角常驻水印「得神师傅 bilibili」。
-- 逐段表：
+- 双人车道时间轴（L=浅蓝辫 Subject 1，R=贝雷帽 Subject 2）：
 
-| 时间码 | 画面内容 | 构图/景别 | 色调/光线 | 质感/特效 |
-|---|---|---|---|---|
-| 00:00.0–00:03.5 | 开场：左女生近侧指镜；右侧双臂头顶相接比心；两人并肩靠近、托腮含笑 | 全身居中双人，平视固定 | 蓝天冷调 + 地面暖反光 | 飘雪粒子 |
-| 00:03.5–00:07.5 | 双人交替托腮/捂嘴闭眼；单双臂上举侧挥，重心左右转移 | 同构图 | 冷调 | 举手臂律动 |
-| 00:07.5–00:11.5 | 两人面对面，手部在胸前/面颊前呼应，随后双手相牵小步互移 | 双人面对面，全身 | 冷调 | 牵手移步 |
-| 00:11.5–00:15.5 | 牵手并肩，缓步侧移后站定；两人侧望彼此 | 并肩全身 | 冷调 | 行走律动 |
-| 00:15.5–00:19.5 | 并肩近身互动，手部轻触、侧头呼应 | 并肩双人 | 冷调 | 小动作呼应 |
-| 00:19.5–00:23.2 | 同侧手臂头顶相接成拱；转身背对镜头，双臂环腰背相拥 | 背身双人全景 | 冷调，结尾能量回落 | 拥抱收势 |
-| 00:23.2–00:24.0 | 拥抱定格至结束 | 背身近全景 | 冷调 | — |
+| 时间码 | 车道 | L（浅蓝辫·米白开衫） | R（贝雷帽·灰开衫） | 队形/朝向 | 光线/质感 |
+|---|---|---|---|---|---|
+| 00:00.0–00:01.0 | B 交替 | 前臂抬起、食指指向镜头，重心前脚，另一手回落 | 双肩打开，双臂上举头顶相接成心拱，立定 | 并排正面，L 略靠前 | 冷蓝 + 地面暖反光，飘雪 |
+| 00:01.0–00:03.0 | B 呼应 | 手收胸侧，侧头看 R，闭眼含笑 | 手收至胸前/脸侧，头微侧回应 | 并排→靠近 | 冷蓝 |
+| 00:03.0–00:05.0 | B 交替 | 一手抬至嘴前，另一手交叠胸前 | 双手合拢捂在嘴前，闭眼笑 | 面对面靠近 | 冷蓝 |
+| 00:05.0–00:07.0 | B 交替挥臂 | 单臂低抬跟随，重心左右转移，膝软屈 | 双臂上举侧挥展开，重心换到对侧脚 | 并排正面 | 冷蓝 |
+| 00:07.0–00:09.0 | B 呼应 | 手抬至脸侧，头转向 R | 手近颊，转肩向 L 回应 | 面对面 | 冷蓝 |
+| 00:09.0–00:12.0 | C 牵手 | 胸前伸手与 R 相牵，小步互移 | 牵住 L 手，小步靠近 | 面对面 | 冷蓝 |
+| 00:12.0–00:15.0 | C 牵持有互动 | 相牵的手在胸前轻抬，侧头 | 呼应抬手，身体微倾 | 面对面→并排过渡 | 冷蓝 |
+| 00:15.0–00:18.0 | C 牵手行走 | 牵手垂于身侧，缓步侧移，侧望 R | 牵手同行，步点跟随 | 并肩 | 冷蓝 |
+| 00:18.0–00:20.0 | B 近身互动 | 手抬向 R 肩胸侧，头靠近 | 侧身承接，手近 L 臂 | 并肩近身 | 冷蓝 |
+| 00:20.0–00:21.5 | B 合拱 | 同侧手臂上举与 R 头顶相接成拱，一腿后抬 | 同侧手臂上举合拱，重心立定 | 并排正面 | 冷蓝 |
+| 00:21.5–00:23.2 | C 拥抱收尾 | 转身背对镜头，双臂环 R 腰背，辫尾过肩 | 同步转身，双臂环 L 肩背腰侧 | 背身相拥 | 冷蓝，能量回落 |
+| 00:23.2–00:24.0 | C 定格 | 保持拥抱 | 保持拥抱 | 背身相拥 | — |
 
 ### 4. 运镜流程时间轴（相机状态机）
 
@@ -78,47 +84,53 @@
 | 并肩行走（14.4–17.1s） | 14.66S / 15.86H / 17.07S | <0.3s | 边缘踩拍（行走为连续律动，非重拍动作） |
 | 头顶合拱+拥抱（18.3–21.9s） | 18.26S / 19.46H / 20.67S / 21.86S | <0.3s | 收尾动作挂句尾强拍 ✓ |
 
-- 卡点结论：手臂主动作踩 2 拍强拍；行走段为 offbeat 连续律动；结尾拥抱落在 21.86s 句尾强拍后自然收势。
+- 卡点结论：手臂主动作踩 2 拍强拍；交替呼应段两人错半拍；行走段为 offbeat 连续律动；结尾拥抱落在 21.86s 句尾强拍后自然收势。
 
-### 6. 动作链（库格式 · D076-A 编号）
+### 6. 动作链（库格式 · D076-A 编号 · 分 Subject 车道）
 
-### D076-A1 指镜开场 + 头顶合心链(2拍|双人开场 pose)
-- 入态：两人并肩直立，双臂垂于体侧 → 出态：右侧双臂上举头顶、双手在头顶相接成心拱；左侧一手指向镜头
-- 分解：拍1 左侧女生前臂抬起、食指指向镜头方向，重心微移前脚；右侧女生双肩打开、双臂经体侧上举；拍2 右侧双手在头顶弯成心形轮廓，左侧收指回胸侧，两人肩颈放松含笑
-- H3:`side by side, the left girl points one finger toward the camera while the right girl raises both arms overhead and curves her hands into a heart arch above her head`
-- 来源：00:00.0–00:03.5s
+### D076-A1 指镜开场 + 头顶合心交替链(2拍|B 交替·双人开场 pose)
+- 入态：两人并肩直立，双臂垂于体侧 → 出态：R 双臂上举头顶成心拱；L 一指指向镜头后回落胸侧
+- 分解（L）：拍1 前臂抬起、食指指向镜头方向，重心微移前脚；拍2 收指回胸侧，侧头含笑。
+- 分解（R）：拍1 双肩打开、双臂经体侧上举；拍2 双手在头顶弯成心形轮廓，立定。
+- H3:`Subject 1 (left) raises one forearm and points a finger toward the camera with weight on the front foot, then draws the hand back to her chest and turns her head aside with a soft smile. Subject 2 (right) opens her shoulders and sweeps both arms overhead, curving her hands into a heart arch above her head, holding steady.`
+- 来源：00:00.0–00:01.0s
 
-### D076-A2 托腮捂嘴双人呼应链(2拍|互动手势·交替)
-- 入态：并肩直立 → 出态：双手抬至面颊/嘴前，闭眼含笑，待下一臂律动
-- 分解：两人先后（非同步）将双手抬到面颊或嘴前，掌心轻贴脸侧，腕部放松，头微侧、闭眼含笑；肩随重心左右轻移半拍，围巾毛球随动作小幅滞后摆动
-- H3:`taking turns, both girls raise their hands to their cheeks or mouth, palms resting softly beside the face, eyes closed with a smile, shoulders swaying lightly with the weight shift`
-- 来源：00:03.5–00:05.0s、00:07.5–00:09.0s（两次呼应）
+### D076-A2 托腮捂嘴双人呼应链(2拍|B 呼应·交替)
+- 入态：并肩直立 → 出态：两人双手抬至面颊/嘴前，闭眼含笑，待下一臂律动
+- 分解（L）：手抬至嘴前，另一手交叠胸前，头微侧、闭眼含笑；肩随重心左右轻移半拍。
+- 分解（R）：双手合拢捂在嘴前，闭眼笑，头向 L 微倾；围巾毛球随动作小幅滞后摆动。
+- H3:`Subject 1 rests one hand near her mouth with the other arm folded across her chest, head tilted aside, eyes closed in a smile. Subject 2 cups both hands over her mouth, eyes closed, leaning her head slightly toward Subject 1; scarf pom-poms lag softly behind the arm movement.`
+- 来源：00:01.0–00:05.0s
 
-### D076-A3 交替举臂侧挥律动链(2拍|双人手臂律动)
+### D076-A3 交替举臂侧挥律动链(2拍|B 交替)
 - 入态：手臂回落体侧 → 出态：单/双臂上举侧挥后回落，重心完成一次左右转移
-- 分解：一拍一臂（或双臂）经身前向上划弧举过头顶，掌心外翻向外展开，肘软、腕自然延伸；另一拍重心换到对侧脚，双膝随拍软屈，手臂回落；左右臂交替，头部跟随手臂方向微动
-- H3:`alternating arm waves, one arm at a time sweeping up overhead and opening outward with a soft elbow and relaxed wrist, weight shifting to the opposite foot with softly bent knees on the return`
-- 来源：00:05.0–00:07.5s、00:09.0–00:11.5s
+- 分解（R 先发起）：一拍一臂（或双臂）经身前向上划弧举过头顶，掌心外翻向外展开，肘软、腕自然延伸；另一拍重心换到对侧脚，双膝软屈，手臂回落。
+- 分解（L 错半拍跟随）：R 挥臂后半拍，L 单臂低抬跟随，重心同侧转移，膝随拍软屈；头部跟随手臂方向微动。
+- H3:`Subject 2 initiates: one arm at a time sweeps up overhead and opens outward with a soft elbow and relaxed wrist, then weight shifts to the opposite foot with softly bent knees on the return. Half a beat behind, Subject 1 follows with a lower single-arm lift, matching the same weight shift and knee softening, her head turning after the arm direction.`
+- 来源：00:05.0–00:07.0s、00:07.0–00:09.0s
 
-### D076-A4 面对面牵手移步 → 并肩牵手行走链(2–4拍|双人走位)
+### D076-A4 面对面牵手移步 → 并肩牵手行走链(2–4拍|C 接触锁合·牵手)
 - 入态：面对面站立，双手在胸前相牵 → 出态：并肩牵手缓步站定，侧望彼此
-- 分解：先面对面，两人双手在胸前相握，小步互移靠近，手臂保持牵拉；随后其中一人侧转，两人转为并肩，相牵的手垂在身侧，缓步侧移几步后站定，头部侧望对方；脚步为小碎步，无大跳
-- H3:`facing each other, clasping hands at chest height and taking small steps toward one another, then turning side by side, hands held low at their sides, walking a few slow steps before settling and glancing at each other`
-- 来源：00:07.5–00:15.5s
+- 分解（共享接触）：两人双手在胸前相握，手臂保持牵拉；先面对面小步互移靠近，随后其中一人侧转，两人转为并肩，相牵的手垂在身侧，缓步侧移几步后站定。
+- 分解（L）：伸手牵住 R，小步靠近后随 R 转向并肩，行走时侧头望 R。
+- 分解（R）：牵住 L 手承接靠近，转身领出并肩方向，步点与 L 对齐。
+- H3:`Locked in clasped hands: Subject 1 reaches out and takes Subject 2's hands at chest height; the two take small steps toward each other while holding the clasp, then turn side by side, hands held low at their sides, walking a few slow steps before settling; Subject 1 glances sideways at Subject 2, Subject 2 leads the turn into the shared side-by-side line.`
+- 来源：00:09.0–00:18.0s
 
-### D076-A5 头顶合拱 → 背身拥抱收尾链(2拍|双人收势)
+### D076-A5 头顶合拱 → 背身拥抱收尾链(2拍|C 拥抱收尾)
 - 入态：并肩近身站立 → 出态：背对镜头相拥，双臂环住对方腰背，定格
-- 分解：拍1 两人同侧手臂抬起在头顶相接成拱形，身体靠近；拍2 同步转身（背对镜头），双臂分别环上对方肩背与腰侧，收拢相拥，自由肩放松，浅蓝麻花辫从肩后露出，保持拥抱定格至结束
-- H3:`raising matching arms overhead to meet in an arch, then turning together so their backs face the camera, wrapping both arms around each other's back and waist, settling into a held embrace`
-- 来源：00:19.5–00:24.0s
+- 分解（L）：同侧手臂抬起在头顶与 R 相接成拱，一腿后抬；随后转身背对镜头，双臂环上 R 腰背，麻花辫从肩后露出，保持拥抱定格。
+- 分解（R）：同侧手臂抬起合拱，重心立定；同步转身，双臂分别环上 L 肩背与腰侧，收拢相拥，自由肩放松。
+- H3:`Both raise their matching arms overhead to meet in an arch; Subject 1 lifts one leg back, Subject 2 holds her weight steady. They turn together so their backs face the camera: Subject 1 wraps both arms around Subject 2's back and waist, her braid hanging over the shoulder; Subject 2 wraps an arm over Subject 1's shoulder and back and one around her waist. The embrace holds to the final frame.`
+- 来源：00:18.0–00:24.0s
 
 ### 7. 状态表（连续性守护）
 
 | 实体 | 状态链 |
 |---|---|
-| 左女生（浅蓝辫） | 米白开衫/浅蓝高领/蓝白格纹围巾/浅格裙/白丝 全片无换装；发型辫尾黑绳扎束 |
-| 右女生（深蓝短发贝雷帽） | 灰开衫/白毛衣/深格纹围巾双毛球/白灰格裙/黑丝/黑靴 全片无换装；贝雷帽白色缎带常驻 |
-| 队形 | 并肩(0–7.5s) → 面对面(7.5–11.5s) → 并肩牵手(11.5–19.5s) → 背身相拥(19.5–24.0s) |
+| Subject 1（浅蓝辫） | 米白开衫/浅蓝高领/蓝白格纹围巾/浅格裙/白丝 全片无换装；发型辫尾黑绳扎束 |
+| Subject 2（深蓝短发贝雷帽） | 灰开衫/白毛衣/深格纹围巾双毛球/白灰格裙/黑丝/黑靴 全片无换装；贝雷帽白色缎带常驻 |
+| 队形 | 并肩(0–3s) → 面对面靠近(3–9s) → 面对面牵手(9–12s) → 并肩牵手(12–18s) → 并肩近身(18–20s) → 背身相拥(20–24.0s) |
 | 环境 | 雪景露台/水面/天际线全程不变；飘雪粒子持续 |
 | 道具 | 无手持道具；围巾毛球、发夹为静态佩戴物 |
 
@@ -132,24 +144,40 @@
 ```text
 subject_definitions:
 
-<Subject 1>: The LEFT girl in <Picture 1> — light-blue side braid with a dark hair clip, cream knit cardigan over a light-blue turtleneck, blue-and-white plaid scarf with a pom-pom, light plaid skirt, white tights. Preserve her exact chibi/anime identity, face, hairstyle and outfit.
+<Subject 1>:
+The LEFT girl in <Picture 1> — light-blue side braid with a dark hair clip, cream knit cardigan over a light-blue turtleneck, blue-and-white plaid scarf with a pom-pom, light plaid skirt, white tights. Preserve her exact chibi/anime identity, face, hairstyle and outfit.
 
-<Subject 2>: The RIGHT girl in <Picture 1> — dark-blue short hair under a dark beret with a white ribbon, grey knit cardigan over a white sweater, dark plaid scarf with white pom-poms, grey-white plaid skirt, black tights, black boots. Preserve her exact identity, face, hairstyle and outfit.
+<Subject 2>:
+The RIGHT girl in <Picture 1> — dark-blue short hair under a dark beret with a white ribbon, grey knit cardigan over a white sweater, dark plaid scarf with white pom-poms, grey-white plaid skirt, black tights, black boots. Preserve her exact identity, face, hairstyle and outfit.
 
 integrated_multimodal_description:
 
-REFERENCE AUTHORITY: <Picture 1> locks both characters' identity, appearance, outfits and the complete snowy waterfront terrace environment (wooden railing and bench, water, city skyline, supertall tower, blue sky, falling snow). <Video 1> supplies only the choreography, timing, two-person formations and the fixed camera behavior; its character models and any background are not copied.
+REFERENCE AUTHORITY:
+<Picture 1> locks both characters' identity, appearance, outfits and the complete snowy waterfront terrace environment (wooden railing and bench, water, city skyline, supertall tower, blue sky, falling snow). <Video 1> supplies only the choreography, timing, two-person formations and the fixed camera behavior; its character models and any background are not copied.
+
+CHARACTER MAPPING:
+Subject 1 stays the left braided girl, Subject 2 stays the right beret girl. Identity never swaps, including during face-to-face turns and overlap.
 
 CHOREOGRAPHY — SOURCE TIMING 00:00–00:12.0:
-[00:00.0-00:03.5] The two stand side by side. The left girl raises one hand and points a finger toward the camera. The right girl opens her shoulders and sweeps both arms overhead, curving her hands into a heart arch above her head; both smile softly.
-[00:03.5-00:05.0] Taking turns, they raise their hands to cheek or mouth, palms resting softly beside the face, eyes closed with a gentle smile, shoulders swaying lightly.
-[00:05.0-00:07.5] Alternating arm waves: one arm sweeps up overhead and opens outward with a soft elbow and relaxed wrist, weight shifting to the opposite foot with softly bent knees on the return; the other arm follows on the next beat.
-[00:07.5-00:11.5] They turn to face each other, clasp hands at chest height, and take small steps toward one another in a responding gesture, hands near their cheeks between them.
-[00:11.5-00:12.0] They begin to turn side by side, hands held low, continuing into the next segment.
 
-CAMERA: Fixed full-body two-shot at eye level, tripod-locked, no zoom, no pan, no orbit; both characters remain fully visible including feet. Environment stays exactly as <Picture 1>.
+[00:00.0-00:01.0] Alternating opening. Subject 1 raises one forearm and points a finger toward the camera, weight on the front foot, then draws the hand back to her chest. Subject 2 opens her shoulders and sweeps both arms overhead, curving her hands into a heart arch above her head, holding steady.
+[00:01.0-00:03.0] Responsive exchange. Subject 1 draws her hand to her chest and turns her head toward Subject 2, eyes closed with a soft smile. Subject 2 brings her hands near her own chest/face and tilts her head in reply.
+[00:03.0-00:05.0] Alternating face gestures. Subject 1 rests one hand near her mouth, the other arm folded across her chest, head tilted aside. Subject 2 cups both hands over her mouth, eyes closed in a smile, leaning slightly toward Subject 1.
+[00:05.0-00:07.0] Alternating arm waves, Subject 2 leads half a beat first: she sweeps an arm up overhead and opens outward with a soft elbow and relaxed wrist, weight shifting to the opposite foot with bent knees; half a beat behind, Subject 1 follows with a lower single-arm lift and matching weight shift, her head turning after the arm.
+[00:07.0-00:09.0] Face-to-face response. Subject 1 raises a hand to her cheek and turns her torso toward Subject 2; Subject 2 answers with a hand near her cheek and a shoulder turn toward Subject 1.
+[00:09.0-00:12.0] Clasped hands, approach: Subject 1 reaches out and takes Subject 2's hands at chest height; the two take small steps toward each other while holding the clasp, remaining face to face.
 
-CONTINUITY: No duplicate limbs, no face swap between the two girls, no outfit transfer, no extra people, no props added. The left/right identity stays attached to its performer through every turn and overlap.
+MOVEMENT QUALITY:
+Fluid, playful, elegant. Movements originate from shoulders, flow through elbows and wrists, finish with naturally relaxed hands. Scarf pom-poms lag softly behind arm movement.
+
+CAMERA:
+Fixed full-body two-shot at eye level, tripod-locked, no zoom, no pan, no orbit; both characters remain fully visible including feet. Environment stays exactly as <Picture 1>.
+
+DUET GUARDRAIL:
+Do not force the two into mirrored synchronized unison; preserve the call-and-response offsets and who leads each gesture. No extra dancer, no duplicated limbs, no face swap, no costume transfer.
+
+SEGMENT ENDING:
+End holding clasped hands face to face, mid small step, flowing into the next segment.
 ```
 
 **SEG02（00:12.0–00:24.03）**
@@ -157,23 +185,36 @@ CONTINUITY: No duplicate limbs, no face swap between the two girls, no outfit tr
 ```text
 subject_definitions:
 
-<Subject 1>: The LEFT girl in <Picture 1> — light-blue side braid, cream cardigan, light-blue turtleneck, blue-white plaid scarf, light plaid skirt, white tights. Exact identity and outfit lock.
+<Subject 1>:
+The LEFT braided girl in <Picture 1> — light-blue side braid, cream cardigan, light-blue turtleneck, blue-white plaid scarf, light plaid skirt, white tights. Exact identity and outfit lock.
 
-<Subject 2>: The RIGHT girl in <Picture 1> — dark-blue short hair, dark beret, grey cardigan, white sweater, dark plaid scarf, grey-white plaid skirt, black tights, black boots. Exact identity and outfit lock.
+<Subject 2>:
+The RIGHT beret girl in <Picture 1> — dark-blue short hair, dark beret, grey cardigan, white sweater, dark plaid scarf, grey-white plaid skirt, black tights, black boots. Exact identity and outfit lock.
 
 integrated_multimodal_description:
 
-REFERENCE AUTHORITY: <Picture 1> locks character identity, appearance, outfits and the snowy waterfront terrace; <Video 1> supplies choreography, formations and fixed camera only.
+REFERENCE AUTHORITY:
+<Picture 1> locks character identity, appearance, outfits and the snowy waterfront terrace; <Video 1> supplies choreography, formations and fixed camera only.
+
+CHARACTER MAPPING:
+Subject 1 remains the braided girl, Subject 2 remains the beret girl; no identity swap through the turn and back-view embrace.
 
 CHOREOGRAPHY — SOURCE TIMING 00:12.0–00:24.03:
-[00:12.0-00:15.5] Facing sideways side by side, the two hold hands low at their sides and take a few slow small steps, settling into a standing position while glancing at each other.
-[00:15.5-00:19.5] Close side-by-side interaction: light hand touches, head turns toward each other, small responsive gestures, weight shifting gently between the feet.
-[00:19.5-00:21.9] They raise their matching arms overhead to meet in an arch, drawing close together.
-[00:21.9-00:24.03] They turn together so their backs face the camera, wrap both arms around each other's back and waist, and hold the embrace as the segment ends; the light-blue braid hangs over the shoulder.
 
-CAMERA: Same fixed full-body two-shot, eye level, locked off; no camera movement; environment unchanged.
+[00:12.0-00:15.0] From clasped hands, the held hands lift lightly between their chests; Subject 1 turns her head sideways, Subject 2 raises a hand in reply with a slight torso lean, turning together toward a side-by-side line.
+[00:15.0-00:18.0] Side-by-side walk while holding hands low at their sides; both take slow small side steps, Subject 1 glancing sideways at Subject 2, Subject 2 matching the step pace.
+[00:18.0-00:20.0] Close side-by-side interaction: Subject 1 raises a hand toward Subject 2's shoulder/chest and leans her head close; Subject 2 turns sideways to receive, her hand near Subject 1's arm.
+[00:20.0-00:21.5] Both raise their matching arms overhead to meet in an arch; Subject 1 lifts one leg back, Subject 2 holds her weight steady.
+[00:21.5-00:24.03] They turn together so their backs face the camera. Subject 1 wraps both arms around Subject 2's back and waist, braid hanging over the shoulder; Subject 2 wraps an arm over Subject 1's shoulder/back and one around her waist. The embrace holds to the final frame.
 
-ENDING: Hold the back-to-camera embrace naturally, both faces turned toward each other inside the hug; no freeze-frame jump, no extra gesture. Preserve the two distinct left/right identities to the final frame.
+CAMERA:
+Same fixed full-body two-shot, eye level, locked off; no camera movement; environment unchanged.
+
+DUET GUARDRAIL:
+Keep the clasped-hand contact as one shared hold; do not invent independent torso routines for either girl inside the embrace. Preserve the original back-view closed embrace; do not resolve it into a shared front-facing generic pose. No extra people, no duplicated or fused limbs.
+
+ENDING:
+Hold the back-to-camera embrace naturally; both faces turned toward each other inside the hug; no freeze-frame jump, no extra gesture. Preserve the two distinct left/right identities to the final frame.
 ```
 
 ### 9. 声音结论与原声交接
@@ -186,6 +227,7 @@ route_maps:
 sync_risks:
   - BPM ≈100 为 onset 中置信估计，复刻时以动作时间码为准，不强行写死节拍数
   - 口型未核听，不写 lip-sync；生日祝福类台词是否存在待听音确认
+  - 交替呼应段两人错半拍，分段提示词已按 Subject 分块，生成后需核对谁先动
 ```
 
 ### 10. 推测项与缺口清单
@@ -202,4 +244,4 @@ sync_risks:
 - 动链：D076-A1 – D076-A5（已入本档案动作索引；旧 K 号体系不再新拆）
 - 片编号：片 v122
 - 报告文件：`reports/D076_席德生日双人冬日 terrace 舞.md`
-- 索引行：`v122 | 席德生日双人冬日 terrace 舞 | 24.03s | 3D 渲染·双人互动舞 | D076-A1–A5 | reports/D076`
+- 索引行：`v122 | 席德生日双人冬日 terrace 舞 | 24.03s | 3D 渲染·双人交替/牵手舞 | D076-A1–A5 | reports/D076`

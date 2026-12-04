@@ -5,7 +5,7 @@
 > - 参考动作视频：[`reference-motion-white-model.mp4`](./reference-motion-white-model.mp4)（原片 `天下第一好-白模动作参考素材.mp4`，1920×1080 · 30fps · 21.30s）
 > - 人物/环境参考图：[`picture-1-travelers-prayer-ribbons.png`](./picture-1-travelers-prayer-ribbons.png)（原图 `红黄祈愿带前的欢乐旅人.png`，1528×1029 · Q 版双人）
 > - 工作流接线对照：[`screenshot-20261127-001327.png`](./screenshot-20261127-001327.png)（ComfyUI 画布截图）
-> - 配套文件：[`comfyui-workflow.json`](./comfyui-workflow.json)（本教程复制的工作流）· [`reference-skill-reconstruction.md`](./reference-skill-reconstruction.md)（反推 skill 全文）· [`example-reverse-output.md`](./example-reverse-output.md)（本案例反推成品提示词）
+> - 配套文件：[`comfyui-workflow.json`](./comfyui-workflow.json)（本教程复制的工作流）· [`reference-skill-reconstruction.md`](./reference-skill-reconstruction.md)（反推 skill 全文，v1.1.0 双人车道分级版）· [`reference-skill-reconstruction-v1.0.0.md`](./reference-skill-reconstruction-v1.0.0.md)（v1.0.0 基线存档）· [`example-reverse-output.md`](./example-reverse-output.md)（本案例反推成品提示词）
 
 ---
 
@@ -57,6 +57,7 @@
 3. **参考分权**：按上表把 Picture / Video / Audio 的权限写死；白模、棚景、古装只是动作参考。
 4. **身份映射稳定**：左转左、右转右，转身、重叠、换位途中身份不互换；人数多于参考可识别人数时，明确标注未决映射，不硬凑。
 5. **H3 原生语法**：引用标签用尖括号加空格写法——`<Picture 1>`、`<Video 1>`、`<Audio 1>`、`<Subject 1>`，不写 `Picture1` / `Video1`。
+6. **双人车道分级（v1.1.0）**：动笔前把每乐句归入 A 领舞—候场 / B 呼应交替 / C 接触锁合；A/B 车道按 Subject 分块写动作，候场方要有可见待机姿态与入场时间码；异步段带反假同步护栏，不强行镜像齐舞、不提前入场、保留不对称收尾。
 
 ### 3.2 反推产出物
 

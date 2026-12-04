@@ -1,7 +1,7 @@
 ---
 name: h3-dance-video-reconstruction
-version: 1.0.0
-description: Reverse-engineer dance and performance videos into faithful, character-aware, timestamped H3 prompts with explicit reference authority, movement mechanics, camera behavior, and segment continuity.
+version: 1.1.0
+description: Reverse-engineer dance and performance videos into faithful, character-aware, timestamped H3 prompts with explicit reference authority, movement mechanics, camera behavior, and segment continuity. v1.1.0 adds duet lane classification (lead-wait / call-response / contact-locked), idle-posture choreography, per-subject prompt blocks, and anti-false-sync guards.
 ---
 
 # H3 Dance Video Reconstruction Skill
@@ -79,6 +79,20 @@ Do not write `Picture1`, `Video1`, `Audio1`, or `Subject1` as substitutes for th
 
 When the task needs character binding, use `subject_definitions` and `integrated_multimodal_description`. Keep the prompt complete rather than returning isolated patches or fragments.
 
+### 3.6 Duet lane classification (gate before writing)
+
+For any video with two or more performers, classify every phrase into one **lane mode** before writing the breakdown. The mode decides how granular the per-performer record and prompt blocks must be.
+
+| Lane mode | Source relationship | Required record granularity |
+|---|---|---|
+| **A — Lead / wait** | One performer leads while the partner waits, watches, prepares, or enters late; delayed entry, solo opening | Full per-subject lanes. The waiting performer gets an explicit idle state (§4.4) and a bounded entry timestamp. Prompt choreography splits into separate Subject blocks. |
+| **B — Call-and-response / alternating / async** | Two performers alternate gestures, answer each other, offset by a fraction of a beat, or perform parallel-but-non-identical movement | Full per-subject lanes. Record who initiates each beat, the offset, and the response direction. Do not collapse the alternation into unison. |
+| **C — Contact-locked / partnered** | Bodies are held in contact (embrace, clasped hold, partnered lift); the shared torso/contact structure acts as one coupled unit | Shared contact structure described once; only the free limbs (free leg, free arm, head/gaze) are tracked per performer per beat. Do not invent an independent torso routine for either partner inside the hold. |
+
+Relational tags that ride on top of the mode: **unison**, **mirrored** (only when actually mirrored), **opposing/counterbalance**, **formation change** (approach/retreat/cross/separate), **asymmetric ending**. Record the facing direction per phrase; do not assume both performers share one facing.
+
+Mode may change across phrases (e.g. A opening → B response → C embrace → B closing). Re-classify at each transition; do not carry one mode through the whole video by default.
+
 ## 4. Input inspection workflow
 
 ### Step 1 — Establish the media facts
@@ -131,9 +145,18 @@ For each performer, track:
 
 Do not let the more active performer erase the less active performer's actions. A performer who waits, watches, prepares, or joins late is still part of the choreography.
 
+#### 4.4 Idle state choreography (lane A mandatory; apply wherever a performer is inactive)
+
+A waiting performer is not an empty slot. Its inactive state is choreography and must be recorded at evidence level:
+
+- **Observable idle posture**: where the arms rest (folded across chest, hands at sides, one hand near face), stance and weight distribution, head/gaze direction toward the partner or camera, visible breath or subtle weight shift.
+- **Bounded stillness window**: record the entry timestamp of the inactive state, the release/join-in timestamp, and the first movement pathway on entry (unfold → extend → raise through a named arc).
+- **Idle ≠ frozen statue**: if footage shows a subtle sway, weight shift, or gaze follow, record it. If the performer is genuinely rigid and still, say so rather than adding motion.
+- **No invented waiting routine**: do not assign gestures, steps, or expressions the footage does not support; mark the unsupported parts as N/A.
+
 ### Step 5 — Identify duet structure
 
-Explicitly classify the relationship at each point:
+Explicitly classify the relationship at each point (see §3.6 lane modes and relational tags):
 
 - Solo lead with partner waiting or observing.
 - Delayed entry or response.
@@ -142,6 +165,7 @@ Explicitly classify the relationship at each point:
 - Parallel but non-identical movement.
 - Mirrored movement, only when actually mirrored.
 - Opposing movement or counterbalance.
+- Contact-locked embrace/hold; free-limb ownership per beat.
 - Formation change, approach, retreat, crossing, or separation.
 - Asymmetric final gesture or pose.
 
@@ -223,6 +247,20 @@ When the destination characters are chibi or use a different body style:
 - Do not enlarge the head further or alter the character design unless asked.
 - Clothing may respond naturally to movement, but must not be redesigned or replaced unless the user requests it.
 
+### 5.5 Per-subject prompt blocks and anti-false-sync guards
+
+When writing the English H3 choreography (see §7.1):
+
+- **Split by Subject by default.** Lane A and Lane B phrases describe `<Subject 1>` and `<Subject 2>` in their own separate sentence blocks or labeled lanes. Merged “both characters …” sentences are reserved for Lane C shared-contact moments and genuine unison phrases.
+- **Role in the segment brief.** The Chinese segment title/core line states each performer's role: lead / observer / delayed entrant / responder / contact partner / free-leg carrier.
+- **Entry explicit.** A delayed entrant's idle state, release timestamp, and first pathway are written in the prompt, not left for the model to fill.
+- **Anti-false-sync guardrail** (include in the prompt wherever the source is async, alternating, or asymmetric):
+  - do not force the two performers into mirrored or synchronized unison;
+  - preserve delays, call-and-response offsets, and the original response direction;
+  - a waiting performer must not begin dancing before the source entry beat;
+  - preserve the original asymmetric ending; do not resolve it into a shared generic pose.
+- **Identity lane binding** is repeated at crossings, occlusions, back views, and low positions, not only in the opening definitions.
+
 ## 6. Segment design rules
 
 ### 6.1 Duration and boundaries
@@ -292,10 +330,13 @@ APPEARANCE AND ENVIRONMENT LOCK:
 [Specify exactly what stays from the image reference and what must not be inherited from the motion video.]
 
 CHOREOGRAPHY — SOURCE TIMING [START–END]:
-[Timestamped, performer-specific action chain with mechanics and duet relationship.]
+[Per-subject action lanes with mechanics and duet relationship; lane mode stated.]
 
 CAMERA:
 [Only source-supported framing, camera placement, and movement.]
+
+DUET GUARDRAIL:
+[Async/delay/asymmetry preservation; no forced unison or early entry; identity binding repeats here.]
 
 SEGMENT ENDING / TRANSITION:
 [Concrete ending state and handoff to the next segment, if applicable.]
@@ -344,7 +385,7 @@ State:
 - Source video identity (use the supplied filename when available).
 - Verified duration.
 - Number of performers.
-- The overall choreography structure in one or two sentences.
+- The overall choreography structure and duet lane arc in one or two sentences.
 
 Do not use generic praise or unsupported evaluation.
 
@@ -352,15 +393,17 @@ Do not use generic praise or unsupported evaluation.
 
 Provide a compact table with these columns:
 
-| Source time | Left performer | Right performer | Duet / formation / facing | Camera |
-|---|---|---|---|---|
+| Source time | Lane mode | Left performer | Right performer | Duet / formation / facing | Camera |
+|---|---|---|---|---|---|
 
 Rules:
 
 - Every row must describe a distinct action phrase or meaningful transition.
 - Keep the left and right performers separate.
-- Include waiting, delayed entry, response, synchronization, and asymmetry where present.
+- State the lane mode (A lead-wait / B call-response / C contact-locked) for the row; mark relational tags (unison, mirror, opposing, asymmetric).
+- Include waiting, delayed entry, response, synchronization, and asymmetry where present. Record the idle state and entry timestamp in lane A rows.
 - Include facing direction and spatial changes where relevant.
+- In lane C, describe the shared contact once and list only free-limb ownership per performer.
 - Include camera information only if observed; otherwise write “fixed” only when the source visibly confirms it, or omit the camera detail.
 - Use timestamp precision appropriate to the inspection. Do not imply frame-perfect accuracy from coarse sampling.
 
@@ -369,12 +412,13 @@ Rules:
 For each segment, provide:
 
 1. Segment number and exact source-time range.
-2. A short Chinese title that describes its actual choreography function.
+2. A short Chinese title that describes its actual choreography function and each performer's role.
 3. The complete English H3 prompt in a separate fenced code block.
 4. Explicit character identity mapping and reference authority.
-5. Performer-specific action mechanics and timing.
+5. Performer-specific action mechanics and timing, in separate Subject lanes where the mode requires.
 6. Camera and environment constraints.
-7. A concrete segment ending/transition.
+7. The duet guardrail relevant to the source (delay/offset/asymmetry preservation).
+8. A concrete segment ending/transition.
 
 Do not provide only a summary, action list, or one master prompt when the user asked for segmented prompts.
 
@@ -386,6 +430,7 @@ End with only the most consequential risks or continuity requirements, such as:
 - A required back-facing or front-facing transition.
 - A crossing that must not swap identities.
 - A distinctive asymmetric final pose.
+- A contact-locked hold where a free limb must keep the correct owner.
 
 Do not repeat the entire analysis in the notes.
 
@@ -401,6 +446,8 @@ Check every item before finalizing:
 
 ### Performer fidelity
 - [ ] Each performer has an independent action description.
+- [ ] The duet lane mode (A/B/C) is classified per phrase and matches the source relationship.
+- [ ] Every waiting/observer performer has an observable idle state recorded, with a bounded entry timestamp.
 - [ ] Delayed entries and moments of waiting are preserved.
 - [ ] Synchronization is used only where the source is synchronized.
 - [ ] Asymmetric actions and the original ending are preserved.
@@ -416,9 +463,11 @@ Check every item before finalizing:
 - [ ] Native tags use angle brackets and spaces: `<Picture 1>`, `<Video 1>`, `<Audio 1>`, `<Subject 1>`.
 - [ ] Every segment is no longer than 15 seconds.
 - [ ] Every segment prompt is complete and independently usable.
+- [ ] Choreography splits into Subject lanes except genuine unison and lane C contact moments.
 - [ ] Each segment has an explicit opening action and ending state.
 - [ ] Segment continuity does not rely on an impossible exact pose handoff.
 - [ ] Character appearance and background locks are explicit and do not conflict with motion-reference instructions.
+- [ ] The anti-false-sync guardrail is present where the source is async, alternating, or asymmetric.
 - [ ] English H3 prompt blocks are complete; no patch-only fragments.
 
 If any item cannot be verified, do not pretend that it has passed. State the limitation briefly and write only what the evidence supports.
@@ -430,7 +479,8 @@ Do not produce these common low-quality outputs:
 - **Generic dance prose:** repeated use of “elegant,” “energetic,” “flowing,” or “playful” without physical action detail.
 - **Merged performers:** describing a duet as one combined body instead of tracking each performer separately.
 - **False synchronization:** making both performers do the same thing because they are dancing together.
-- **Lost negative space:** omitting a performer who is waiting, watching, or preparing to enter.
+- **Lost negative space:** omitting a performer who is waiting, watching, or preparing to enter; leaving its lane row blank.
+- **Invented idle routine:** filling an observer's empty slot with gestures the footage does not show.
 - **Timeline flattening:** describing a 20-second video as one undifferentiated routine.
 - **Invented choreography:** adding spins, jumps, poses, travel, or gestures to make the prompt appear richer.
 - **Reference leakage:** copying the motion video's mannequin, clothing, studio, or background when those are not the desired output.
@@ -439,6 +489,7 @@ Do not produce these common low-quality outputs:
 - **Continuity by slogan:** writing only “continue from the previous segment” without specifying the opening action.
 - **Incomplete prompt delivery:** giving a master prompt or fragments instead of every requested standalone segment.
 - **Overconfident precision:** presenting approximate visual timestamps as frame-perfect measurements.
+- **Contact-locked over-split:** writing two independent torso routines inside an embrace/hold where the source couples the bodies; the free limbs still belong to their owners.
 
 ## 11. Recommended response skeleton
 
@@ -446,18 +497,18 @@ Use this order and keep the wording direct:
 
 ```markdown
 已检查《[filename]》，视频时长约 [duration]，共有 [performer count] 位表演者。
-[One or two sentences describing the actual choreography arc.]
+[One or two sentences describing the actual choreography arc and lane modes.]
 
 ## 一、舞蹈动作拆解
-[Timestamped left/right/relationship/camera table]
+[Timestamped lane-mode / left / right / relationship / camera table]
 
 ## 二、H3 分段提示词
 [Reference authority and character mapping]
 
-### SEG01｜[start–end]｜[actual phrase title]
+### SEG01｜[start–end]｜[actual phrase title · roles]
 [Complete standalone English H3 prompt]
 
-### SEG02｜[start–end]｜[actual phrase title]
+### SEG02｜[start–end]｜[actual phrase title · roles]
 [Complete standalone English H3 prompt]
 
 [Continue until the full source timeline is covered.]
@@ -467,3 +518,8 @@ Use this order and keep the wording direct:
 ```
 
 If the user asks for only the skill, do not execute a new video analysis. If the user asks for an edit to one segment, preserve all unaffected segment content and return the complete revised segment rather than rewriting the entire work unnecessarily.
+
+## Changelog
+
+- **v1.1.0** — Added §3.6 duet lane classification (A lead-wait / B call-response / C contact-locked) as a pre-writing gate; §4.4 idle state choreography with bounded stillness window and entry pathway; §5.5 per-subject prompt blocks, segment role brief, entry explicitness, and anti-false-sync guardrail; §8B table gains lane-mode column and free-limb ownership rule; §9 gates and §10 failure patterns extended; prompt contract gains DUET GUARDRAIL block.
+- **v1.0.0** — Initial reconstruction pipeline: evidence-first observation, source choreography preservation, reference separation, identity mapping, H3 syntax, segment rules, output contract, quality gates.
