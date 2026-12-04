@@ -1,17 +1,6 @@
-# 案例 033 · 紫发猫耳少女梦幻卧室 · 双提示词归档
+# H3 Prompts — Purple Cat-Ear Bedroom Editorial
 
-> 本目录收录同一角色参考图下的两条独立 H3 提示词，可分别粘贴生成：
->
-> - **Prompt A — Dual Picture Fashion Editorial / Cat-Ear Motion**：12.65s · 9:16 · 八镜时尚写真蒙太奇 · 双图分权（`<Picture 1>` 开场帧/环境/猫耳权威，`<Picture 2>` 全身角色权威）· 无音频参考。
-> - **Prompt B — All-Purpose Reference, 15s Fashion Pose Post**：15.000s · 9:16 · 十组 EDM 卡点时尚造型 · 单图分权（`<Picture 1>` 唯一视觉权威）· 128 BPM 原创器乐 EDM 网格。
->
-> 参考图：[`picture-1-purple-cat-ear-bedroom-selfie.png`](./picture-1-purple-cat-ear-bedroom-selfie.png)（紫发双马尾猫耳少女，紫白金边发饰与紫缎带，深紫颈圈坠菱形紫宝石，紫白露肩荷叶边短上衣配紫蝴蝶结，毛边牛仔短裤配紫蝴蝶结，黑色过膝袜；淡紫卧室：紫床品与猫耳玩偶、墙面角色海报、白色斗柜与手办、纱帘、紫地毯；高位俯拍自拍构图，柔和淡紫日光）。
->
-> ⚠️ **参考图缺口说明**：Prompt A 文字要求 `<Picture 2>` 作为全身角色权威；当前入库仅封面单图。两种落地方式：① 另补一张该角色全身图作为 `<Picture 2>`；② 沿用案例 032「单图双职务」做法，把封面图上传两次，在提示词中分别指定图 1 管开场/环境/猫耳、图 2 管全身比例与服装。Prompt B 只引用 `<Picture 1>`，无此缺口。
-
----
-
-# Prompt A — H3 Dual Picture Fashion Editorial / Cat-Ear Motion
+## Prompt A — Dual Picture Fashion Editorial / Cat-Ear Motion
 
 ## subject_definitions
 
