@@ -4,9 +4,9 @@
 
 # 🎬 H3 Prompt Journal
 
-**MiniMax H3 视频/舞蹈提示词案例日记 —— 32 篇真实反推与实测，每篇附可直接粘贴的完整提示词。核心资产是[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)。**
+**MiniMax H3 视频/舞蹈提示词案例日记 —— 33 篇真实反推与实测，每篇附可直接粘贴的完整提示词。核心资产是[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)。**
 
-[![Cases](https://img.shields.io/badge/case_studies-32-blue)](./case-studies)
+[![Cases](https://img.shields.io/badge/case_studies-33-blue)](./case-studies)
 [![Library](https://img.shields.io/badge/🎯_首选入口-舞蹈动链_H3_库_518+_链-orange)](./case-studies/2026-10-dance-motion-chain-library/)
 [![Platform](https://img.shields.io/badge/model-MiniMax_H3-red)](https://github.com/MiniMax-AI/MiniMax-H3)
 [![Results](https://img.shields.io/badge/🎬_成片演示-X_文章页-1DA1F2)](https://x.com/LoveUolanda/articles)
@@ -35,7 +35,7 @@ H3 提示词工程的难点不在调参数，而在**教会模型一种关于"�
   </a>
 </p>
 
-案例是**结果**，这座库是**原料**。31 篇案例里的每一次编舞，几乎都从这座库里取链、拼舞、再回写；它不是某一支视频的提示词，而是把动作拆成了**可以像积木一样首尾相接的标准件**——每条链一个 2–8 拍的完整编舞单元，带明确的**入态 / 出态**，英文描述可直接粘进 H3，拍位用**相对拍**因此能挂到任何 BPM 网格上。
+案例是**结果**，这座库是**原料**。33 篇案例里的每一次编舞，几乎都从这座库里取链、拼舞、再回写；它不是某一支视频的提示词，而是把动作拆成了**可以像积木一样首尾相接的标准件**——每条链一个 2–8 拍的完整编舞单元，带明确的**入态 / 出态**，英文描述可直接粘进 H3，拍位用**相对拍**因此能挂到任何 BPM 网格上。
 
 | 库里有什么 | 规模 |
 |---|---|
@@ -86,7 +86,7 @@ case-studies/YYYY-MM-short-name/
 
 ## 🧭 案例导航
 
-> 先看核心资产 → **[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)**（518+ 条标准动作链，案例编舞的原料）；下面是按月份与主题展开的 32 篇案例。
+> 先看核心资产 → **[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)**（518+ 条标准动作链，案例编舞的原料）；下面是按月份与主题展开的 33 篇案例。
 
 ### 2026-08 · 基础篇：运镜、结构与多主体
 
@@ -143,6 +143,7 @@ case-studies/YYYY-MM-short-name/
 | 预览 | 案例 | 简介 |
 |:---:|---|---|
 | <img src="case-studies/2026-12-crystal-cave-fashion-editorial-three-segment/picture-1-crystal-cave-blue-white-fantasy-girl.png" width="160"> | [032 · Crystal Cave Fashion Editorial (Three Segments)](./case-studies/2026-12-crystal-cave-fashion-editorial-three-segment/) | 水晶洞窟蓝白幻想少女三段时尚写真 MV（44.664s · 9:16）：**一张参考图上传两次做双图分权**（图 1 锁脸/发饰/洞窟环境与暖琥珀色彩，图 2 锁全身比例/服装/赤脚/飘带）；SEG01 五组回眸写真吸附 169 BPM 乐句点，SEG02 眼→眨眼→颧骨→鼻尖→唇的完整流光微距接四组时装写真（流光只从原图暖琥珀/冷蓝白色彩关系提取），SEG03 十五秒十组时尚动作写真——完整受力链、低位腿线、侧身腰胯、背身回眸，**无音频参考、不虚构 BPM 或音乐切点**；写真段 settled pose + 微活性，动作段 initiation→peak→brake→release 两套语法分离。附生成前自检与剪辑纪律。 |
+| <img src="case-studies/2026-12-purple-cat-ear-bedroom-editorial-dual-prompt/picture-1-purple-cat-ear-bedroom-selfie.png" width="160"> | [033 · Purple Cat-Ear Bedroom Editorial (Dual Prompt)](./case-studies/2026-12-purple-cat-ear-bedroom-editorial-dual-prompt/) | 紫发猫耳少女梦幻卧室双提示词归档：**Prompt A** 12.65s 八镜写真蒙太奇（双图分权：图 1 开场帧/环境/猫耳几何，图 2 全身身份权威；腰胯→腿线→手腕微距→躯干→肩颈→脸→全身局部特写接力，切点由手/头动作动机驱动；猫耳五态物理动画 + 负面护栏；无音频不发明配乐）；**Prompt B** 15.000s 十姿 EDM 卡点（单图全参考，128 BPM 拍格 0.46875s/拍、1.875s/小节、32 拍满 15s；entry→peak→recovery，切点落拍后，全片仅一次整圈转身）。 |
 
 ### 摄影机语言工具箱 · 双系统标准 ＋ 舞蹈动链 H3 库（★ 第一顺位）
 
