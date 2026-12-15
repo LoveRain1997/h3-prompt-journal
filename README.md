@@ -7,11 +7,27 @@
 **MiniMax H3 视频/舞蹈提示词案例日记 —— 33 篇真实反推与实测，每篇附可直接粘贴的完整提示词。核心资产是[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)。**
 
 [![Cases](https://img.shields.io/badge/case_studies-33-blue)](./case-studies)
+[![Upgraded](https://img.shields.io/badge/⬆️_已升级-H3_AutoVideo_Skillpack-2ea44f)](https://github.com/LoveRain1997/H3-AutoVideo-Skillpack)
 [![Library](https://img.shields.io/badge/🎯_首选入口-舞蹈动链_H3_库_518+_链-orange)](./case-studies/2026-10-dance-motion-chain-library/)
 [![Platform](https://img.shields.io/badge/model-MiniMax_H3-red)](https://github.com/MiniMax-AI/MiniMax-H3)
 [![Results](https://img.shields.io/badge/🎬_成片演示-X_文章页-1DA1F2)](https://x.com/LoveUolanda/articles)
 
 </div>
+
+---
+
+## ⬆️ 项目已升级：H3 AutoVideo Skillpack
+
+本仓库的内容已并入并升级为 **[H3 AutoVideo Skillpack](https://github.com/LoveRain1997/H3-AutoVideo-Skillpack)** —— 一个面向 MiniMax H3 的完整创作编译工具链，从 Skill 总入口一直打通到执行记录与验收。
+
+- **新仓库负责执行链路**：Skill 总入口 → 意图识别与任务分流 → 导演与专业知识 Skill → 创作设计与能力需求 → 执行能力判定（缺失 → 寻找替代实现 / 需要授权 → 用户裁决 / 满足 → 生成执行方案）→ 统一能力解析 → 展示配置与可修改参数 → 统一执行前检查 → 执行引擎（ComfyUI / Tela）→ 执行记录与验收。
+- **本仓库保留为案例档案**：33 篇反推与实测、舞蹈动链 H3 库、拉片研究继续可读可检索；新的提示词工程、Skill 与执行链维护全部在新仓库进行。
+
+<p align="center">
+  <img src="docs/images/architecture-overview.png" width="880" alt="H3 AutoVideo Skillpack 业务链路：用户需求 → Skill 总入口 → 意图识别与任务分流 → 导演与专业知识 Skill → 创作设计与能力需求 → 统一能力解析 → 生成执行方案 → 统一执行前检查 → ComfyUI / Tela → 执行记录与验收">
+</p>
+
+<p align="center"><sub>H3 AutoVideo Skillpack 业务链路：从用户需求到执行记录与验收</sub></p>
 
 ---
 
