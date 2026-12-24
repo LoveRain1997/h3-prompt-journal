@@ -4,9 +4,9 @@
 
 # 🎬 H3 Prompt Journal
 
-**MiniMax H3 视频/舞蹈提示词案例日记 —— 34 篇真实反推与实测，每篇附可直接粘贴的完整提示词。核心资产是[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)。**
+**MiniMax H3 视频/舞蹈提示词案例日记 —— 35 篇真实反推与实测，每篇附可直接粘贴的完整提示词。核心资产是[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)。**
 
-[![Cases](https://img.shields.io/badge/case_studies-34-blue)](./case-studies)
+[![Cases](https://img.shields.io/badge/case_studies-35-blue)](./case-studies)
 [![Upgraded](https://img.shields.io/badge/⬆️_已升级-H3_AutoVideo_Skillpack-2ea44f)](https://github.com/LoveRain1997/H3-AutoVideo-Skillpack)
 [![Library](https://img.shields.io/badge/🎯_首选入口-舞蹈动链_H3_库_518+_链-orange)](./case-studies/2026-10-dance-motion-chain-library/)
 [![Platform](https://img.shields.io/badge/model-MiniMax_H3-red)](https://github.com/MiniMax-AI/MiniMax-H3)
@@ -21,7 +21,7 @@
 本仓库的内容已并入并升级为 **[H3 AutoVideo Skillpack](https://github.com/LoveRain1997/H3-AutoVideo-Skillpack)** —— 一个面向 MiniMax H3 的完整创作编译工具链，从 Skill 总入口一直打通到执行记录与验收。
 
 - **新仓库负责执行链路**：Skill 总入口 → 意图识别与任务分流 → 导演与专业知识 Skill → 创作设计与能力需求 → 执行能力判定（缺失 → 寻找替代实现 / 需要授权 → 用户裁决 / 满足 → 生成执行方案）→ 统一能力解析 → 展示配置与可修改参数 → 统一执行前检查 → 执行引擎（ComfyUI / Tela）→ 执行记录与验收。
-- **本仓库保留为案例档案**：34 篇反推与实测、舞蹈动链 H3 库、拉片研究继续可读可检索；新的提示词工程、Skill 与执行链维护全部在新仓库进行。
+- **本仓库保留为案例档案**：35 篇反推与实测、舞蹈动链 H3 库、拉片研究继续可读可检索；新的提示词工程、Skill 与执行链维护全部在新仓库进行。
 
 <p align="center">
   <img src="docs/images/architecture-overview.png" width="880" alt="H3 AutoVideo Skillpack 业务链路：用户需求 → Skill 总入口 → 意图识别与任务分流 → 导演与专业知识 Skill → 创作设计与能力需求 → 统一能力解析 → 生成执行方案 → 统一执行前检查 → ComfyUI / Tela → 执行记录与验收">
@@ -51,7 +51,7 @@ H3 提示词工程的难点不在调参数，而在**教会模型一种关于"�
   </a>
 </p>
 
-案例是**结果**，这座库是**原料**。34 篇案例里的每一次编舞，几乎都从这座库里取链、拼舞、再回写；它不是某一支视频的提示词，而是把动作拆成了**可以像积木一样首尾相接的标准件**——每条链一个 2–8 拍的完整编舞单元，带明确的**入态 / 出态**，英文描述可直接粘进 H3，拍位用**相对拍**因此能挂到任何 BPM 网格上。
+案例是**结果**，这座库是**原料**。35 篇案例里的每一次编舞，几乎都从这座库里取链、拼舞、再回写；它不是某一支视频的提示词，而是把动作拆成了**可以像积木一样首尾相接的标准件**——每条链一个 2–8 拍的完整编舞单元，带明确的**入态 / 出态**，英文描述可直接粘进 H3，拍位用**相对拍**因此能挂到任何 BPM 网格上。
 
 | 库里有什么 | 规模 |
 |---|---|
@@ -102,7 +102,7 @@ case-studies/YYYY-MM-short-name/
 
 ## 🧭 案例导航
 
-> 先看核心资产 → **[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)**（518+ 条标准动作链，案例编舞的原料）；下面是按月份与主题展开的 34 篇案例。
+> 先看核心资产 → **[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)**（518+ 条标准动作链，案例编舞的原料）；下面是按月份与主题展开的 35 篇案例。
 
 ### 2026-08 · 基础篇：运镜、结构与多主体
 
@@ -154,13 +154,14 @@ case-studies/YYYY-MM-short-name/
 | — | [031 · Fan Furen Indoor Guofeng Solo Dance (Nine Segments, Hero Director's Cut)](./case-studies/2026-11-fan-furen-indoor-guofeng-solo-dance-9-segment/) | 九段室内古风独舞 MV（86.592s · 105 BPM · 9:16 · 动作链与 Hero 导演版 Rev.1.1）：图 1 **人物与整个室内空间一起锁死**（明令禁止反打空间/墙面背后/画外结构，不重打光不改色温）；道具清零、空手舞蹈、歌词只做情绪不做道具清单、无歌词口型；每条动作按「预载支撑→发起→动力传递→峰值→惯性→制动→入口」七段式写；**四 Hero 技术族互不替代**——SEG03 点步翻身接探海 / SEG05 紫金冠式腾空腿弧 / SEG07 跪姿螺旋扫腿起身 / SEG09 斜向大跳落地终章延展；反旋转填充（禁无意义 360°、禁摄影机绕人代转）；SEG02–09 全部**局部特写开场**——前段末 0.3–0.5s 落一个身体局部、后段首帧该局部近景、0.9–1.25s 真实后退横移升降揭示，只做视觉匹配不做动作续接，Hero 前必恢复全身。🎬 [成片 360p](./case-studies/2026-11-fan-furen-indoor-guofeng-solo-dance-9-segment/result-video.mp4) |
 | <img src="case-studies/2026-11-action-motion-transfer-tutorial/picture-1-travelers-prayer-ribbons.png" width="160"> | [教程 · Action Motion Transfer（反推→切片→ComfyUI 出片）](./case-studies/2026-11-action-motion-transfer-tutorial/) | **双人动作迁移完整教程**：反推 skill 拆解白模舞参考 → 按乐句边界切 4 段（5.0/5.0/5.0/6.32s）→ ComfyUI 工作流传人物参考图与段片、设时长分辨率逐段生成 → 校验拼接。含参考分权规则、节点地图、上传/时间/分辨率逐项参数表、八项成片校验清单与翻车点；附可直接拖入的 `comfyui-workflow.json`、反推 skill 全文与本案例四段成品提示词。 |
 
-### 2026-12 · 时尚写真与叙事 MV 篇：单图双职务 / 微距流光 / 动作写真 / 克苏鲁叙事
+### 2026-12 · 时尚写真与叙事 MV 篇：单图双职务 / 微距流光 / 动作写真 / 克苏鲁叙事 / 卧室偶像舞蹈
 
 | 预览 | 案例 | 简介 |
 |:---:|---|---|
 | <img src="case-studies/2026-12-crystal-cave-fashion-editorial-three-segment/picture-1-crystal-cave-blue-white-fantasy-girl.png" width="160"> | [032 · Crystal Cave Fashion Editorial (Three Segments)](./case-studies/2026-12-crystal-cave-fashion-editorial-three-segment/) | 水晶洞窟蓝白幻想少女三段时尚写真 MV（44.664s · 9:16）：**一张参考图上传两次做双图分权**（图 1 锁脸/发饰/洞窟环境与暖琥珀色彩，图 2 锁全身比例/服装/赤脚/飘带）；SEG01 五组回眸写真吸附 169 BPM 乐句点，SEG02 眼→眨眼→颧骨→鼻尖→唇的完整流光微距接四组时装写真（流光只从原图暖琥珀/冷蓝白色彩关系提取），SEG03 十五秒十组时尚动作写真——完整受力链、低位腿线、侧身腰胯、背身回眸，**无音频参考、不虚构 BPM 或音乐切点**；写真段 settled pose + 微活性，动作段 initiation→peak→brake→release 两套语法分离。附生成前自检与剪辑纪律。 |
 | <img src="case-studies/2026-12-purple-cat-ear-bedroom-editorial-dual-prompt/picture-1-purple-cat-ear-bedroom-selfie.png" width="160"> | [033 · Purple Cat-Ear Bedroom Editorial (Dual Prompt)](./case-studies/2026-12-purple-cat-ear-bedroom-editorial-dual-prompt/) | 紫发猫耳少女梦幻卧室双提示词归档：**Prompt A** 12.65s 八镜写真蒙太奇（双图分权：图 1 开场帧/环境/猫耳几何，图 2 全身身份权威；腰胯→腿线→手腕微距→躯干→肩颈→脸→全身局部特写接力，切点由手/头动作动机驱动；猫耳五态物理动画 + 负面护栏；无音频不发明配乐）；**Prompt B** 15.000s 十姿 EDM 卡点（单图全参考，128 BPM 拍格 0.46875s/拍、1.875s/小节、32 拍满 15s；entry→peak→recovery，切点落拍后，全片仅一次整圈转身）。 |
 | <img src="case-studies/2026-12-when-will-the-world-wake-justice-lady-16-segment/images/picture-1-world-master-emerald-lady.png" width="160"> | [034 · When Will The World Wake? · 正义小姐 MV (Sixteen Segments)](./case-studies/2026-12-when-will-the-world-wake-justice-lady-16-segment/) | 《When Will The World Wake?》正义小姐 16 段克苏鲁叙事舞蹈 MV（197.05s · 124.5 BPM · 9:16）：六场景首尾闭环（A01 书房→A02 镜廊→A03 空座→A04 失序宫殿→A05 深层意识→A06 重建舞厅→A03→A01）；常规段双人物参考 + 场景母图三图分权（图 1 全片人物/服装母版，图 2 仅锁脸/妆/发并排除紫披肩与坐姿，图 3 只锁无人场景）；SEG05/06/10/11/12/15 切换为人物图 + 分镜 A/B 的回忆式多人物参考组；每段独立自包含、音频切片段内从 0 起算 fully_copy、六类 Hero 各有专属动作与摄影逻辑；附全 16 段提示词、CF 2 秒试片 SEG01 版本与 26 张参考图。 |
+| <img src="case-studies/2026-12-keai-idol-pink-bedroom-dance-7-segment/images/picture-1-pink-bedroom-blonde-idol.png" width="160"> | [035 · 这么可爱真是抱歉 · 粉室偶像舞蹈 MV (Seven Segments)](./case-studies/2026-12-keai-idol-pink-bedroom-dance-7-segment/) | 《这么可爱真是抱歉》7 段日系偶像风卧室舞蹈 MV（79.20s · 139.5 BPM · 9:16 · CF 1.0MP 低清晰度展示版 768×1376）：单张 `<Picture 1>` 同时锁人物与粉色卧室（fully_preserved，只给身份/场景/自然光、不给姿势），每段配该段预切原声 fully_copy 独立生成后顺序拼接；每段 4–5 镜、单镜 2 个 Major event，按「准备→拍点命中→回弹/保持」写毫秒时间戳；全身广角↔胸上/面部特写交替，比心/眨眼/送胯/转圈/合掌鞠躬/假赌气→真心告白七段情绪梯度；无演唱、无口型、无文字、无他人；附七段合订提示词与低清晰度完整成片。🎬 [成片（低清晰度）](./case-studies/2026-12-keai-idol-pink-bedroom-dance-7-segment/result-video-lowres.mp4) |
 
 ### 摄影机语言工具箱 · 双系统标准 ＋ 舞蹈动链 H3 库（★ 第一顺位）
 
