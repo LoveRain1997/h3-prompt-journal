@@ -1,0 +1,1733 @@
+{
+  "schema": "build-config/v1",
+  "name": "明日香翻拍 CF",
+  "mode": "motion_transfer",
+  "workflows": [
+    {
+      "file": "cf_ref1.api.json",
+      "expect_output": "92"
+    },
+    {
+      "file": "cf_ref2.api.json",
+      "expect_output": "92"
+    },
+    {
+      "file": "cf_ref3.api.json",
+      "expect_output": "92"
+    }
+  ],
+  "scenes": {
+    "from": "segment_plan",
+    "file": "task/segment-plan.json",
+    "prompt_file": "prompts/seg{nn}.md",
+    "overrides": {
+      "SEG01": {
+        "audio_file": "task/audio_cuts/seg01_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 0.0,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V01-SH01",
+        "continuity_contract": {
+          "visual_continuity": "uninterrupted",
+          "shot_type": "continuous_take"
+        }
+      },
+      "SEG02": {
+        "audio_file": "task/audio_cuts/seg02_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 6.5,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V01-SH01",
+        "continuity_contract": {
+          "visual_continuity": "uninterrupted",
+          "shot_type": "continuous_take"
+        }
+      },
+      "SEG03": {
+        "audio_file": "task/audio_cuts/seg03_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 15.5,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V01-SH01",
+        "continuity_contract": {
+          "visual_continuity": "uninterrupted",
+          "shot_type": "continuous_take"
+        }
+      },
+      "SEG04": {
+        "audio_file": "task/audio_cuts/seg04_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 0.0,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH01"
+      },
+      "SEG05": {
+        "audio_file": "task/audio_cuts/seg05_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 5.083,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH02"
+      },
+      "SEG06": {
+        "audio_file": "task/audio_cuts/seg06_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 7.617,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH03"
+      },
+      "SEG07": {
+        "audio_file": "task/audio_cuts/seg07_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 8.467,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH04"
+      },
+      "SEG08": {
+        "audio_file": "task/audio_cuts/seg08_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 8.883,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH05"
+      },
+      "SEG09": {
+        "audio_file": "task/audio_cuts/seg09_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 9.733,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH06"
+      },
+      "SEG10": {
+        "audio_file": "task/audio_cuts/seg10_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 10.983,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH07"
+      },
+      "SEG11": {
+        "audio_file": "task/audio_cuts/seg11_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 11.833,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH08"
+      },
+      "SEG12": {
+        "audio_file": "task/audio_cuts/seg12_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 14.133,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH09"
+      },
+      "SEG13": {
+        "audio_file": "task/audio_cuts/seg13_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 15.2,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH10"
+      },
+      "SEG14": {
+        "audio_file": "task/audio_cuts/seg14_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 17.717,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH11"
+      },
+      "SEG15": {
+        "audio_file": "task/audio_cuts/seg15_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 18.983,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH12"
+      },
+      "SEG16": {
+        "audio_file": "task/audio_cuts/seg16_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 20.25,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH13"
+      },
+      "SEG17": {
+        "audio_file": "task/audio_cuts/seg17_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 21.283,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH14"
+      },
+      "SEG18": {
+        "audio_file": "task/audio_cuts/seg18_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 21.917,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH15"
+      },
+      "SEG19": {
+        "audio_file": "task/audio_cuts/seg19_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 22.767,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH16"
+      },
+      "SEG20": {
+        "audio_file": "task/audio_cuts/seg20_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png",
+          "assets/images/ref02_asuka_mecha_mask_half.png",
+          "assets/images/ref03_asuka_manga_texture.png"
+        ],
+        "source_start": 24.85,
+        "video_workflow": "cf_ref3.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "ref02_asuka_mecha_mask_half.png"
+            },
+            {
+              "node": "206",
+              "field": "image",
+              "match": "ref03_asuka_manga_texture.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH17"
+      },
+      "SEG21": {
+        "audio_file": "task/audio_cuts/seg21_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 25.267,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH18"
+      },
+      "SEG22": {
+        "audio_file": "task/audio_cuts/seg22_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 25.883,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH19"
+      },
+      "SEG23": {
+        "audio_file": "task/audio_cuts/seg23_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 26.75,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH20"
+      },
+      "SEG24": {
+        "audio_file": "task/audio_cuts/seg24_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 27.467,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH21"
+      },
+      "SEG25": {
+        "audio_file": "task/audio_cuts/seg25_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 28.067,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH22"
+      },
+      "SEG26": {
+        "audio_file": "task/audio_cuts/seg26_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 28.633,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH23"
+      },
+      "SEG27": {
+        "audio_file": "task/audio_cuts/seg27_ref.wav",
+        "ref_files": [
+          "assets/images/ref01_asuka_hangar_fullbody.png"
+        ],
+        "source_start": 33.633,
+        "video_workflow": "cf_ref1.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "ref01_asuka_hangar_fullbody.png"
+            }
+          ]
+        },
+        "shot_id": "V02-SH24"
+      }
+    }
+  },
+  "output": {
+    "aspect_ratio": "9:16 (Portrait Widescreen)",
+    "megapixels": 1.0,
+    "sources": {
+      "aspect_ratio": "package_default",
+      "megapixels": "package_default"
+    }
+  },
+  "engine": "comfyui",
+  "engine_selected_by": "explicit",
+  "engine_lock": {
+    "schema": "engine-lock/v2",
+    "policy_version": "engine-lock-policy/v2",
+    "engine": "comfyui",
+    "locked": true,
+    "selected_by": "explicit",
+    "selected_at": "2026-12-27T21:23:08+08:00",
+    "reason": "创建时显式指定 comfyui，不探测",
+    "capability_snapshot_sha256": "492bda46212a2ce3047b84210ceec5980059e410febedfa4d0b312047821ad4a",
+    "workflow_sha256": null,
+    "engine_version": "workflow-defined",
+    "status": "CONFIRMED",
+    "authority": "USER_EXPLICIT",
+    "protected": true,
+    "probe": {
+      "state": "NOT_RUN",
+      "checked_at": null,
+      "result": null,
+      "evidence": [],
+      "engine_version": "workflow-defined",
+      "capability_snapshot_sha256": "492bda46212a2ce3047b84210ceec5980059e410febedfa4d0b312047821ad4a"
+    },
+    "previous_engine": null,
+    "decision_reason": null,
+    "history": []
+  },
+  "engine_route": {
+    "schema": "engine-route/v1",
+    "engine": "comfyui",
+    "source": "explicit",
+    "reasons": [
+      "创建时显式指定 comfyui，不探测"
+    ],
+    "warnings": [],
+    "gates": {},
+    "tela_ready": null,
+    "ask_user": false
+  },
+  "video_workflow": "cf_ref1.api.json",
+  "video_map": {
+    "prompt": {
+      "node": "138",
+      "field": "value"
+    },
+    "image_input": {
+      "node": "137",
+      "field": "image"
+    },
+    "audio_input": {
+      "node": "155",
+      "field": "audio"
+    },
+    "video_output": {
+      "node": "92"
+    },
+    "seed": {
+      "node": "129",
+      "field": "noise_seed"
+    },
+    "seconds": {
+      "node": "132",
+      "field": "value"
+    },
+    "aspect_ratio": {
+      "node": "115",
+      "field": "aspect_ratio"
+    },
+    "megapixels": {
+      "node": "115",
+      "field": "megapixels"
+    }
+  },
+  "postprocess": {
+    "trim_to_target": true,
+    "segments": {
+      "SEG01": {
+        "target_seconds": 6.5,
+        "generation_frames": 158,
+        "generation_fps": 24,
+        "generation_seconds": 6.583333,
+        "trim_to_target": true,
+        "trim_frames": 156,
+        "delivered_seconds": 6.5,
+        "grid_headroom_seconds": 0.083333
+      },
+      "SEG02": {
+        "target_seconds": 9.0,
+        "generation_frames": 226,
+        "generation_fps": 24,
+        "generation_seconds": 9.416667,
+        "trim_to_target": true,
+        "trim_frames": 216,
+        "delivered_seconds": 9.0,
+        "grid_headroom_seconds": 0.416667
+      },
+      "SEG03": {
+        "target_seconds": 4.667,
+        "generation_frames": 124,
+        "generation_fps": 24,
+        "generation_seconds": 5.166667,
+        "trim_to_target": true,
+        "trim_frames": 112,
+        "delivered_seconds": 4.666667,
+        "grid_headroom_seconds": 0.499667
+      },
+      "SEG04": {
+        "target_seconds": 5.083,
+        "generation_frames": 124,
+        "generation_fps": 24,
+        "generation_seconds": 5.166667,
+        "trim_to_target": true,
+        "trim_frames": 122,
+        "delivered_seconds": 5.083333,
+        "grid_headroom_seconds": 0.083667
+      },
+      "SEG05": {
+        "target_seconds": 2.534,
+        "generation_frames": 73,
+        "generation_fps": 24,
+        "generation_seconds": 3.041667,
+        "trim_to_target": true,
+        "trim_frames": 61,
+        "delivered_seconds": 2.541667,
+        "grid_headroom_seconds": 0.507667
+      },
+      "SEG06": {
+        "target_seconds": 0.85,
+        "generation_frames": 22,
+        "generation_fps": 24,
+        "generation_seconds": 0.916667,
+        "trim_to_target": true,
+        "trim_frames": 20,
+        "delivered_seconds": 0.833333,
+        "grid_headroom_seconds": 0.066667
+      },
+      "SEG07": {
+        "target_seconds": 0.416,
+        "generation_frames": 22,
+        "generation_fps": 24,
+        "generation_seconds": 0.916667,
+        "trim_to_target": true,
+        "trim_frames": 10,
+        "delivered_seconds": 0.416667,
+        "grid_headroom_seconds": 0.500667
+      },
+      "SEG08": {
+        "target_seconds": 0.85,
+        "generation_frames": 22,
+        "generation_fps": 24,
+        "generation_seconds": 0.916667,
+        "trim_to_target": true,
+        "trim_frames": 21,
+        "delivered_seconds": 0.875,
+        "grid_headroom_seconds": 0.066667
+      },
+      "SEG09": {
+        "target_seconds": 1.25,
+        "generation_frames": 39,
+        "generation_fps": 24,
+        "generation_seconds": 1.625,
+        "trim_to_target": true,
+        "trim_frames": 30,
+        "delivered_seconds": 1.25,
+        "grid_headroom_seconds": 0.375
+      },
+      "SEG10": {
+        "target_seconds": 0.85,
+        "generation_frames": 22,
+        "generation_fps": 24,
+        "generation_seconds": 0.916667,
+        "trim_to_target": true,
+        "trim_frames": 20,
+        "delivered_seconds": 0.833333,
+        "grid_headroom_seconds": 0.066667
+      },
+      "SEG11": {
+        "target_seconds": 2.3,
+        "generation_frames": 56,
+        "generation_fps": 24,
+        "generation_seconds": 2.333333,
+        "trim_to_target": true,
+        "trim_frames": 55,
+        "delivered_seconds": 2.291667,
+        "grid_headroom_seconds": 0.033333
+      },
+      "SEG12": {
+        "target_seconds": 1.067,
+        "generation_frames": 39,
+        "generation_fps": 24,
+        "generation_seconds": 1.625,
+        "trim_to_target": true,
+        "trim_frames": 26,
+        "delivered_seconds": 1.083333,
+        "grid_headroom_seconds": 0.558
+      },
+      "SEG13": {
+        "target_seconds": 2.517,
+        "generation_frames": 73,
+        "generation_fps": 24,
+        "generation_seconds": 3.041667,
+        "trim_to_target": true,
+        "trim_frames": 60,
+        "delivered_seconds": 2.5,
+        "grid_headroom_seconds": 0.524667
+      },
+      "SEG14": {
+        "target_seconds": 1.266,
+        "generation_frames": 39,
+        "generation_fps": 24,
+        "generation_seconds": 1.625,
+        "trim_to_target": true,
+        "trim_frames": 31,
+        "delivered_seconds": 1.291667,
+        "grid_headroom_seconds": 0.359
+      },
+      "SEG15": {
+        "target_seconds": 1.267,
+        "generation_frames": 39,
+        "generation_fps": 24,
+        "generation_seconds": 1.625,
+        "trim_to_target": true,
+        "trim_frames": 30,
+        "delivered_seconds": 1.25,
+        "grid_headroom_seconds": 0.358
+      },
+      "SEG16": {
+        "target_seconds": 1.033,
+        "generation_frames": 39,
+        "generation_fps": 24,
+        "generation_seconds": 1.625,
+        "trim_to_target": true,
+        "trim_frames": 25,
+        "delivered_seconds": 1.041667,
+        "grid_headroom_seconds": 0.592
+      },
+      "SEG17": {
+        "target_seconds": 0.634,
+        "generation_frames": 22,
+        "generation_fps": 24,
+        "generation_seconds": 0.916667,
+        "trim_to_target": true,
+        "trim_frames": 15,
+        "delivered_seconds": 0.625,
+        "grid_headroom_seconds": 0.282667
+      },
+      "SEG18": {
+        "target_seconds": 0.85,
+        "generation_frames": 22,
+        "generation_fps": 24,
+        "generation_seconds": 0.916667,
+        "trim_to_target": true,
+        "trim_frames": 20,
+        "delivered_seconds": 0.833333,
+        "grid_headroom_seconds": 0.066667
+      },
+      "SEG19": {
+        "target_seconds": 2.083,
+        "generation_frames": 56,
+        "generation_fps": 24,
+        "generation_seconds": 2.333333,
+        "trim_to_target": true,
+        "trim_frames": 50,
+        "delivered_seconds": 2.083333,
+        "grid_headroom_seconds": 0.250333
+      },
+      "SEG20": {
+        "target_seconds": 0.417,
+        "generation_frames": 22,
+        "generation_fps": 24,
+        "generation_seconds": 0.916667,
+        "trim_to_target": true,
+        "trim_frames": 10,
+        "delivered_seconds": 0.416667,
+        "grid_headroom_seconds": 0.499667
+      },
+      "SEG21": {
+        "target_seconds": 0.616,
+        "generation_frames": 22,
+        "generation_fps": 24,
+        "generation_seconds": 0.916667,
+        "trim_to_target": true,
+        "trim_frames": 15,
+        "delivered_seconds": 0.625,
+        "grid_headroom_seconds": 0.300667
+      },
+      "SEG22": {
+        "target_seconds": 0.867,
+        "generation_frames": 22,
+        "generation_fps": 24,
+        "generation_seconds": 0.916667,
+        "trim_to_target": true,
+        "trim_frames": 21,
+        "delivered_seconds": 0.875,
+        "grid_headroom_seconds": 0.049667
+      },
+      "SEG23": {
+        "target_seconds": 0.717,
+        "generation_frames": 22,
+        "generation_fps": 24,
+        "generation_seconds": 0.916667,
+        "trim_to_target": true,
+        "trim_frames": 17,
+        "delivered_seconds": 0.708333,
+        "grid_headroom_seconds": 0.199667
+      },
+      "SEG24": {
+        "target_seconds": 0.6,
+        "generation_frames": 22,
+        "generation_fps": 24,
+        "generation_seconds": 0.916667,
+        "trim_to_target": true,
+        "trim_frames": 15,
+        "delivered_seconds": 0.625,
+        "grid_headroom_seconds": 0.316667
+      },
+      "SEG25": {
+        "target_seconds": 0.566,
+        "generation_frames": 22,
+        "generation_fps": 24,
+        "generation_seconds": 0.916667,
+        "trim_to_target": true,
+        "trim_frames": 13,
+        "delivered_seconds": 0.541667,
+        "grid_headroom_seconds": 0.350667
+      },
+      "SEG26": {
+        "target_seconds": 5.0,
+        "generation_frames": 124,
+        "generation_fps": 24,
+        "generation_seconds": 5.166667,
+        "trim_to_target": true,
+        "trim_frames": 120,
+        "delivered_seconds": 5.0,
+        "grid_headroom_seconds": 0.166667
+      },
+      "SEG27": {
+        "target_seconds": 2.676,
+        "generation_frames": 73,
+        "generation_fps": 24,
+        "generation_seconds": 3.041667,
+        "trim_to_target": true,
+        "trim_frames": 64,
+        "delivered_seconds": 2.666667,
+        "grid_headroom_seconds": 0.365667
+      }
+    }
+  },
+  "execution_policy": {
+    "comfy_input_dir": "E:/comfycache/ComfyUI/ComfyUI/input"
+  }
+}

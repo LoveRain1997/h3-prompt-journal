@@ -1,0 +1,621 @@
+{
+  "schema_version": "source-evidence/v1",
+  "source_id": "V02",
+  "archive": {
+    "file": "inputs/source_videos/V02_nM1DqUjt.mp4",
+    "duration_seconds": 36.309,
+    "fps": 60,
+    "width": 1080,
+    "height": 1920,
+    "audio_present": true,
+    "audio_relevant": true,
+    "capability_status": "COMPLETE",
+    "scope": "全片 0.000–36.309 s；有效画面 0.000–33.750 s，33.750–36.309 s 为纯黑尾；每 0.5 s 抽帧、场景检测、音频节拍与 ASR 核对",
+    "film_type": "C_multi_shot_fast_cut",
+    "notes": "实测 36.309 s / 1080×1920 / 60 fps / 48 kHz AAC；约 143.55 BPM，126 个 onset。画面右上角全程可见 PixVerse V7 水印（所有有效画面帧，不得继承）。约 33.75 s 后直至片尾为纯黑，无可见内容。Whisper 误判为高棉语且未转出可用歌词，按无歌词器乐处理。"
+  },
+  "ambiguities": [
+    {
+      "visible_event": "源片包含圣诞帽、鹿角、红鼻头、白色手套、条纹袜与大量低角度腿部/裆部近景。",
+      "interpretation": "这些属于源视频的节庆装扮与平台化取景，不是明日香的造型；用户要求提高艺术性并锁定 <Picture 1> 的鞋服。",
+      "retain": [
+        "指向镜头、手遮镜头、高踢腿、坐箱/平台、比心与点赞等节奏姿态",
+        "红色图形背景、半色调放射与红剪影闪切的节拍性",
+        "快切、急推、低机位/俯拍交替的剪辑能量"
+      ],
+      "replace": [
+        "全部节庆服装、头饰、红鼻头、白手套与条纹袜",
+        "低俗角度与过度特写，改为时装大片式全身/局部细节与舞蹈线条",
+        "PixVerse 水印与白底圣诞场景",
+        "末段纯黑暗场改为三图合一的漫画/半色调对半收束"
+      ],
+      "questions": [],
+      "user_answer": "“第二段是主要动作…风格多变提高艺术性…漫画风都有图片参考需要合理塞入”；用户历来批评低俗堆叠。"
+    },
+    {
+      "visible_event": "33.750 s 之后画面全黑约 2.56 s，但音轨仍在。",
+      "interpretation": "源片把收尾留给纯黑，而目标片可以把这段时间用于最终定格/漫画终幕。",
+      "retain": [
+        "音轨尾段完整用于片尾收束"
+      ],
+      "replace": [
+        "纯黑尾段改为 3.3 s 的最终英雄定格与漫画对半定格"
+      ],
+      "questions": [],
+      "user_answer": "用户要求融合成完整作品，末段应服务成片收束而非留下空黑。"
+    }
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "source_start": 0.0,
+      "source_end": 2.0,
+      "performers": [
+        "source single adult woman"
+      ],
+      "causal_chain": {
+        "trigger": "红色图形背景，人物戴圣诞帽在胸上近景正对镜头。",
+        "initiation": "0.0 s 人物从后退位置向镜头凑近，肩线前倾。",
+        "expansion": "0.4–1.4 s 脸与肩膀持续贴近镜头，头部左右轻摆。",
+        "accent": "约 1.5–2.0 s 双指手势抬到脸侧并指向镜头，视线锁定镜头。",
+        "recovery": "2.0 s 前保持胸上构图，准备切手持/脸部特写。"
+      },
+      "formation_or_facing": "胸上正面，居中，背景纯红。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frames",
+        "contact_sheet"
+      ],
+      "evidence_frames": [
+        "00:00.000",
+        "00:00.500",
+        "00:01.000",
+        "00:01.500"
+      ],
+      "notes": "源节庆帽不继承；动作能量保留为 SEG03 开场的指向镜头。"
+    },
+    {
+      "id": "E02",
+      "source_start": 2.0,
+      "source_end": 5.0,
+      "performers": [
+        "source single adult woman"
+      ],
+      "causal_chain": {
+        "trigger": "脸部近景延续，手势成为主动作。",
+        "initiation": "2.0–3.2 s 双手在脸前做框选/指向手势，头略侧倾；3.5 s 左右出现吐舌瞬间。",
+        "expansion": "3.6–4.6 s 手掌朝镜头伸出并逐渐放大，手指横过画面。",
+        "accent": "约 4.8–5.0 s 掌心与红色心形遮满镜头，画面随即闪到下一场。",
+        "recovery": "5.0 s 以遮挡完成硬切。"
+      },
+      "formation_or_facing": "胸上正面，手掌从画右向镜头中心推进。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frames",
+        "contact_sheet"
+      ],
+      "evidence_frames": [
+        "00:02.500",
+        "00:03.000",
+        "00:03.500",
+        "00:04.500",
+        "00:05.000"
+      ],
+      "notes": "吐舌与红心手掌不照搬；目标改为红手套擦镜/指向镜头。"
+    },
+    {
+      "id": "E03",
+      "source_start": 5.0,
+      "source_end": 8.0,
+      "performers": [
+        "source single adult woman"
+      ],
+      "causal_chain": {
+        "trigger": "5.0 s 硬切到白瓷砖墙与低机位。",
+        "initiation": "5.5 s 人物站定，一腿为轴，另一腿准备抬起。",
+        "expansion": "6.0–7.2 s 连续高抬腿/侧踢，条纹袜腿在镜头前方划出弧线，镜头低角度仰拍。",
+        "accent": "约 7.6 s 踢腿收回并转身，背面红色绑带与肩背进入画面。",
+        "recovery": "8.0 s 以转身背影接下一黑底场景。"
+      },
+      "formation_or_facing": "低机位侧前三分之二，人物居中，背景白瓷砖。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frames",
+        "contact_sheet",
+        "scene_detect"
+      ],
+      "evidence_frames": [
+        "00:05.500",
+        "00:06.000",
+        "00:07.000",
+        "00:07.500"
+      ],
+      "notes": "保留高踢腿动作骨架，改用红色插入服与红色高跟踝靴，穿全包紧身衣。"
+    },
+    {
+      "id": "E04",
+      "source_start": 8.0,
+      "source_end": 11.0,
+      "performers": [
+        "source single adult woman"
+      ],
+      "causal_chain": {
+        "trigger": "8.0 s 切到黑色虚空与背影。",
+        "initiation": "8.0–8.8 s 人物背向镜头，肩背与绑带位于画面中心，腿部微屈。",
+        "expansion": "8.8–10.0 s 快速切到腿部近景与鱼眼/俯视地面；人物从仰拍中站起，一腿抬起。",
+        "accent": "约 10.8–11.0 s 切到脸部近景，手掌遮向镜头。",
+        "recovery": "11.0 s 进入礼盒段。"
+      },
+      "formation_or_facing": "先背对镜头，后换到俯视/鱼眼正面全身，人物居中。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frames",
+        "contact_sheet",
+        "scene_detect"
+      ],
+      "evidence_frames": [
+        "00:08.000",
+        "00:08.500",
+        "00:09.000",
+        "00:09.500",
+        "00:10.500",
+        "00:11.000"
+      ],
+      "notes": "源为黑底与条纹袜腿；目标改为黑虚空红边光与全包红插入服，并去掉鱼眼低机位性化视角。"
+    },
+    {
+      "id": "E05",
+      "source_start": 11.0,
+      "source_end": 14.5,
+      "performers": [
+        "source single adult woman"
+      ],
+      "causal_chain": {
+        "trigger": "11.0 s 切到脸部近景与手遮镜头。",
+        "initiation": "11.0–12.4 s 手移开，人物在红色背景前托脸/遮镜头，镜头轻推。",
+        "expansion": "12.5–13.8 s 切到红色礼盒：戴白手套的双手打开盒盖，人物抱膝坐在盒中，随后手掌压向镜头。",
+        "accent": "14.0–14.5 s 腿部与盒内特写快速闪切，手部在镜头前张开。",
+        "recovery": "14.5 s 硬切到红色全身场景。"
+      },
+      "formation_or_facing": "中近景，人物居中或略偏左；礼盒在画面下方。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frames",
+        "contact_sheet"
+      ],
+      "evidence_frames": [
+        "00:11.500",
+        "00:12.500",
+        "00:13.000",
+        "00:14.000"
+      ],
+      "notes": "礼盒动作保留为红色设备箱/飞行箱；白手套不继承，改为红手套。"
+    },
+    {
+      "id": "E06",
+      "source_start": 14.5,
+      "source_end": 18.0,
+      "performers": [
+        "source single adult woman"
+      ],
+      "causal_chain": {
+        "trigger": "14.5 s 切回红色背景全身。",
+        "initiation": "14.8 s 人物戴鹿角头饰，穿短上衣与格子裙，正对镜头站立。",
+        "expansion": "15.0–16.6 s 依次做双手比心、竖起双拇指、双指指向镜头；肩膀随节拍弹动。",
+        "accent": "17.2–17.8 s 双手抬到头侧作鹿角框头姿势，背景变浅。",
+        "recovery": "18.0 s 保持手框头姿势进入浅底近景。"
+      },
+      "formation_or_facing": "全身正面居中，红色背景；17.2 s 后换浅灰白背景。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frames",
+        "contact_sheet"
+      ],
+      "evidence_frames": [
+        "00:15.000",
+        "00:15.500",
+        "00:16.000",
+        "00:17.000",
+        "00:17.500"
+      ],
+      "notes": "鹿角手势改为双手框住自己的 A10 发夹/双马尾根部；比心、双拇指、指向镜头保留。"
+    },
+    {
+      "id": "E07",
+      "source_start": 18.0,
+      "source_end": 20.5,
+      "performers": [
+        "source single adult woman"
+      ],
+      "causal_chain": {
+        "trigger": "18.0 s 浅底近景，双手仍框在头侧。",
+        "initiation": "18.0–18.7 s 双手下落，脸凑近镜头，随后吐舌/单眼眨眼式俏皮。",
+        "expansion": "19.0–20.1 s 人物侧转并回身，肩线与上衣/裙腰随转体扭转。",
+        "accent": "20.25 s 连续快切到腰、短裙和腿部近景。",
+        "recovery": "20.5 s 定格在腰胯细节。"
+      },
+      "formation_or_facing": "胸上正面转侧，随后俯拍到腰腿。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frames",
+        "contact_sheet",
+        "scene_detect"
+      ],
+      "evidence_frames": [
+        "00:18.000",
+        "00:18.500",
+        "00:19.000",
+        "00:20.000",
+        "00:20.500"
+      ],
+      "notes": "面部俏皮动作不写五官、不复刻；改为肩颈弹动加转身回眸。"
+    },
+    {
+      "id": "E08",
+      "source_start": 20.5,
+      "source_end": 25.0,
+      "performers": [
+        "source single adult woman"
+      ],
+      "causal_chain": {
+        "trigger": "20.5 s 腰胯与短裙近景。",
+        "initiation": "20.6–21.8 s 骨盆左右摆动，短裙边缘与腿部在画面内移动。",
+        "expansion": "22.0–23.8 s 人物在黑色背景前抬腿/伸腿，条纹袜占据前景；镜头贴近。",
+        "accent": "23.0–24.8 s 眼睛、鼻梁等面部极近微距，随后一个红色圆球物体贴近镜头。",
+        "recovery": "25.0 s 切到手掌贴镜的红印画面。"
+      },
+      "formation_or_facing": "腰部和腿部近景，脸极近正面，红色圆球从画右逼近镜头。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frames",
+        "contact_sheet"
+      ],
+      "evidence_frames": [
+        "00:21.000",
+        "00:22.000",
+        "00:23.000",
+        "00:24.000",
+        "00:25.000"
+      ],
+      "notes": "面部极近微距与红鼻头不继承；改为红色镜头光斑/红手套贴镜与服装细节微距。"
+    },
+    {
+      "id": "E09",
+      "source_start": 25.0,
+      "source_end": 29.0,
+      "performers": [
+        "source single adult woman"
+      ],
+      "causal_chain": {
+        "trigger": "25.0 s 红色手掌印/掌纹压在镜头上。",
+        "initiation": "25.3–26.6 s 镜头从红手印拉出，人物肩部绑带和锁骨细节在画面中；手离开镜头。",
+        "expansion": "26.7–27.7 s 切到礼盒蝴蝶结与包装细节，红色半色调圆点放射图案在背景爆开。",
+        "accent": "27.93–28.4 s 白底上出现红色双腿剪影，随后银色布料/箔纸横扫画面。",
+        "recovery": "28.6 s 切到黑底人物做鹿角与红鼻头造型。"
+      },
+      "formation_or_facing": "多组细节特写；红剪影为白底双腿居中；银色布料斜向掠过。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frames",
+        "contact_sheet",
+        "scene_detect"
+      ],
+      "evidence_frames": [
+        "00:25.500",
+        "00:26.500",
+        "00:27.500",
+        "00:28.000",
+        "00:28.500"
+      ],
+      "notes": "红色半色调放射、红剪影闪切、银色箔面转场都保留为 SEG05 的图形剪辑素材，但不复刻裸腿/丝袜；红剪影保持完整插入服轮廓与靴型。"
+    },
+    {
+      "id": "E10",
+      "source_start": 29.0,
+      "source_end": 33.75,
+      "performers": [
+        "source single adult woman"
+      ],
+      "causal_chain": {
+        "trigger": "29.0 s 黑底中景，人物戴鹿角、鼻头呈红色，坐/跪在画面中心。",
+        "initiation": "29.2–31.0 s 人物随节拍轻微点头与摆肩，双手自然放在腿侧。",
+        "expansion": "31.2–33.0 s 右手抬起向镜头挥动，手掌逐渐放大。",
+        "accent": "约 33.2–33.6 s 手掌遮满镜头，画面转黑。",
+        "recovery": "33.75 s 起画面保持纯黑直至片尾，无恢复。"
+      },
+      "formation_or_facing": "黑底正面全身/中景，居中；末段手掌向镜头覆盖。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frames",
+        "contact_sheet"
+      ],
+      "evidence_frames": [
+        "00:29.000",
+        "00:30.000",
+        "00:31.000",
+        "00:32.000",
+        "00:33.000",
+        "00:33.500"
+      ],
+      "notes": "目标片把挥手遮镜改为红色手套收束，并在原黑尾时段接三图合一的漫画终幕。"
+    },
+    {
+      "id": "E11",
+      "source_start": 33.75,
+      "source_end": 36.309,
+      "performers": [],
+      "causal_chain": {
+        "trigger": "33.75 s 画面切为纯黑。",
+        "initiation": "逐帧检查未见人物、图形或文字。",
+        "expansion": "黑场持续约 2.56 s，仅音轨继续。",
+        "accent": "片尾无灯光、无字卡、无落版。",
+        "recovery": "36.309 s 文件结束。"
+      },
+      "formation_or_facing": "全黑空画面。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frames",
+        "contact_sheet"
+      ],
+      "evidence_frames": [
+        "00:34.000",
+        "00:35.000",
+        "00:36.000"
+      ],
+      "notes": "目标片在该时间窗口安排最终漫画定格与收束。"
+    }
+  ],
+  "camera": [
+    {
+      "time": 0.0,
+      "shot_size": "胸上近景",
+      "height_distance": "眼平、约 0.6–0.9 m",
+      "movement": "人物主动前倾；镜头极慢推近",
+      "motivation": "制造直接对镜的邀请感",
+      "evidence_frame": "00:00.500",
+      "fact_state": "observed"
+    },
+    {
+      "time": 2.0,
+      "shot_size": "脸部近景到手掌遮镜",
+      "height_distance": "约 0.3–0.6 m，手指可触镜",
+      "movement": "轻微手持漂移，人物手掌推近镜头形成遮挡",
+      "motivation": "用遮镜完成节拍式转场",
+      "evidence_frame": "00:04.500",
+      "fact_state": "observed"
+    },
+    {
+      "time": 5.5,
+      "shot_size": "低机位全身/腿部",
+      "height_distance": "约 0.3–0.6 m，贴地仰拍",
+      "movement": "随高抬腿快速上摇，踢腿收回时甩镜",
+      "motivation": "放大腿部弧线与高度",
+      "evidence_frame": "00:06.500",
+      "fact_state": "observed"
+    },
+    {
+      "time": 8.5,
+      "shot_size": "背部中景→腿部/全身鱼眼",
+      "height_distance": "近距离约 0.5 m 或俯视约 2 m",
+      "movement": "硬切加快速变焦/仰俯切换",
+      "motivation": "制造快节奏视觉冲击",
+      "evidence_frame": "00:09.000",
+      "fact_state": "observed"
+    },
+    {
+      "time": 12.5,
+      "shot_size": "礼盒中景与手部/腿部特写",
+      "height_distance": "约 0.5–1.0 m",
+      "movement": "小幅推近与俯拍，手压镜时贴镜",
+      "motivation": "呈现礼盒开合与手部节奏",
+      "evidence_frame": "00:13.000",
+      "fact_state": "observed"
+    },
+    {
+      "time": 14.5,
+      "shot_size": "全身中景（红底/浅底）",
+      "height_distance": "约 2.0–3.0 m，眼平",
+      "movement": "固定或极轻推，17.2 s 切浅底后小幅上摇",
+      "motivation": "清楚展示手势与全身姿态",
+      "evidence_frame": "00:15.500",
+      "fact_state": "observed"
+    },
+    {
+      "time": 20.5,
+      "shot_size": "腰胯/腿部近景与面部极近微距",
+      "height_distance": "约 0.2–0.7 m，极近",
+      "movement": "快速切换景别，镜头贴近身体局部；24.8 s 红球逼近镜头",
+      "motivation": "用极近景与道具推镜制造节奏峰点",
+      "evidence_frame": "00:23.000",
+      "fact_state": "observed"
+    },
+    {
+      "time": 25.0,
+      "shot_size": "手掌贴镜微距、蝴蝶结特写、剪影与黑底中景",
+      "height_distance": "0.1–2.5 m 之间急变",
+      "movement": "硬切、微距推近、甩镜与遮镜转场交替",
+      "motivation": "把细节、图形闪切和人物动作编成密集节奏",
+      "evidence_frame": "00:27.500",
+      "fact_state": "observed"
+    },
+    {
+      "time": 29.0,
+      "shot_size": "黑底全身中景",
+      "height_distance": "约 2.0–2.5 m，平视",
+      "movement": "基本固定；人物手掌向镜头覆盖完成遮镜",
+      "motivation": "用静止让挥手与遮镜更清楚",
+      "evidence_frame": "00:31.500",
+      "fact_state": "observed"
+    }
+  ],
+  "editing_effects": [
+    {
+      "in": 5.0,
+      "type": "other",
+      "duration": 0.2,
+      "overlay": "手掌与红心遮满镜头，画面切红",
+      "return_to_live": "硬切到白瓷砖墙低机位",
+      "onset": 4.8,
+      "fact_state": "observed"
+    },
+    {
+      "in": 14.5,
+      "type": "other",
+      "duration": 0.3,
+      "overlay": "手部特写快闪与红底全身硬切",
+      "return_to_live": "15.0 s 红底全身站定",
+      "onset": 14.5,
+      "fact_state": "observed"
+    },
+    {
+      "in": 27.5,
+      "type": "comic",
+      "duration": 0.5,
+      "overlay": "红色半色调圆点放射图案在人物与礼盒后爆开",
+      "return_to_live": "28.0 s 回到白底红剪影与银色布料",
+      "onset": 27.5,
+      "fact_state": "observed"
+    },
+    {
+      "in": 27.9,
+      "type": "other",
+      "duration": 0.5,
+      "overlay": "白底红色双腿剪影图形，随后银色布料斜向扫过",
+      "return_to_live": "28.6 s 黑底人物恢复",
+      "onset": 27.9,
+      "fact_state": "observed"
+    },
+    {
+      "in": 33.2,
+      "type": "other",
+      "duration": 0.5,
+      "overlay": "手掌遮满镜头后切纯黑",
+      "return_to_live": "无恢复，保持黑场至片尾",
+      "onset": 33.2,
+      "fact_state": "observed"
+    }
+  ],
+  "facts": [
+    {
+      "fact": "源片为 1080×1920、60 fps、36.309 s 竖屏快切短片；有效画面止于约 33.75 s，之后为纯黑。",
+      "state": "observed",
+      "channels": [
+        "ffprobe",
+        "frames"
+      ],
+      "enters_prompt": true,
+      "note": "目标片中 SEG03–SEG06 对应 V02 的 0–36.309 s 窗口；末段黑场改为最终漫画终幕。"
+    },
+    {
+      "fact": "源画面右上角全程可见 PixVerse V7 水印。",
+      "state": "observed",
+      "channels": [
+        "frames"
+      ],
+      "enters_prompt": true,
+      "note": "仅作为清洁画面的禁止项；目标片无水印、无 UI、无文字。"
+    },
+    {
+      "fact": "有效画面全部由单名成年女性表演，场景与造型随快切变化，含红底、白瓷砖、黑底、浅底与纯红图形背景。",
+      "state": "observed",
+      "channels": [
+        "frames"
+      ],
+      "enters_prompt": true,
+      "note": "保留单人快切与多空间节奏；目标片统一在霓虹机库体系内变化。"
+    },
+    {
+      "fact": "节拍骨架约 143.55 BPM，onset 密集（126 个）；在 5.0、8.0、11.0、14.5、18.0、20.5、25.0、29.0、33.75 s 处有主要段落变化。",
+      "state": "observed",
+      "channels": [
+        "audio_analysis",
+        "scene_detect",
+        "frames"
+      ],
+      "enters_prompt": true,
+      "note": "作为 SEG03–SEG06 的舞蹈与剪切节奏依据，不写进视频提示词的具体 BPM 数值。"
+    },
+    {
+      "fact": "源造型包含圣诞帽、鹿角、红鼻头、白手套、格子裙、条纹袜、裸露腿部与礼盒。",
+      "state": "observed",
+      "channels": [
+        "frames"
+      ],
+      "enters_prompt": false,
+      "note": "全部禁止继承；目标造型只用 <Picture 1> 的红色插入服与红色高跟踝靴。"
+    },
+    {
+      "fact": "源片包含多处低角度腿部/裆部特写、吐舌/眨眼近景、红鼻头贴镜等低俗化或幼态化取景。",
+      "state": "observed",
+      "channels": [
+        "frames"
+      ],
+      "enters_prompt": false,
+      "note": "禁止复刻；目标改为时装舞蹈的全身线条、手部节奏与非性化局部细节。"
+    },
+    {
+      "fact": "源片有多处指向镜头、比心、双拇指、手掌遮镜、高踢腿、坐箱、礼盒开合、红半色调放射、红剪影、银色布料与挥手动作。",
+      "state": "observed",
+      "channels": [
+        "frames"
+      ],
+      "enters_prompt": true,
+      "note": "作为 SEG03–SEG06 的动作/剪辑母题，全部用明日香身份与霓虹机库语境重编。"
+    },
+    {
+      "fact": "Whisper 误判高棉语且无可用歌词；音轨按无歌词器乐处理。",
+      "state": "observed",
+      "channels": [
+        "asr"
+      ],
+      "enters_prompt": true,
+      "note": "不做口型、不加唱词；最终由 ACE Cover 统一成器乐配乐。"
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "快切镜头的精确切点只在 0.5 s 步长与场景检测候选上核对，未逐帧穷举。",
+      "impact": "无法逐帧复刻剪辑；只能按主要动作/色彩段重编。",
+      "decision_needed": false,
+      "resolution": "翻拍允许改写剪辑；SEG03–SEG06 的段落边界取主要场景变化点 8.0 / 20.0 / 33.0 s。"
+    },
+    {
+      "gap": "V02 音轨来源与完整节拍结构未做更细分层（副歌/桥段未定名）。",
+      "impact": "ACE Cover 的段落提示只能用能量与 BPM 变化描述。",
+      "decision_needed": false,
+      "resolution": "先以拼接参考母带跑 ACE Cover，生成后再实测拍点并复核段落同步。"
+    },
+    {
+      "gap": "33.75–36.309 s 为纯黑，源片没有结束画面。",
+      "impact": "若直接照搬会在成片留下 2.5 s 空黑。",
+      "decision_needed": false,
+      "resolution": "以 <Picture 1/2/3> 设计 3.3 s 的漫画对半终幕与黑场收束。"
+    },
+    {
+      "gap": "源片的低俗化取景与用户此前明确反感的风格一致，是否全部去掉需由导演判断。",
+      "impact": "决定翻拍艺术等级与平台可接受度。",
+      "decision_needed": false,
+      "resolution": "导演依据用户“提高艺术性”与长期约束，全部去除性化构图、幼态道具与节庆装扮，改用时装舞蹈与机甲图形。"
+    }
+  ],
+  "speculation": [
+    {
+      "claim": "V02 是面向短视频平台的 AI 生成快剪舞蹈/换装素材，而非单次连续实拍。",
+      "basis": "每段场景和服装不连续，多个镜头具有生成式换装特征，右上角带 PixVerse V7 水印。",
+      "candidate_explanations": [
+        "使用 PixVerse 等图/视频生成工具分段生成后快剪",
+        "真人快剪视频再加生成式补帧/换装",
+        "多段 AI 素材混合再加水印"
+      ]
+    },
+    {
+      "claim": "源片的高踢腿、坐箱、手掌遮镜和红半色调放射是按音乐重拍排布的。",
+      "basis": "主要动作峰值与场景检测集中在约 0.42 s 的拍点倍数附近，音频 onset 密集。",
+      "candidate_explanations": [
+        "剪辑时按 BPM 对拍",
+        "生成模型本身按节拍提示词生成",
+        "巧合的动作节律"
+      ]
+    }
+  ]
+}

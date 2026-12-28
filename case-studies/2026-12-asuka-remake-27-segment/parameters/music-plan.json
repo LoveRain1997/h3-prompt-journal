@@ -1,0 +1,56 @@
+{
+  "schema": "director-intent/v1",
+  "task_type": "music/cover",
+  "title": "ASUKA // SURFACE TENSION (V01+V02 combined score)",
+  "purpose": "为《明日香 · 厚涂降临 × 霓虹机库翻拍》提供一条统一的 56.476 s 器乐配乐；前 20.167 s 承接厚涂实体化/降临，后 36.309 s 承接霓虹机库舞蹈/漫画剪辑，末段服务漫画终幕。",
+  "mode": "cover",
+  "target_duration_seconds": 56.476,
+  "source_structure": [
+    {
+      "part": "PART A / MATERIALIZATION",
+      "start": 0.0,
+      "end": 20.167,
+      "source": "V01",
+      "measured_bpm": 117.45,
+      "character": "dark cinematic synthwave / industrial pulse; sparse onsets; slow build to reveal; no confirmed lyrics"
+    },
+    {
+      "part": "PART B / DANCE + MANGA FINALE",
+      "start": 20.167,
+      "end": 56.476,
+      "source": "V02",
+      "measured_bpm": 143.55,
+      "character": "bright high-energy electro-pop / hyperpop dance; dense onsets (126); visual content ends 53.917 s; final 2.559 s was black in source and is re-authored as a manga split finale"
+    }
+  ],
+  "reference_audio": "assets/audio/asuka_source_concat_reference.wav",
+  "caption": "Dark-to-bright cinematic EDM cover and re-orchestration of a two-part reference: first 20 seconds a slow dark industrial-synthwave materialization build with sub-bass pulse, metallic scrapes, glassy pads and rising white-noise swells; at 20.17 seconds the track lifts into a sharp 144 BPM electro-pop / hyperpop dance section with four-on-the-floor kick, gated snare, rubber bassline, syncopated plucks, brass-like synth stabs and handclaps; final 3.3 seconds a bright suspended synth tail with a thin cyan shimmer. Instrumental, no lead vocal, no narrator, no sound effects that obscure the beat; follow the reference's two-part energy contour, section pauses and dance accents; glossy, high-fashion, futuristic red/black neon palette. Cover the supplied reference audio and keep its overall structure and duration.",
+  "music_control": {
+    "reference_audio": {
+      "source": "assets/audio/asuka_source_concat_reference.wav",
+      "preserve": [
+        "two-part structure and the 20.167 second act transition",
+        "the reference energy contour, major section pauses and final tail",
+        "total duration 56.476 seconds",
+        "instrumental presentation with no lead vocal"
+      ],
+      "allow_changes": [
+        "instrumentation and timbre",
+        "drum programming and bass design",
+        "synth texture and stereo width",
+        "mix polish and loudness balance"
+      ],
+      "priority": "required"
+    }
+  },
+  "ace_request": {
+    "backend": "ace",
+    "mode": "cover",
+    "seconds": 56.476,
+    "seed": 20261227,
+    "format": "flac",
+    "control_file": "task/music/music-plan.json",
+    "execute_now": false
+  },
+  "execution_boundary": "本轮只生成请求与预览，不执行 ACE。生成后必须：1) 用 ffprobe 核时长并 conform 到 56.476 s；2) 按 0-10.000 / 10.000-20.167 / 20.167-28.167 / 28.167-40.167 / 40.167-53.167 / 53.167-56.476 s 预切六段 WAV；3) 将 task/build-config.json 的六段 audio_file 从 *_ref.wav 替换为 ACE 成品预切；4) 重测实际 BPM/onset 后再启动视频生成。"
+}

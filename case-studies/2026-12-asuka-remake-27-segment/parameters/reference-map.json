@@ -1,0 +1,346 @@
+{
+  "motion_reference_policy": {
+    "transfer_motion": true,
+    "transfer_camera": true,
+    "transfer_identity": false,
+    "transfer_outfit": false,
+    "transfer_background": false,
+    "transfer_lighting": false,
+    "background_risk": "low",
+    "mitigation": "per_shot_regeneration",
+    "mitigation_note": "源视频不进入任何 Video 槽，只作离线取证与镜头切点。27 段全部由 Picture 1–3 + 文字逐段重绘：仅 SEG20（0.417s 漫画对半插帧）使用 Picture 2/3；其余只用 Picture 1 锁身份/发型/服装/鞋履与霓虹机库。源人物服装、水印、节庆道具无像素通道进入生成，风险 low。"
+  },
+  "references": [
+    {
+      "id": "REF01",
+      "slot": "<Picture 1>",
+      "picture": 1,
+      "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+      "role": [
+        "identity_costume",
+        "world_master"
+      ],
+      "scopes": [
+        "SEG01",
+        "SEG02",
+        "SEG03",
+        "SEG04",
+        "SEG05",
+        "SEG06",
+        "SEG07",
+        "SEG08",
+        "SEG09",
+        "SEG10",
+        "SEG11",
+        "SEG12",
+        "SEG13",
+        "SEG14",
+        "SEG15",
+        "SEG16",
+        "SEG17",
+        "SEG18",
+        "SEG19",
+        "SEG20",
+        "SEG21",
+        "SEG22",
+        "SEG23",
+        "SEG24",
+        "SEG25",
+        "SEG26",
+        "SEG27"
+      ],
+      "notes": "用户点名的完整女主全身图。全片唯一身份、身材、橙色双马尾、红色 A10 发夹、红色插入服、红色高跟踝靴与霓虹机库母场景权威。脸部只允许以“the face shown in <Picture 1>”引用，不在提示词里写五官。"
+    },
+    {
+      "id": "REF02",
+      "slot": "<Picture 2>",
+      "picture": 2,
+      "file": "assets/images/ref02_asuka_mecha_mask_half.png",
+      "role": [
+        "prop",
+        "style"
+      ],
+      "scopes": [
+        "SEG20"
+      ],
+      "notes": "用户点名的红色机甲与少女对半肖像，已裁为左侧 500×1536 的无脸机甲半侧（红机甲面具/头盔、肩甲与胸甲板片、橙色发丝；不含眼睛、皮肤或面部）。只提供红色机甲面具/头盔、肩甲板片与对半构图母题；不是第二个人，也不提供明日香的身份、脸、服装或鞋履。"
+    },
+    {
+      "id": "REF03",
+      "slot": "<Picture 3>",
+      "picture": 3,
+      "file": "assets/images/ref03_asuka_manga_texture.png",
+      "role": [
+        "style"
+      ],
+      "scopes": [
+        "SEG20"
+      ],
+      "notes": "用户点名的漫画风对半截图，先裁掉顶部文字，再裁为左侧 700×1036 的红黑橙墨线/碎片纹理带（不含眼睛、面部或完整头肩）。只提供红黑白高对比墨线、碎片/网点式纹理与对半构图语言；不提供身份、发型、服装、鞋履、场景，不得复现任何文字、对白框或分格线。"
+    }
+  ],
+  "per_segment": {
+    "SEG01": {
+      "inherit_from": null
+    },
+    "SEG02": {
+      "inherit_from": null
+    },
+    "SEG03": {
+      "inherit_from": null
+    },
+    "SEG04": {
+      "inherit_from": null
+    },
+    "SEG05": {
+      "inherit_from": null
+    },
+    "SEG06": {
+      "inherit_from": null
+    },
+    "SEG07": {
+      "inherit_from": null
+    },
+    "SEG08": {
+      "inherit_from": null
+    },
+    "SEG09": {
+      "inherit_from": null
+    },
+    "SEG10": {
+      "inherit_from": null
+    },
+    "SEG11": {
+      "inherit_from": null
+    },
+    "SEG12": {
+      "inherit_from": null
+    },
+    "SEG13": {
+      "inherit_from": null
+    },
+    "SEG14": {
+      "inherit_from": null
+    },
+    "SEG15": {
+      "inherit_from": null
+    },
+    "SEG16": {
+      "inherit_from": null
+    },
+    "SEG17": {
+      "inherit_from": null
+    },
+    "SEG18": {
+      "inherit_from": null
+    },
+    "SEG19": {
+      "inherit_from": null
+    },
+    "SEG20": {
+      "inherit_from": null
+    },
+    "SEG21": {
+      "inherit_from": null
+    },
+    "SEG22": {
+      "inherit_from": null
+    },
+    "SEG23": {
+      "inherit_from": null
+    },
+    "SEG24": {
+      "inherit_from": null
+    },
+    "SEG25": {
+      "inherit_from": null
+    },
+    "SEG26": {
+      "inherit_from": null
+    },
+    "SEG27": {
+      "inherit_from": null
+    }
+  },
+  "video_ref": null,
+  "audio_ref": null,
+  "subjects": [
+    {
+      "id": "<Subject 1>",
+      "initial_position": "center",
+      "name": "明日香 (Asuka)",
+      "identity_anchors": {
+        "face": "the face shown in <Picture 1>; reference-only for manual checking; never described in H3 prompt text",
+        "hair": "orange twin-tail hair with red A10-style hair ornaments exactly as <Picture 1>",
+        "outfit": "glossy red form-fitting plugsuit with blue collar ring, orange chest armor, green collar/chest stripes, black sleeves and side panels, chest 02 marking, red gloves with gold wrist cuffs exactly as <Picture 1>",
+        "body": "adult athletic female body proportions exactly as <Picture 1>"
+      },
+      "picture": "<Picture 1>",
+      "identity_source": "user_confirmed"
+    }
+  ],
+  "spatial_relations": [
+    "全片任何一帧只有一名人类：<Subject 1>；禁止第二表演者、双胞胎、克隆、镜面分身、背景舞者或第二个人形剪影。",
+    "红色机甲面具/肩甲始终为非人类机械：只在背景深处或漫画对半构图的左半出现，绝不构成第二人。",
+    "单人主体在舞蹈镜头中始终为视觉中心，不与任何其他人类共享景框。"
+  ],
+  "picture_subject_map": {
+    "<Picture 1>": "<Subject 1>"
+  },
+  "assets": [
+    {
+      "label": "REF01 明日香全身站立于霓虹机库",
+      "role": "identity_costume",
+      "roles": [
+        "identity_costume",
+        "world_master"
+      ],
+      "source": "assets/images/ref01_asuka_hangar_fullbody.png",
+      "asset_id": "ref01_asuka_hangar_fullbody",
+      "character_id": "<Subject 1>",
+      "authority_dimensions": [
+        "identity",
+        "hair",
+        "body_proportions",
+        "complete_outfit",
+        "footwear",
+        "night_hangar_base_world"
+      ],
+      "appearance_coverage": {
+        "neckline": "high blue collar ring at the neck exactly as <Picture 1>",
+        "silhouette": "glossy red form-fitting one-piece plugsuit with orange chest armor plates and black sleeves/side panels",
+        "sleeves": "long red-and-black sleeves ending in red gloves with gold wrist cuffs",
+        "slit": "no skirt and no slit; one-piece plugsuit",
+        "sheerness": "opaque glossy red suit; no sheer stockings",
+        "tightness": "form-fitting",
+        "hem": "suit legs meet glossy red high-heeled ankle boots; no skirt hem, no knee-high boot shaft",
+        "footwear": "glossy red high-heeled ankle boots with block heels exactly as <Picture 1>; never replaced by knee-high boots, sneakers, dance flats or other shoes",
+        "skin_exposure": "only the face, neck and hands visible; no added bare legs or sheer stockings outside the suit"
+      },
+      "appearance_note": "脸部仅作人工核对；H3 提示词只写 the face shown in <Picture 1>，零五官、零肤色、零表情描写。非五官锚点用橙色双马尾、红色 A10 发夹、红色插入服与红色高跟踝靴。",
+      "effective_scope": [
+        "SEG01",
+        "SEG02",
+        "SEG03",
+        "SEG04",
+        "SEG05",
+        "SEG06",
+        "SEG07",
+        "SEG08",
+        "SEG09",
+        "SEG10",
+        "SEG11",
+        "SEG12",
+        "SEG13",
+        "SEG14",
+        "SEG15",
+        "SEG16",
+        "SEG17",
+        "SEG18",
+        "SEG19",
+        "SEG20",
+        "SEG21",
+        "SEG22",
+        "SEG23",
+        "SEG24",
+        "SEG25",
+        "SEG26",
+        "SEG27"
+      ],
+      "controls": [
+        "identity and face reference",
+        "orange twin-tail hair and red hair ornaments",
+        "body proportions",
+        "complete red plugsuit outfit",
+        "red heeled ankle boots",
+        "neon hangar base world and palette"
+      ],
+      "preserve": [
+        "the exact identity and face shown in <Picture 1>",
+        "orange twin tails with red A10-style hair ornaments",
+        "glossy red plugsuit with blue collar ring, orange chest armor, green collar/chest stripes, black sleeves and side panels, chest 02 marking",
+        "red gloves with gold wrist cuffs",
+        "glossy red high-heeled ankle boots with block heels",
+        "dark neon industrial hangar base world with wet floor and steel gantries"
+      ],
+      "forbid": [
+        "second human performer, double, clone, reflection or silhouette of another person",
+        "source person's blonde hair, school uniform, black knee-high boots, wand, or snake badge",
+        "Santa hat, antler headband, red nose, white gloves, plaid skirt, striped stockings or gift-box costume",
+        "changing shoes away from the red heeled ankle boots of <Picture 1>",
+        "substituting the face or body with <Picture 2> or <Picture 3>",
+        "any visible text, subtitles, logo, UI, platform watermark or speech bubble"
+      ],
+      "scope": "全片 SEG01–SEG27；唯一身份/发型/服装/鞋履/场景母版权威"
+    },
+    {
+      "label": "REF02 红色机甲面具与肩甲无脸半侧（裁切）",
+      "role": "prop",
+      "roles": [
+        "prop",
+        "style"
+      ],
+      "source": "assets/images/ref02_asuka_mecha_mask_half.png",
+      "asset_id": "ref02_asuka_mecha_mask_half",
+      "authority_dimensions": [
+        "mecha_mask_armor_design",
+        "split_portrait_motif"
+      ],
+      "effective_scope": [
+        "SEG20"
+      ],
+      "controls": [
+        "red mecha mask/helmet, armored shoulder and chest plate design",
+        "half-mask / half-human split-portrait graphic motif"
+      ],
+      "preserve": [
+        "red mecha mask silhouette, dark eye-slit and armor plate language",
+        "clean vertical split between mecha-mask half and Subject 1 half"
+      ],
+      "forbid": [
+        "any face, eye, skin or human head copied from this reference (the crop contains no face)",
+        "second human performer",
+        "identity, hair, outfit or footwear of Asuka taken from this image",
+        "taking the background or lighting as the scene authority",
+        "reproducing the image as a full-frame live-action copy"
+      ],
+      "scope": "仅 SEG20 0.417s 漫画对半插帧左半：无脸机甲面具/头盔与肩甲板片；不作身份/服装/鞋履权威，不作为第二人"
+    },
+    {
+      "label": "REF03 明日香漫画风纹理带（去字无脸裁切）",
+      "role": "style",
+      "roles": [
+        "style"
+      ],
+      "source": "assets/images/ref03_asuka_manga_texture.png",
+      "asset_id": "ref03_asuka_manga_texture",
+      "authority_dimensions": [
+        "manga_ink_style",
+        "shard_texture",
+        "halftone_texture",
+        "split_portrait_composition"
+      ],
+      "effective_scope": [
+        "SEG20"
+      ],
+      "controls": [
+        "high-contrast black/red/white/orange ink and shard texture",
+        "halftone dot shading and graphic grain",
+        "vertical split-portrait graphic language"
+      ],
+      "preserve": [
+        "graphic ink-and-halftone surface texture",
+        "red/black/white high-contrast palette",
+        "split-portrait composition energy"
+      ],
+      "forbid": [
+        "any text, lettering, speech bubble, panel border or paper margin",
+        "the original screenshot label 电脑桌面效果图",
+        "second human being",
+        "copying any face, hairstyle, costume or footwear from this texture crop",
+        "full-film use as a flat anime filter"
+      ],
+      "scope": "仅 SEG20 0.417s 漫画对半插帧纹理；只在短暂平面插帧内生效"
+    }
+  ]
+}

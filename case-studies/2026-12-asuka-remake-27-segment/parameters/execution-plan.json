@@ -1,0 +1,2641 @@
+{
+  "schema_version": "execution-plan/v1",
+  "source_spec": "task/shot-spec.json",
+  "transfer_plan": "master/transfer-plan.json",
+  "mode": "faithful_remake",
+  "authority_policy": {
+    "timeline": "preserve",
+    "cuts": "preserve",
+    "camera": "preserve",
+    "action": "preserve",
+    "allow_shorten": false,
+    "allow_add_cuts": false,
+    "allow_drop_actions": false,
+    "authorized_changes": []
+  },
+  "sources": [
+    {
+      "source_id": "V01",
+      "file": "inputs/source_videos/V01_y55TodiM.mp4",
+      "sha256": "cdfa2f68c5482aea0127e2d3f2dce75084326e4d9444f1329bbbc4acee9259c6",
+      "duration": 20.167,
+      "fps": 60.0
+    },
+    {
+      "source_id": "V02",
+      "file": "inputs/source_videos/V02_nM1DqUjt.mp4",
+      "sha256": "d7a7000825773e25fd5db1890a709684d483f40c8891f49526bc52d2fb4a30b4",
+      "duration": 36.309,
+      "fps": 60.0
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "V01-SH01",
+      "source": "V01",
+      "kind": "continuous_take",
+      "source_start": 0.0,
+      "source_end": 20.167,
+      "fragments": [
+        {
+          "job_id": "SEG01",
+          "source_start": 0.0,
+          "source_end": 6.5,
+          "timeline_start": 0.0,
+          "timeline_end": 6.5,
+          "grouped_with": []
+        },
+        {
+          "job_id": "SEG02",
+          "source_start": 6.5,
+          "source_end": 15.5,
+          "timeline_start": 6.5,
+          "timeline_end": 15.5,
+          "grouped_with": []
+        },
+        {
+          "job_id": "SEG03",
+          "source_start": 15.5,
+          "source_end": 20.167,
+          "timeline_start": 15.5,
+          "timeline_end": 20.167,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH01",
+      "source": "V02",
+      "kind": "normal",
+      "source_start": 0.0,
+      "source_end": 5.083,
+      "fragments": [
+        {
+          "job_id": "SEG04",
+          "source_start": 0.0,
+          "source_end": 5.083,
+          "timeline_start": 20.167,
+          "timeline_end": 25.25,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH02",
+      "source": "V02",
+      "kind": "normal",
+      "source_start": 5.083,
+      "source_end": 7.617,
+      "fragments": [
+        {
+          "job_id": "SEG05",
+          "source_start": 5.083,
+          "source_end": 7.617,
+          "timeline_start": 25.25,
+          "timeline_end": 27.784,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH03",
+      "source": "V02",
+      "kind": "normal",
+      "source_start": 7.617,
+      "source_end": 8.467,
+      "fragments": [
+        {
+          "job_id": "SEG06",
+          "source_start": 7.617,
+          "source_end": 8.467,
+          "timeline_start": 27.784,
+          "timeline_end": 28.634,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH04",
+      "source": "V02",
+      "kind": "micro_cut",
+      "source_start": 8.467,
+      "source_end": 8.883,
+      "fragments": [
+        {
+          "job_id": "SEG07",
+          "source_start": 8.467,
+          "source_end": 8.883,
+          "timeline_start": 28.634,
+          "timeline_end": 29.05,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH05",
+      "source": "V02",
+      "kind": "micro_cut",
+      "source_start": 8.883,
+      "source_end": 9.733,
+      "fragments": [
+        {
+          "job_id": "SEG08",
+          "source_start": 8.883,
+          "source_end": 9.733,
+          "timeline_start": 29.05,
+          "timeline_end": 29.9,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH06",
+      "source": "V02",
+      "kind": "normal",
+      "source_start": 9.733,
+      "source_end": 10.983,
+      "fragments": [
+        {
+          "job_id": "SEG09",
+          "source_start": 9.733,
+          "source_end": 10.983,
+          "timeline_start": 29.9,
+          "timeline_end": 31.15,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH07",
+      "source": "V02",
+      "kind": "normal",
+      "source_start": 10.983,
+      "source_end": 11.833,
+      "fragments": [
+        {
+          "job_id": "SEG10",
+          "source_start": 10.983,
+          "source_end": 11.833,
+          "timeline_start": 31.15,
+          "timeline_end": 32.0,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH08",
+      "source": "V02",
+      "kind": "normal",
+      "source_start": 11.833,
+      "source_end": 14.133,
+      "fragments": [
+        {
+          "job_id": "SEG11",
+          "source_start": 11.833,
+          "source_end": 14.133,
+          "timeline_start": 32.0,
+          "timeline_end": 34.3,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH09",
+      "source": "V02",
+      "kind": "micro_cut",
+      "source_start": 14.133,
+      "source_end": 15.2,
+      "fragments": [
+        {
+          "job_id": "SEG12",
+          "source_start": 14.133,
+          "source_end": 15.2,
+          "timeline_start": 34.3,
+          "timeline_end": 35.367,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH10",
+      "source": "V02",
+      "kind": "normal",
+      "source_start": 15.2,
+      "source_end": 17.717,
+      "fragments": [
+        {
+          "job_id": "SEG13",
+          "source_start": 15.2,
+          "source_end": 17.717,
+          "timeline_start": 35.367,
+          "timeline_end": 37.884,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH11",
+      "source": "V02",
+      "kind": "normal",
+      "source_start": 17.717,
+      "source_end": 18.983,
+      "fragments": [
+        {
+          "job_id": "SEG14",
+          "source_start": 17.717,
+          "source_end": 18.983,
+          "timeline_start": 37.884,
+          "timeline_end": 39.15,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH12",
+      "source": "V02",
+      "kind": "normal",
+      "source_start": 18.983,
+      "source_end": 20.25,
+      "fragments": [
+        {
+          "job_id": "SEG15",
+          "source_start": 18.983,
+          "source_end": 20.25,
+          "timeline_start": 39.15,
+          "timeline_end": 40.417,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH13",
+      "source": "V02",
+      "kind": "normal",
+      "source_start": 20.25,
+      "source_end": 21.283,
+      "fragments": [
+        {
+          "job_id": "SEG16",
+          "source_start": 20.25,
+          "source_end": 21.283,
+          "timeline_start": 40.417,
+          "timeline_end": 41.45,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH14",
+      "source": "V02",
+      "kind": "normal",
+      "source_start": 21.283,
+      "source_end": 21.917,
+      "fragments": [
+        {
+          "job_id": "SEG17",
+          "source_start": 21.283,
+          "source_end": 21.917,
+          "timeline_start": 41.45,
+          "timeline_end": 42.084,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH15",
+      "source": "V02",
+      "kind": "normal",
+      "source_start": 21.917,
+      "source_end": 22.767,
+      "fragments": [
+        {
+          "job_id": "SEG18",
+          "source_start": 21.917,
+          "source_end": 22.767,
+          "timeline_start": 42.084,
+          "timeline_end": 42.934,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH16",
+      "source": "V02",
+      "kind": "normal",
+      "source_start": 22.767,
+      "source_end": 24.85,
+      "fragments": [
+        {
+          "job_id": "SEG19",
+          "source_start": 22.767,
+          "source_end": 24.85,
+          "timeline_start": 42.934,
+          "timeline_end": 45.017,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH17",
+      "source": "V02",
+      "kind": "normal",
+      "source_start": 24.85,
+      "source_end": 25.267,
+      "fragments": [
+        {
+          "job_id": "SEG20",
+          "source_start": 24.85,
+          "source_end": 25.267,
+          "timeline_start": 45.017,
+          "timeline_end": 45.434,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH18",
+      "source": "V02",
+      "kind": "micro_cut",
+      "source_start": 25.267,
+      "source_end": 25.883,
+      "fragments": [
+        {
+          "job_id": "SEG21",
+          "source_start": 25.267,
+          "source_end": 25.883,
+          "timeline_start": 45.434,
+          "timeline_end": 46.05,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH19",
+      "source": "V02",
+      "kind": "micro_cut",
+      "source_start": 25.883,
+      "source_end": 26.75,
+      "fragments": [
+        {
+          "job_id": "SEG22",
+          "source_start": 25.883,
+          "source_end": 26.75,
+          "timeline_start": 46.05,
+          "timeline_end": 46.917,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH20",
+      "source": "V02",
+      "kind": "micro_cut",
+      "source_start": 26.75,
+      "source_end": 27.467,
+      "fragments": [
+        {
+          "job_id": "SEG23",
+          "source_start": 26.75,
+          "source_end": 27.467,
+          "timeline_start": 46.917,
+          "timeline_end": 47.634,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH21",
+      "source": "V02",
+      "kind": "micro_cut",
+      "source_start": 27.467,
+      "source_end": 28.067,
+      "fragments": [
+        {
+          "job_id": "SEG24",
+          "source_start": 27.467,
+          "source_end": 28.067,
+          "timeline_start": 47.634,
+          "timeline_end": 48.234,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH22",
+      "source": "V02",
+      "kind": "micro_cut",
+      "source_start": 28.067,
+      "source_end": 28.633,
+      "fragments": [
+        {
+          "job_id": "SEG25",
+          "source_start": 28.067,
+          "source_end": 28.633,
+          "timeline_start": 48.234,
+          "timeline_end": 48.8,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH23",
+      "source": "V02",
+      "kind": "normal",
+      "source_start": 28.633,
+      "source_end": 33.633,
+      "fragments": [
+        {
+          "job_id": "SEG26",
+          "source_start": 28.633,
+          "source_end": 33.633,
+          "timeline_start": 48.8,
+          "timeline_end": 53.8,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    },
+    {
+      "shot_id": "V02-SH24",
+      "source": "V02",
+      "kind": "normal",
+      "source_start": 33.633,
+      "source_end": 36.309,
+      "fragments": [
+        {
+          "job_id": "SEG27",
+          "source_start": 33.633,
+          "source_end": 36.309,
+          "timeline_start": 53.8,
+          "timeline_end": 56.476,
+          "grouped_with": []
+        }
+      ],
+      "complete": true
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "SEG01",
+      "job_index": 1,
+      "source": "V01",
+      "source_start": 0.0,
+      "source_end": 6.5,
+      "source_start_frame": 0,
+      "source_end_frame": 390,
+      "duration": 6.5,
+      "timeline_start": 0.0,
+      "timeline_end": 6.5,
+      "timeline_start_frame": 0,
+      "timeline_end_frame": 156,
+      "frame_count": 156,
+      "prompt_file": "prompts/seg01.md",
+      "prompt_sha256": "9873bbf08aa00b90840b48b58269dd53f4d18ee6c6d516a27a44638a7045d4a1",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "chain",
+        "rationale": {
+          "visual_problem": "V01 0.000–6.500s 连续长镜窗口（6.500s）：厚涂降世 · 红靴→双腿→腰腹（连续上摇长镜）。不压缩源长镜，不造多镜。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履；Ref2VA 在单段内保持厚涂颜料逐区实体化的连续镜头与真实物理摄影机运动。",
+          "why_keyframes": "连续长镜不靠首尾关键帧压缩；按源片窗口内时间轴写动作与镜头。",
+          "why_not_others": "i2va/fl2va 会固定硬首帧并限制连续变形；不使用源视频槽，Ref2VA 单段重写最稳。"
+        },
+        "continuation": {
+          "mechanism": "prompt_state_chain",
+          "notes": "CF Ref2VA 独立窗口生成，未接 AddGuide/视频槽；以源时间窗连续阶段与段末状态文字交接，成片按 EDL 顺序无裁切拼接。"
+        }
+      },
+      "continuation": {
+        "mechanism": "prompt_state_chain",
+        "notes": "CF Ref2VA 独立窗口生成，未接 AddGuide/视频槽；以源时间窗连续阶段与段末状态文字交接，成片按 EDL 顺序无裁切拼接。"
+      },
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "continuous_window",
+      "source_shots": [
+        {
+          "shot_id": "V01-SH01",
+          "kind": "continuous_take",
+          "source_start": 0.0,
+          "source_end": 20.167,
+          "local_start": 0.0,
+          "local_end": 6.5,
+          "coverage": "window"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "next_job": "SEG02",
+      "next_bridge": "chain"
+    },
+    {
+      "job_id": "SEG02",
+      "job_index": 2,
+      "source": "V01",
+      "source_start": 6.5,
+      "source_end": 15.5,
+      "source_start_frame": 390,
+      "source_end_frame": 930,
+      "duration": 9.0,
+      "timeline_start": 6.5,
+      "timeline_end": 15.5,
+      "timeline_start_frame": 156,
+      "timeline_end_frame": 372,
+      "frame_count": 216,
+      "prompt_file": "prompts/seg02.md",
+      "prompt_sha256": "b41ceb3e64b2019e6f61bab3a42811dada911f70a5cdf08048ac77736dbaaca7",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "chain",
+        "rationale": {
+          "visual_problem": "V01 6.500–15.500s 连续长镜窗口（9.000s）：厚涂上身→白漆抹镜→颈部头部显形（连续长镜）。不压缩源长镜，不造多镜。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履；Ref2VA 在单段内保持厚涂颜料逐区实体化的连续镜头与真实物理摄影机运动。",
+          "why_keyframes": "连续长镜不靠首尾关键帧压缩；按源片窗口内时间轴写动作与镜头。",
+          "why_not_others": "i2va/fl2va 会固定硬首帧并限制连续变形；不使用源视频槽，Ref2VA 单段重写最稳。"
+        },
+        "continuation": {
+          "mechanism": "prompt_state_chain",
+          "notes": "CF Ref2VA 独立窗口生成，未接 AddGuide/视频槽；以源时间窗连续阶段与段末状态文字交接，成片按 EDL 顺序无裁切拼接。"
+        }
+      },
+      "continuation": {
+        "mechanism": "prompt_state_chain",
+        "notes": "CF Ref2VA 独立窗口生成，未接 AddGuide/视频槽；以源时间窗连续阶段与段末状态文字交接，成片按 EDL 顺序无裁切拼接。"
+      },
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "continuous_window",
+      "source_shots": [
+        {
+          "shot_id": "V01-SH01",
+          "kind": "continuous_take",
+          "source_start": 0.0,
+          "source_end": 20.167,
+          "local_start": 0.0,
+          "local_end": 9.0,
+          "coverage": "window"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG01",
+      "next_job": "SEG03",
+      "next_bridge": "chain"
+    },
+    {
+      "job_id": "SEG03",
+      "job_index": 3,
+      "source": "V01",
+      "source_start": 15.5,
+      "source_end": 20.167,
+      "source_start_frame": 930,
+      "source_end_frame": 1210,
+      "duration": 4.667,
+      "timeline_start": 15.5,
+      "timeline_end": 20.167,
+      "timeline_start_frame": 372,
+      "timeline_end_frame": 484,
+      "frame_count": 112,
+      "prompt_file": "prompts/seg03.md",
+      "prompt_sha256": "4d93e8d05ec4bc0b0666e8b501d240d01fc86af9e77c67e2f229650cedbb0652",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V01 15.500–20.167s 连续长镜窗口（4.667s）：后拉全身→霓虹机库显形→英雄定格（连续长镜）。不压缩源长镜，不造多镜。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履；Ref2VA 在单段内保持厚涂颜料逐区实体化的连续镜头与真实物理摄影机运动。",
+          "why_keyframes": "连续长镜不靠首尾关键帧压缩；按源片窗口内时间轴写动作与镜头。",
+          "why_not_others": "i2va/fl2va 会固定硬首帧并限制连续变形；不使用源视频槽，Ref2VA 单段重写最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "continuous_window",
+      "source_shots": [
+        {
+          "shot_id": "V01-SH01",
+          "kind": "continuous_take",
+          "source_start": 0.0,
+          "source_end": 20.167,
+          "local_start": 0.0,
+          "local_end": 4.667,
+          "coverage": "window"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG02"
+    },
+    {
+      "job_id": "SEG04",
+      "job_index": 4,
+      "source": "V02",
+      "source_start": 0.0,
+      "source_end": 5.083,
+      "source_start_frame": 0,
+      "source_end_frame": 305,
+      "duration": 5.083,
+      "timeline_start": 20.167,
+      "timeline_end": 25.25,
+      "timeline_start_frame": 484,
+      "timeline_end_frame": 606,
+      "frame_count": 122,
+      "prompt_file": "prompts/seg04.md",
+      "prompt_sha256": "3a478631c45dc125ff6281e959244a87f68bbaefc0f44f29463dd8b42a11164a",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 0.000–5.083s 的源镜头/快切组（5.083s）：怼脸鱼眼近景 · 双指触镜。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH01",
+          "kind": "normal",
+          "source_start": 0.0,
+          "source_end": 5.083,
+          "local_start": 0.0,
+          "local_end": 5.083,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "next_job": "SEG05",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG05",
+      "job_index": 5,
+      "source": "V02",
+      "source_start": 5.083,
+      "source_end": 7.617,
+      "source_start_frame": 305,
+      "source_end_frame": 457,
+      "duration": 2.534,
+      "timeline_start": 25.25,
+      "timeline_end": 27.784,
+      "timeline_start_frame": 606,
+      "timeline_end_frame": 667,
+      "frame_count": 61,
+      "prompt_file": "prompts/seg05.md",
+      "prompt_sha256": "97ed4506251144c5c791ba79abe4e41dcce6614484d71f948657f4758e9ec4b0",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 5.083–7.617s 的源镜头/快切组（2.534s）：白光网格墙 · 高侧踢。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH02",
+          "kind": "normal",
+          "source_start": 5.083,
+          "source_end": 7.617,
+          "local_start": 0.0,
+          "local_end": 2.534,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG04",
+      "next_job": "SEG06",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG06",
+      "job_index": 6,
+      "source": "V02",
+      "source_start": 7.617,
+      "source_end": 8.467,
+      "source_start_frame": 457,
+      "source_end_frame": 508,
+      "duration": 0.85,
+      "timeline_start": 27.784,
+      "timeline_end": 28.634,
+      "timeline_start_frame": 667,
+      "timeline_end_frame": 687,
+      "frame_count": 20,
+      "prompt_file": "prompts/seg06.md",
+      "prompt_sha256": "92dba7e6e4911cd5f2a724bfc6544adf52a7fb1d5ac6c3191da788d4939de786",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 7.617–8.467s 的源镜头/快切组（0.850s）：肩后近景 · 过肩回望。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH03",
+          "kind": "normal",
+          "source_start": 7.617,
+          "source_end": 8.467,
+          "local_start": 0.0,
+          "local_end": 0.85,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG05",
+      "next_job": "SEG07",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG07",
+      "job_index": 7,
+      "source": "V02",
+      "source_start": 8.467,
+      "source_end": 8.883,
+      "source_start_frame": 508,
+      "source_end_frame": 533,
+      "duration": 0.416,
+      "timeline_start": 28.634,
+      "timeline_end": 29.05,
+      "timeline_start_frame": 687,
+      "timeline_end_frame": 697,
+      "frame_count": 10,
+      "prompt_file": "prompts/seg07.md",
+      "prompt_sha256": "337228e2bc1b108482d9662c2330b7ce30dd26a621b1ade5e956fbb7abe76ca9",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 8.467–8.883s 的源镜头/快切组（0.416s）：背部腰封细节 · 双快切。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH04",
+          "kind": "micro_cut",
+          "source_start": 8.467,
+          "source_end": 8.883,
+          "local_start": 0.0,
+          "local_end": 0.416,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG06",
+      "next_job": "SEG08",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG08",
+      "job_index": 8,
+      "source": "V02",
+      "source_start": 8.883,
+      "source_end": 9.733,
+      "source_start_frame": 533,
+      "source_end_frame": 584,
+      "duration": 0.85,
+      "timeline_start": 29.05,
+      "timeline_end": 29.9,
+      "timeline_start_frame": 697,
+      "timeline_end_frame": 718,
+      "frame_count": 21,
+      "prompt_file": "prompts/seg08.md",
+      "prompt_sha256": "493c1fe0a42e73afef032a25291fac4d22d1bc75f18dd083257d1f7c78b74c26",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 8.883–9.733s 的源镜头/快切组（0.850s）：腰腹/侧髋/红靴 · 三细节快切。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH05",
+          "kind": "micro_cut",
+          "source_start": 8.883,
+          "source_end": 9.733,
+          "local_start": 0.0,
+          "local_end": 0.85,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG07",
+      "next_job": "SEG09",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG09",
+      "job_index": 9,
+      "source": "V02",
+      "source_start": 9.733,
+      "source_end": 10.983,
+      "source_start_frame": 584,
+      "source_end_frame": 659,
+      "duration": 1.25,
+      "timeline_start": 29.9,
+      "timeline_end": 31.15,
+      "timeline_start_frame": 718,
+      "timeline_end_frame": 748,
+      "frame_count": 30,
+      "prompt_file": "prompts/seg09.md",
+      "prompt_sha256": "2127c21bc125f9e02dfa04c5960620584c8ebd2aee41d19b42984440d8c1a91e",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 9.733–10.983s 的源镜头/快切组（1.250s）：环形白光地面 · 低机位鱼眼全身。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH06",
+          "kind": "normal",
+          "source_start": 9.733,
+          "source_end": 10.983,
+          "local_start": 0.0,
+          "local_end": 1.25,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG08",
+      "next_job": "SEG10",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG10",
+      "job_index": 10,
+      "source": "V02",
+      "source_start": 10.983,
+      "source_end": 11.833,
+      "source_start_frame": 659,
+      "source_end_frame": 710,
+      "duration": 0.85,
+      "timeline_start": 31.15,
+      "timeline_end": 32.0,
+      "timeline_start_frame": 748,
+      "timeline_end_frame": 768,
+      "frame_count": 20,
+      "prompt_file": "prompts/seg10.md",
+      "prompt_sha256": "72a8b4fd2d81b4fea5e8708aadc7e88068198316dba6540a801c8aebd37f4da8",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 10.983–11.833s 的源镜头/快切组（0.850s）：鱼眼脸近景 · 逼近镜头。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH07",
+          "kind": "normal",
+          "source_start": 10.983,
+          "source_end": 11.833,
+          "local_start": 0.0,
+          "local_end": 0.85,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG09",
+      "next_job": "SEG11",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG11",
+      "job_index": 11,
+      "source": "V02",
+      "source_start": 11.833,
+      "source_end": 14.133,
+      "source_start_frame": 710,
+      "source_end_frame": 848,
+      "duration": 2.3,
+      "timeline_start": 32.0,
+      "timeline_end": 34.3,
+      "timeline_start_frame": 768,
+      "timeline_end_frame": 823,
+      "frame_count": 55,
+      "prompt_file": "prompts/seg11.md",
+      "prompt_sha256": "f48adc847a8da47199d41a811af1a8b676673e24252ef7e8873cfb6917d72cd6",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 11.833–14.133s 的源镜头/快切组（2.300s）：红色设备箱 · 落座开盖。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH08",
+          "kind": "normal",
+          "source_start": 11.833,
+          "source_end": 14.133,
+          "local_start": 0.0,
+          "local_end": 2.3,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG10",
+      "next_job": "SEG12",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG12",
+      "job_index": 12,
+      "source": "V02",
+      "source_start": 14.133,
+      "source_end": 15.2,
+      "source_start_frame": 848,
+      "source_end_frame": 912,
+      "duration": 1.067,
+      "timeline_start": 34.3,
+      "timeline_end": 35.367,
+      "timeline_start_frame": 823,
+      "timeline_end_frame": 849,
+      "frame_count": 26,
+      "prompt_file": "prompts/seg12.md",
+      "prompt_sha256": "ff32d2d0a07cc1cd548f1ab5231ae5e9b9ca0a991530a8666b1f383cc235b1f5",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 14.133–15.200s 的源镜头/快切组（1.067s）：设备箱开盖 · 红白快闪。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH09",
+          "kind": "micro_cut",
+          "source_start": 14.133,
+          "source_end": 15.2,
+          "local_start": 0.0,
+          "local_end": 1.067,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG11",
+      "next_job": "SEG13",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG13",
+      "job_index": 13,
+      "source": "V02",
+      "source_start": 15.2,
+      "source_end": 17.717,
+      "source_start_frame": 912,
+      "source_end_frame": 1063,
+      "duration": 2.517,
+      "timeline_start": 35.367,
+      "timeline_end": 37.884,
+      "timeline_start_frame": 849,
+      "timeline_end_frame": 909,
+      "frame_count": 60,
+      "prompt_file": "prompts/seg13.md",
+      "prompt_sha256": "32f70867e668ab21ec8f39deed4e3c1b0c65d476cf681b11b713eac16a6dedc9",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 15.200–17.717s 的源镜头/快切组（2.517s）：红墙全身 · 比心/双拇指/指镜。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH10",
+          "kind": "normal",
+          "source_start": 15.2,
+          "source_end": 17.717,
+          "local_start": 0.0,
+          "local_end": 2.517,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG12",
+      "next_job": "SEG14",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG14",
+      "job_index": 14,
+      "source": "V02",
+      "source_start": 17.717,
+      "source_end": 18.983,
+      "source_start_frame": 1063,
+      "source_end_frame": 1139,
+      "duration": 1.266,
+      "timeline_start": 37.884,
+      "timeline_end": 39.15,
+      "timeline_start_frame": 909,
+      "timeline_end_frame": 940,
+      "frame_count": 31,
+      "prompt_file": "prompts/seg14.md",
+      "prompt_sha256": "426e7f2918263526ada89e0f281985a6a9495873f6ac298da39324250e1e4989",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 17.717–18.983s 的源镜头/快切组（1.266s）：白青灯墙 · 双手框发饰。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH11",
+          "kind": "normal",
+          "source_start": 17.717,
+          "source_end": 18.983,
+          "local_start": 0.0,
+          "local_end": 1.266,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG13",
+      "next_job": "SEG15",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG15",
+      "job_index": 15,
+      "source": "V02",
+      "source_start": 18.983,
+      "source_end": 20.25,
+      "source_start_frame": 1139,
+      "source_end_frame": 1215,
+      "duration": 1.267,
+      "timeline_start": 39.15,
+      "timeline_end": 40.417,
+      "timeline_start_frame": 940,
+      "timeline_end_frame": 970,
+      "frame_count": 30,
+      "prompt_file": "prompts/seg15.md",
+      "prompt_sha256": "389e60e1b69cfe19125e09aa0dd30f0b4dbebe8e5693e0f1c75d08b3820437e3",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 18.983–20.250s 的源镜头/快切组（1.267s）：白墙贴脸 · 凑近收尾。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH12",
+          "kind": "normal",
+          "source_start": 18.983,
+          "source_end": 20.25,
+          "local_start": 0.0,
+          "local_end": 1.267,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG14",
+      "next_job": "SEG16",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG16",
+      "job_index": 16,
+      "source": "V02",
+      "source_start": 20.25,
+      "source_end": 21.283,
+      "source_start_frame": 1215,
+      "source_end_frame": 1277,
+      "duration": 1.033,
+      "timeline_start": 40.417,
+      "timeline_end": 41.45,
+      "timeline_start_frame": 970,
+      "timeline_end_frame": 995,
+      "frame_count": 25,
+      "prompt_file": "prompts/seg16.md",
+      "prompt_sha256": "9faf4fe0629a77fe92c4b3d0ebe133de8549112800c5b4e2972001f29a9c4e39",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 20.250–21.283s 的源镜头/快切组（1.033s）：腰胯转身 · 红手套贴髋。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH13",
+          "kind": "normal",
+          "source_start": 20.25,
+          "source_end": 21.283,
+          "local_start": 0.0,
+          "local_end": 1.033,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG15",
+      "next_job": "SEG17",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG17",
+      "job_index": 17,
+      "source": "V02",
+      "source_start": 21.283,
+      "source_end": 21.917,
+      "source_start_frame": 1277,
+      "source_end_frame": 1315,
+      "duration": 0.634,
+      "timeline_start": 41.45,
+      "timeline_end": 42.084,
+      "timeline_start_frame": 995,
+      "timeline_end_frame": 1010,
+      "frame_count": 15,
+      "prompt_file": "prompts/seg17.md",
+      "prompt_sha256": "84f10627a1b1eefba38de7ec75cef2313e03909f276f2bb31cb525029ab44f36",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 21.283–21.917s 的源镜头/快切组（0.634s）：腰腹正面 · 挺直压缝。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH14",
+          "kind": "normal",
+          "source_start": 21.283,
+          "source_end": 21.917,
+          "local_start": 0.0,
+          "local_end": 0.634,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG16",
+      "next_job": "SEG18",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG18",
+      "job_index": 18,
+      "source": "V02",
+      "source_start": 21.917,
+      "source_end": 22.767,
+      "source_start_frame": 1315,
+      "source_end_frame": 1366,
+      "duration": 0.85,
+      "timeline_start": 42.084,
+      "timeline_end": 42.934,
+      "timeline_start_frame": 1010,
+      "timeline_end_frame": 1030,
+      "frame_count": 20,
+      "prompt_file": "prompts/seg18.md",
+      "prompt_sha256": "c9b2d20bd3dff9ffa590130ae818c98f0646d45868d3a2df8d105ab25a13f278",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 21.917–22.767s 的源镜头/快切组（0.850s）：红靴双腿 · 迈步抬起。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH15",
+          "kind": "normal",
+          "source_start": 21.917,
+          "source_end": 22.767,
+          "local_start": 0.0,
+          "local_end": 0.85,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG17",
+      "next_job": "SEG19",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG19",
+      "job_index": 19,
+      "source": "V02",
+      "source_start": 22.767,
+      "source_end": 24.85,
+      "source_start_frame": 1366,
+      "source_end_frame": 1491,
+      "duration": 2.083,
+      "timeline_start": 42.934,
+      "timeline_end": 45.017,
+      "timeline_start_frame": 1030,
+      "timeline_end_frame": 1080,
+      "frame_count": 50,
+      "prompt_file": "prompts/seg19.md",
+      "prompt_sha256": "f87502712da51c2fa18bdb10f1b4309d016f5189600c14babf057b7f285e4c69",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 22.767–24.850s 的源镜头/快切组（2.083s）：鱼眼怼脸 · 缓推近。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH16",
+          "kind": "normal",
+          "source_start": 22.767,
+          "source_end": 24.85,
+          "local_start": 0.0,
+          "local_end": 2.083,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG18",
+      "next_job": "SEG20",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG20",
+      "job_index": 20,
+      "source": "V02",
+      "source_start": 24.85,
+      "source_end": 25.267,
+      "source_start_frame": 1491,
+      "source_end_frame": 1516,
+      "duration": 0.417,
+      "timeline_start": 45.017,
+      "timeline_end": 45.434,
+      "timeline_start_frame": 1080,
+      "timeline_end_frame": 1090,
+      "frame_count": 10,
+      "prompt_file": "prompts/seg20.md",
+      "prompt_sha256": "a73db0508e6a5d57a812e000b72752629d9787effd83724adc28cc2d14003ee3",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 24.850–25.267s 的源镜头/快切组（0.417s）：漫画对半插帧 · 无脸机甲/明日香。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        },
+        {
+          "ref_id": "REF02",
+          "slot": "<Picture 2>",
+          "picture": 2,
+          "file": "assets/images/ref02_asuka_mecha_mask_half.png",
+          "sha256": "9890e83e547b2ec2fcb61237f678d8e684786c46c8f8df8b946cc909859adb8c",
+          "roles": [
+            "prop",
+            "style"
+          ]
+        },
+        {
+          "ref_id": "REF03",
+          "slot": "<Picture 3>",
+          "picture": 3,
+          "file": "assets/images/ref03_asuka_manga_texture.png",
+          "sha256": "2e38a36f5678a736921cac42a11095cb71240ffc74a7700028f632b2da7345bc",
+          "roles": [
+            "style"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH17",
+          "kind": "normal",
+          "source_start": 24.85,
+          "source_end": 25.267,
+          "local_start": 0.0,
+          "local_end": 0.417,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG19",
+      "next_job": "SEG21",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG21",
+      "job_index": 21,
+      "source": "V02",
+      "source_start": 25.267,
+      "source_end": 25.883,
+      "source_start_frame": 1516,
+      "source_end_frame": 1553,
+      "duration": 0.616,
+      "timeline_start": 45.434,
+      "timeline_end": 46.05,
+      "timeline_start_frame": 1090,
+      "timeline_end_frame": 1105,
+      "frame_count": 15,
+      "prompt_file": "prompts/seg21.md",
+      "prompt_sha256": "1d730b6b914e70ea9c08e30b134035bbb148ef76b039edd02624480ca8db016e",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 25.267–25.883s 的源镜头/快切组（0.616s）：红手套剪影 → 鱼眼红光贴脸。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH18",
+          "kind": "micro_cut",
+          "source_start": 25.267,
+          "source_end": 25.883,
+          "local_start": 0.0,
+          "local_end": 0.616,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG20",
+      "next_job": "SEG22",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG22",
+      "job_index": 22,
+      "source": "V02",
+      "source_start": 25.883,
+      "source_end": 26.75,
+      "source_start_frame": 1553,
+      "source_end_frame": 1605,
+      "duration": 0.867,
+      "timeline_start": 46.05,
+      "timeline_end": 46.917,
+      "timeline_start_frame": 1105,
+      "timeline_end_frame": 1126,
+      "frame_count": 21,
+      "prompt_file": "prompts/seg22.md",
+      "prompt_sha256": "09a86e9255cda64064411c7b64b1a81cfd728887f5746f52136d3ae8d9cba86a",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 25.883–26.750s 的源镜头/快切组（0.867s）：领口红带 · 布料快闪。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH19",
+          "kind": "micro_cut",
+          "source_start": 25.883,
+          "source_end": 26.75,
+          "local_start": 0.0,
+          "local_end": 0.867,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG21",
+      "next_job": "SEG23",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG23",
+      "job_index": 23,
+      "source": "V02",
+      "source_start": 26.75,
+      "source_end": 27.467,
+      "source_start_frame": 1605,
+      "source_end_frame": 1648,
+      "duration": 0.717,
+      "timeline_start": 46.917,
+      "timeline_end": 47.634,
+      "timeline_start_frame": 1126,
+      "timeline_end_frame": 1143,
+      "frame_count": 17,
+      "prompt_file": "prompts/seg23.md",
+      "prompt_sha256": "0b3cac65838093baea0cc53bb1839736a78c8e26a381406dee412732194df88a",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 26.750–27.467s 的源镜头/快切组（0.717s）：设备箱银带 → 红半色调。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH20",
+          "kind": "micro_cut",
+          "source_start": 26.75,
+          "source_end": 27.467,
+          "local_start": 0.0,
+          "local_end": 0.717,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG22",
+      "next_job": "SEG24",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG24",
+      "job_index": 24,
+      "source": "V02",
+      "source_start": 27.467,
+      "source_end": 28.067,
+      "source_start_frame": 1648,
+      "source_end_frame": 1684,
+      "duration": 0.6,
+      "timeline_start": 47.634,
+      "timeline_end": 48.234,
+      "timeline_start_frame": 1143,
+      "timeline_end_frame": 1158,
+      "frame_count": 15,
+      "prompt_file": "prompts/seg24.md",
+      "prompt_sha256": "8295d1ee2cdc3250718449c33b2d1c101188224529305c8cc7d0357a054ebb00",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 27.467–28.067s 的源镜头/快切组（0.600s）：红靴剪影 → 手套比小爱心。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH21",
+          "kind": "micro_cut",
+          "source_start": 27.467,
+          "source_end": 28.067,
+          "local_start": 0.0,
+          "local_end": 0.6,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG23",
+      "next_job": "SEG25",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG25",
+      "job_index": 25,
+      "source": "V02",
+      "source_start": 28.067,
+      "source_end": 28.633,
+      "source_start_frame": 1684,
+      "source_end_frame": 1718,
+      "duration": 0.566,
+      "timeline_start": 48.234,
+      "timeline_end": 48.8,
+      "timeline_start_frame": 1158,
+      "timeline_end_frame": 1171,
+      "frame_count": 13,
+      "prompt_file": "prompts/seg25.md",
+      "prompt_sha256": "39cd56ab85a4506a2e9078d510968f0631a5846464c93a0e70beb92166b51528",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 28.067–28.633s 的源镜头/快切组（0.566s）：银箔/红影快闪。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH22",
+          "kind": "micro_cut",
+          "source_start": 28.067,
+          "source_end": 28.633,
+          "local_start": 0.0,
+          "local_end": 0.566,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG24",
+      "next_job": "SEG26",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG26",
+      "job_index": 26,
+      "source": "V02",
+      "source_start": 28.633,
+      "source_end": 33.633,
+      "source_start_frame": 1718,
+      "source_end_frame": 2018,
+      "duration": 5.0,
+      "timeline_start": 48.8,
+      "timeline_end": 53.8,
+      "timeline_start_frame": 1171,
+      "timeline_end_frame": 1291,
+      "frame_count": 120,
+      "prompt_file": "prompts/seg26.md",
+      "prompt_sha256": "2f3deec058b7c1cca7aa71297e1513c6950a0864088905df4d1185a79b2885f7",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 28.633–33.633s 的源镜头/快切组（5.000s）：暗场红饰近景 · 抬手遮镜。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH23",
+          "kind": "normal",
+          "source_start": 28.633,
+          "source_end": 33.633,
+          "local_start": 0.0,
+          "local_end": 5.0,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG25",
+      "next_job": "SEG27",
+      "next_bridge": "cut"
+    },
+    {
+      "job_id": "SEG27",
+      "job_index": 27,
+      "source": "V02",
+      "source_start": 33.633,
+      "source_end": 36.309,
+      "source_start_frame": 2018,
+      "source_end_frame": 2179,
+      "duration": 2.676,
+      "timeline_start": 53.8,
+      "timeline_end": 56.476,
+      "timeline_start_frame": 1291,
+      "timeline_end_frame": 1355,
+      "frame_count": 64,
+      "prompt_file": "prompts/seg27.md",
+      "prompt_sha256": "7f088c67c689ceaa6c3f46f71d894f5745bc0ab754b1a77e87f42f956d021a55",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 33.633–36.309s 的源镜头/快切组（2.676s）：纯黑场尾。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "continuation": null,
+      "materials": [
+        {
+          "ref_id": "REF01",
+          "slot": "<Picture 1>",
+          "picture": 1,
+          "file": "assets/images/ref01_asuka_hangar_fullbody.png",
+          "sha256": "1ab0decd9f7816baf1885d676f1222bf125c7418b720646b45b8679ba7b4fea6",
+          "roles": [
+            "identity_costume",
+            "world_master"
+          ]
+        }
+      ],
+      "generation_unit": "single_shot",
+      "source_shots": [
+        {
+          "shot_id": "V02-SH24",
+          "kind": "normal",
+          "source_start": 33.633,
+          "source_end": 36.309,
+          "local_start": 0.0,
+          "local_end": 2.676,
+          "coverage": "full"
+        }
+      ],
+      "internal_cuts": [],
+      "motion_phrases": [],
+      "previous_job": "SEG26"
+    }
+  ],
+  "edl": [
+    {
+      "order": 1,
+      "job_id": "SEG01",
+      "timeline_start": 0.0,
+      "timeline_end": 6.5,
+      "timeline_start_frame": 0,
+      "timeline_end_frame": 156,
+      "frame_count": 156,
+      "duration": 6.5,
+      "source": "V01",
+      "source_start": 0.0,
+      "source_end": 6.5,
+      "source_start_frame": 0,
+      "source_end_frame": 390,
+      "generation_unit": "continuous_window",
+      "source_shots": [
+        "V01-SH01"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 2,
+      "job_id": "SEG02",
+      "timeline_start": 6.5,
+      "timeline_end": 15.5,
+      "timeline_start_frame": 156,
+      "timeline_end_frame": 372,
+      "frame_count": 216,
+      "duration": 9.0,
+      "source": "V01",
+      "source_start": 6.5,
+      "source_end": 15.5,
+      "source_start_frame": 390,
+      "source_end_frame": 930,
+      "generation_unit": "continuous_window",
+      "source_shots": [
+        "V01-SH01"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 3,
+      "job_id": "SEG03",
+      "timeline_start": 15.5,
+      "timeline_end": 20.167,
+      "timeline_start_frame": 372,
+      "timeline_end_frame": 484,
+      "frame_count": 112,
+      "duration": 4.667,
+      "source": "V01",
+      "source_start": 15.5,
+      "source_end": 20.167,
+      "source_start_frame": 930,
+      "source_end_frame": 1210,
+      "generation_unit": "continuous_window",
+      "source_shots": [
+        "V01-SH01"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 4,
+      "job_id": "SEG04",
+      "timeline_start": 20.167,
+      "timeline_end": 25.25,
+      "timeline_start_frame": 484,
+      "timeline_end_frame": 606,
+      "frame_count": 122,
+      "duration": 5.083,
+      "source": "V02",
+      "source_start": 0.0,
+      "source_end": 5.083,
+      "source_start_frame": 0,
+      "source_end_frame": 305,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH01"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 5,
+      "job_id": "SEG05",
+      "timeline_start": 25.25,
+      "timeline_end": 27.784,
+      "timeline_start_frame": 606,
+      "timeline_end_frame": 667,
+      "frame_count": 61,
+      "duration": 2.534,
+      "source": "V02",
+      "source_start": 5.083,
+      "source_end": 7.617,
+      "source_start_frame": 305,
+      "source_end_frame": 457,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH02"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 6,
+      "job_id": "SEG06",
+      "timeline_start": 27.784,
+      "timeline_end": 28.634,
+      "timeline_start_frame": 667,
+      "timeline_end_frame": 687,
+      "frame_count": 20,
+      "duration": 0.85,
+      "source": "V02",
+      "source_start": 7.617,
+      "source_end": 8.467,
+      "source_start_frame": 457,
+      "source_end_frame": 508,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH03"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 7,
+      "job_id": "SEG07",
+      "timeline_start": 28.634,
+      "timeline_end": 29.05,
+      "timeline_start_frame": 687,
+      "timeline_end_frame": 697,
+      "frame_count": 10,
+      "duration": 0.416,
+      "source": "V02",
+      "source_start": 8.467,
+      "source_end": 8.883,
+      "source_start_frame": 508,
+      "source_end_frame": 533,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH04"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 8,
+      "job_id": "SEG08",
+      "timeline_start": 29.05,
+      "timeline_end": 29.9,
+      "timeline_start_frame": 697,
+      "timeline_end_frame": 718,
+      "frame_count": 21,
+      "duration": 0.85,
+      "source": "V02",
+      "source_start": 8.883,
+      "source_end": 9.733,
+      "source_start_frame": 533,
+      "source_end_frame": 584,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH05"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 9,
+      "job_id": "SEG09",
+      "timeline_start": 29.9,
+      "timeline_end": 31.15,
+      "timeline_start_frame": 718,
+      "timeline_end_frame": 748,
+      "frame_count": 30,
+      "duration": 1.25,
+      "source": "V02",
+      "source_start": 9.733,
+      "source_end": 10.983,
+      "source_start_frame": 584,
+      "source_end_frame": 659,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH06"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 10,
+      "job_id": "SEG10",
+      "timeline_start": 31.15,
+      "timeline_end": 32.0,
+      "timeline_start_frame": 748,
+      "timeline_end_frame": 768,
+      "frame_count": 20,
+      "duration": 0.85,
+      "source": "V02",
+      "source_start": 10.983,
+      "source_end": 11.833,
+      "source_start_frame": 659,
+      "source_end_frame": 710,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH07"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 11,
+      "job_id": "SEG11",
+      "timeline_start": 32.0,
+      "timeline_end": 34.3,
+      "timeline_start_frame": 768,
+      "timeline_end_frame": 823,
+      "frame_count": 55,
+      "duration": 2.3,
+      "source": "V02",
+      "source_start": 11.833,
+      "source_end": 14.133,
+      "source_start_frame": 710,
+      "source_end_frame": 848,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH08"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 12,
+      "job_id": "SEG12",
+      "timeline_start": 34.3,
+      "timeline_end": 35.367,
+      "timeline_start_frame": 823,
+      "timeline_end_frame": 849,
+      "frame_count": 26,
+      "duration": 1.067,
+      "source": "V02",
+      "source_start": 14.133,
+      "source_end": 15.2,
+      "source_start_frame": 848,
+      "source_end_frame": 912,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH09"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 13,
+      "job_id": "SEG13",
+      "timeline_start": 35.367,
+      "timeline_end": 37.884,
+      "timeline_start_frame": 849,
+      "timeline_end_frame": 909,
+      "frame_count": 60,
+      "duration": 2.517,
+      "source": "V02",
+      "source_start": 15.2,
+      "source_end": 17.717,
+      "source_start_frame": 912,
+      "source_end_frame": 1063,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH10"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 14,
+      "job_id": "SEG14",
+      "timeline_start": 37.884,
+      "timeline_end": 39.15,
+      "timeline_start_frame": 909,
+      "timeline_end_frame": 940,
+      "frame_count": 31,
+      "duration": 1.266,
+      "source": "V02",
+      "source_start": 17.717,
+      "source_end": 18.983,
+      "source_start_frame": 1063,
+      "source_end_frame": 1139,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH11"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 15,
+      "job_id": "SEG15",
+      "timeline_start": 39.15,
+      "timeline_end": 40.417,
+      "timeline_start_frame": 940,
+      "timeline_end_frame": 970,
+      "frame_count": 30,
+      "duration": 1.267,
+      "source": "V02",
+      "source_start": 18.983,
+      "source_end": 20.25,
+      "source_start_frame": 1139,
+      "source_end_frame": 1215,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH12"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 16,
+      "job_id": "SEG16",
+      "timeline_start": 40.417,
+      "timeline_end": 41.45,
+      "timeline_start_frame": 970,
+      "timeline_end_frame": 995,
+      "frame_count": 25,
+      "duration": 1.033,
+      "source": "V02",
+      "source_start": 20.25,
+      "source_end": 21.283,
+      "source_start_frame": 1215,
+      "source_end_frame": 1277,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH13"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 17,
+      "job_id": "SEG17",
+      "timeline_start": 41.45,
+      "timeline_end": 42.084,
+      "timeline_start_frame": 995,
+      "timeline_end_frame": 1010,
+      "frame_count": 15,
+      "duration": 0.634,
+      "source": "V02",
+      "source_start": 21.283,
+      "source_end": 21.917,
+      "source_start_frame": 1277,
+      "source_end_frame": 1315,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH14"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 18,
+      "job_id": "SEG18",
+      "timeline_start": 42.084,
+      "timeline_end": 42.934,
+      "timeline_start_frame": 1010,
+      "timeline_end_frame": 1030,
+      "frame_count": 20,
+      "duration": 0.85,
+      "source": "V02",
+      "source_start": 21.917,
+      "source_end": 22.767,
+      "source_start_frame": 1315,
+      "source_end_frame": 1366,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH15"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 19,
+      "job_id": "SEG19",
+      "timeline_start": 42.934,
+      "timeline_end": 45.017,
+      "timeline_start_frame": 1030,
+      "timeline_end_frame": 1080,
+      "frame_count": 50,
+      "duration": 2.083,
+      "source": "V02",
+      "source_start": 22.767,
+      "source_end": 24.85,
+      "source_start_frame": 1366,
+      "source_end_frame": 1491,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH16"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 20,
+      "job_id": "SEG20",
+      "timeline_start": 45.017,
+      "timeline_end": 45.434,
+      "timeline_start_frame": 1080,
+      "timeline_end_frame": 1090,
+      "frame_count": 10,
+      "duration": 0.417,
+      "source": "V02",
+      "source_start": 24.85,
+      "source_end": 25.267,
+      "source_start_frame": 1491,
+      "source_end_frame": 1516,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH17"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 21,
+      "job_id": "SEG21",
+      "timeline_start": 45.434,
+      "timeline_end": 46.05,
+      "timeline_start_frame": 1090,
+      "timeline_end_frame": 1105,
+      "frame_count": 15,
+      "duration": 0.616,
+      "source": "V02",
+      "source_start": 25.267,
+      "source_end": 25.883,
+      "source_start_frame": 1516,
+      "source_end_frame": 1553,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH18"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 22,
+      "job_id": "SEG22",
+      "timeline_start": 46.05,
+      "timeline_end": 46.917,
+      "timeline_start_frame": 1105,
+      "timeline_end_frame": 1126,
+      "frame_count": 21,
+      "duration": 0.867,
+      "source": "V02",
+      "source_start": 25.883,
+      "source_end": 26.75,
+      "source_start_frame": 1553,
+      "source_end_frame": 1605,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH19"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 23,
+      "job_id": "SEG23",
+      "timeline_start": 46.917,
+      "timeline_end": 47.634,
+      "timeline_start_frame": 1126,
+      "timeline_end_frame": 1143,
+      "frame_count": 17,
+      "duration": 0.717,
+      "source": "V02",
+      "source_start": 26.75,
+      "source_end": 27.467,
+      "source_start_frame": 1605,
+      "source_end_frame": 1648,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH20"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 24,
+      "job_id": "SEG24",
+      "timeline_start": 47.634,
+      "timeline_end": 48.234,
+      "timeline_start_frame": 1143,
+      "timeline_end_frame": 1158,
+      "frame_count": 15,
+      "duration": 0.6,
+      "source": "V02",
+      "source_start": 27.467,
+      "source_end": 28.067,
+      "source_start_frame": 1648,
+      "source_end_frame": 1684,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH21"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 25,
+      "job_id": "SEG25",
+      "timeline_start": 48.234,
+      "timeline_end": 48.8,
+      "timeline_start_frame": 1158,
+      "timeline_end_frame": 1171,
+      "frame_count": 13,
+      "duration": 0.566,
+      "source": "V02",
+      "source_start": 28.067,
+      "source_end": 28.633,
+      "source_start_frame": 1684,
+      "source_end_frame": 1718,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH22"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 26,
+      "job_id": "SEG26",
+      "timeline_start": 48.8,
+      "timeline_end": 53.8,
+      "timeline_start_frame": 1171,
+      "timeline_end_frame": 1291,
+      "frame_count": 120,
+      "duration": 5.0,
+      "source": "V02",
+      "source_start": 28.633,
+      "source_end": 33.633,
+      "source_start_frame": 1718,
+      "source_end_frame": 2018,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH23"
+      ],
+      "internal_cuts": []
+    },
+    {
+      "order": 27,
+      "job_id": "SEG27",
+      "timeline_start": 53.8,
+      "timeline_end": 56.476,
+      "timeline_start_frame": 1291,
+      "timeline_end_frame": 1355,
+      "frame_count": 64,
+      "duration": 2.676,
+      "source": "V02",
+      "source_start": 33.633,
+      "source_end": 36.309,
+      "source_start_frame": 2018,
+      "source_end_frame": 2179,
+      "generation_unit": "single_shot",
+      "source_shots": [
+        "V02-SH24"
+      ],
+      "internal_cuts": []
+    }
+  ],
+  "output_fps": 24.0,
+  "total_duration": 56.476
+}

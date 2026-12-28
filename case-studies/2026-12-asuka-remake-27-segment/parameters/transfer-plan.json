@@ -1,0 +1,835 @@
+{
+  "schema_version": "transfer-plan/v1",
+  "unit": "明日香 · V01 连续长镜完整翻拍 × V02 逐镜翻拍（27 段）",
+  "sequence": "master/motion-sequence.json",
+  "engine": {
+    "name": "cf",
+    "video_slot": false,
+    "workflow": "cf_ref{1-3}.api.json",
+    "note": "ComfyUI Ref2VA 工作流（SEG20 3 图用 cf_ref3.api.json，其余单图用 cf_ref1.api.json），不绑定源视频；27 段逐段独立生成，全部 single_pass。"
+  },
+  "output": {
+    "aspect": "9:16",
+    "fps": 24
+  },
+  "segments": [
+    {
+      "id": "SEG01",
+      "source": "V01",
+      "start": 0.0,
+      "end": 6.5,
+      "prompt_file": "prompts/seg01.md",
+      "sequence_ids": [
+        "MS01"
+      ],
+      "entry_state": "厚涂降世 · 红靴→双腿→腰腹（连续上摇长镜）",
+      "exit_state": "保持本段末状态，接下一连续窗口。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "chain",
+        "rationale": {
+          "visual_problem": "V01 0.000–6.500s 连续长镜窗口（6.500s）：厚涂降世 · 红靴→双腿→腰腹（连续上摇长镜）。不压缩源长镜，不造多镜。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履；Ref2VA 在单段内保持厚涂颜料逐区实体化的连续镜头与真实物理摄影机运动。",
+          "why_keyframes": "连续长镜不靠首尾关键帧压缩；按源片窗口内时间轴写动作与镜头。",
+          "why_not_others": "i2va/fl2va 会固定硬首帧并限制连续变形；不使用源视频槽，Ref2VA 单段重写最稳。"
+        },
+        "continuation": {
+          "mechanism": "prompt_state_chain",
+          "notes": "CF Ref2VA 独立窗口生成，未接 AddGuide/视频槽；以源时间窗连续阶段与段末状态文字交接，成片按 EDL 顺序无裁切拼接。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG02",
+      "source": "V01",
+      "start": 6.5,
+      "end": 15.5,
+      "prompt_file": "prompts/seg02.md",
+      "sequence_ids": [
+        "MS02"
+      ],
+      "entry_state": "厚涂上身→白漆抹镜→颈部头部显形（连续长镜）",
+      "exit_state": "保持本段末状态，接下一连续窗口。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "chain",
+        "rationale": {
+          "visual_problem": "V01 6.500–15.500s 连续长镜窗口（9.000s）：厚涂上身→白漆抹镜→颈部头部显形（连续长镜）。不压缩源长镜，不造多镜。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履；Ref2VA 在单段内保持厚涂颜料逐区实体化的连续镜头与真实物理摄影机运动。",
+          "why_keyframes": "连续长镜不靠首尾关键帧压缩；按源片窗口内时间轴写动作与镜头。",
+          "why_not_others": "i2va/fl2va 会固定硬首帧并限制连续变形；不使用源视频槽，Ref2VA 单段重写最稳。"
+        },
+        "continuation": {
+          "mechanism": "prompt_state_chain",
+          "notes": "CF Ref2VA 独立窗口生成，未接 AddGuide/视频槽；以源时间窗连续阶段与段末状态文字交接，成片按 EDL 顺序无裁切拼接。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG03",
+      "source": "V01",
+      "start": 15.5,
+      "end": 20.167,
+      "prompt_file": "prompts/seg03.md",
+      "sequence_ids": [
+        "MS03"
+      ],
+      "entry_state": "后拉全身→霓虹机库显形→英雄定格（连续长镜）",
+      "exit_state": "保持本段末状态，接下一连续窗口。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V01 15.500–20.167s 连续长镜窗口（4.667s）：后拉全身→霓虹机库显形→英雄定格（连续长镜）。不压缩源长镜，不造多镜。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履；Ref2VA 在单段内保持厚涂颜料逐区实体化的连续镜头与真实物理摄影机运动。",
+          "why_keyframes": "连续长镜不靠首尾关键帧压缩；按源片窗口内时间轴写动作与镜头。",
+          "why_not_others": "i2va/fl2va 会固定硬首帧并限制连续变形；不使用源视频槽，Ref2VA 单段重写最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG04",
+      "source": "V02",
+      "start": 0.0,
+      "end": 5.083,
+      "prompt_file": "prompts/seg04.md",
+      "sequence_ids": [
+        "MS04"
+      ],
+      "entry_state": "怼脸鱼眼近景 · 双指触镜",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 0.000–5.083s 的源镜头/快切组（5.083s）：怼脸鱼眼近景 · 双指触镜。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG05",
+      "source": "V02",
+      "start": 5.083,
+      "end": 7.617,
+      "prompt_file": "prompts/seg05.md",
+      "sequence_ids": [
+        "MS05"
+      ],
+      "entry_state": "白光网格墙 · 高侧踢",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 5.083–7.617s 的源镜头/快切组（2.534s）：白光网格墙 · 高侧踢。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG06",
+      "source": "V02",
+      "start": 7.617,
+      "end": 8.467,
+      "prompt_file": "prompts/seg06.md",
+      "sequence_ids": [
+        "MS06"
+      ],
+      "entry_state": "肩后近景 · 过肩回望",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 7.617–8.467s 的源镜头/快切组（0.850s）：肩后近景 · 过肩回望。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG07",
+      "source": "V02",
+      "start": 8.467,
+      "end": 8.883,
+      "prompt_file": "prompts/seg07.md",
+      "sequence_ids": [
+        "MS07"
+      ],
+      "entry_state": "背部腰封细节 · 双快切",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 8.467–8.883s 的源镜头/快切组（0.416s）：背部腰封细节 · 双快切。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG08",
+      "source": "V02",
+      "start": 8.883,
+      "end": 9.733,
+      "prompt_file": "prompts/seg08.md",
+      "sequence_ids": [
+        "MS08"
+      ],
+      "entry_state": "腰腹/侧髋/红靴 · 三细节快切",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 8.883–9.733s 的源镜头/快切组（0.850s）：腰腹/侧髋/红靴 · 三细节快切。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG09",
+      "source": "V02",
+      "start": 9.733,
+      "end": 10.983,
+      "prompt_file": "prompts/seg09.md",
+      "sequence_ids": [
+        "MS09"
+      ],
+      "entry_state": "环形白光地面 · 低机位鱼眼全身",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 9.733–10.983s 的源镜头/快切组（1.250s）：环形白光地面 · 低机位鱼眼全身。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG10",
+      "source": "V02",
+      "start": 10.983,
+      "end": 11.833,
+      "prompt_file": "prompts/seg10.md",
+      "sequence_ids": [
+        "MS10"
+      ],
+      "entry_state": "鱼眼脸近景 · 逼近镜头",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 10.983–11.833s 的源镜头/快切组（0.850s）：鱼眼脸近景 · 逼近镜头。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG11",
+      "source": "V02",
+      "start": 11.833,
+      "end": 14.133,
+      "prompt_file": "prompts/seg11.md",
+      "sequence_ids": [
+        "MS11"
+      ],
+      "entry_state": "红色设备箱 · 落座开盖",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 11.833–14.133s 的源镜头/快切组（2.300s）：红色设备箱 · 落座开盖。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG12",
+      "source": "V02",
+      "start": 14.133,
+      "end": 15.2,
+      "prompt_file": "prompts/seg12.md",
+      "sequence_ids": [
+        "MS12"
+      ],
+      "entry_state": "设备箱开盖 · 红白快闪",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 14.133–15.200s 的源镜头/快切组（1.067s）：设备箱开盖 · 红白快闪。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG13",
+      "source": "V02",
+      "start": 15.2,
+      "end": 17.717,
+      "prompt_file": "prompts/seg13.md",
+      "sequence_ids": [
+        "MS13"
+      ],
+      "entry_state": "红墙全身 · 比心/双拇指/指镜",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 15.200–17.717s 的源镜头/快切组（2.517s）：红墙全身 · 比心/双拇指/指镜。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG14",
+      "source": "V02",
+      "start": 17.717,
+      "end": 18.983,
+      "prompt_file": "prompts/seg14.md",
+      "sequence_ids": [
+        "MS14"
+      ],
+      "entry_state": "白青灯墙 · 双手框发饰",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 17.717–18.983s 的源镜头/快切组（1.266s）：白青灯墙 · 双手框发饰。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG15",
+      "source": "V02",
+      "start": 18.983,
+      "end": 20.25,
+      "prompt_file": "prompts/seg15.md",
+      "sequence_ids": [
+        "MS15"
+      ],
+      "entry_state": "白墙贴脸 · 凑近收尾",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 18.983–20.250s 的源镜头/快切组（1.267s）：白墙贴脸 · 凑近收尾。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG16",
+      "source": "V02",
+      "start": 20.25,
+      "end": 21.283,
+      "prompt_file": "prompts/seg16.md",
+      "sequence_ids": [
+        "MS16"
+      ],
+      "entry_state": "腰胯转身 · 红手套贴髋",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 20.250–21.283s 的源镜头/快切组（1.033s）：腰胯转身 · 红手套贴髋。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG17",
+      "source": "V02",
+      "start": 21.283,
+      "end": 21.917,
+      "prompt_file": "prompts/seg17.md",
+      "sequence_ids": [
+        "MS17"
+      ],
+      "entry_state": "腰腹正面 · 挺直压缝",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 21.283–21.917s 的源镜头/快切组（0.634s）：腰腹正面 · 挺直压缝。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG18",
+      "source": "V02",
+      "start": 21.917,
+      "end": 22.767,
+      "prompt_file": "prompts/seg18.md",
+      "sequence_ids": [
+        "MS18"
+      ],
+      "entry_state": "红靴双腿 · 迈步抬起",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 21.917–22.767s 的源镜头/快切组（0.850s）：红靴双腿 · 迈步抬起。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG19",
+      "source": "V02",
+      "start": 22.767,
+      "end": 24.85,
+      "prompt_file": "prompts/seg19.md",
+      "sequence_ids": [
+        "MS19"
+      ],
+      "entry_state": "鱼眼怼脸 · 缓推近",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 22.767–24.850s 的源镜头/快切组（2.083s）：鱼眼怼脸 · 缓推近。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG20",
+      "source": "V02",
+      "start": 24.85,
+      "end": 25.267,
+      "prompt_file": "prompts/seg20.md",
+      "sequence_ids": [
+        "MS20"
+      ],
+      "entry_state": "漫画对半插帧 · 无脸机甲/明日香",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 24.850–25.267s 的源镜头/快切组（0.417s）：漫画对半插帧 · 无脸机甲/明日香。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG21",
+      "source": "V02",
+      "start": 25.267,
+      "end": 25.883,
+      "prompt_file": "prompts/seg21.md",
+      "sequence_ids": [
+        "MS21"
+      ],
+      "entry_state": "红手套剪影 → 鱼眼红光贴脸",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 25.267–25.883s 的源镜头/快切组（0.616s）：红手套剪影 → 鱼眼红光贴脸。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG22",
+      "source": "V02",
+      "start": 25.883,
+      "end": 26.75,
+      "prompt_file": "prompts/seg22.md",
+      "sequence_ids": [
+        "MS22"
+      ],
+      "entry_state": "领口红带 · 布料快闪",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 25.883–26.750s 的源镜头/快切组（0.867s）：领口红带 · 布料快闪。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG23",
+      "source": "V02",
+      "start": 26.75,
+      "end": 27.467,
+      "prompt_file": "prompts/seg23.md",
+      "sequence_ids": [
+        "MS23"
+      ],
+      "entry_state": "设备箱银带 → 红半色调",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 26.750–27.467s 的源镜头/快切组（0.717s）：设备箱银带 → 红半色调。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG24",
+      "source": "V02",
+      "start": 27.467,
+      "end": 28.067,
+      "prompt_file": "prompts/seg24.md",
+      "sequence_ids": [
+        "MS24"
+      ],
+      "entry_state": "红靴剪影 → 手套比小爱心",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 27.467–28.067s 的源镜头/快切组（0.600s）：红靴剪影 → 手套比小爱心。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG25",
+      "source": "V02",
+      "start": 28.067,
+      "end": 28.633,
+      "prompt_file": "prompts/seg25.md",
+      "sequence_ids": [
+        "MS25"
+      ],
+      "entry_state": "银箔/红影快闪",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 28.067–28.633s 的源镜头/快切组（0.566s）：银箔/红影快闪。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG26",
+      "source": "V02",
+      "start": 28.633,
+      "end": 33.633,
+      "prompt_file": "prompts/seg26.md",
+      "sequence_ids": [
+        "MS26"
+      ],
+      "entry_state": "暗场红饰近景 · 抬手遮镜",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 28.633–33.633s 的源镜头/快切组（5.000s）：暗场红饰近景 · 抬手遮镜。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    },
+    {
+      "id": "SEG27",
+      "source": "V02",
+      "start": 33.633,
+      "end": 36.309,
+      "prompt_file": "prompts/seg27.md",
+      "sequence_ids": [
+        "MS27"
+      ],
+      "entry_state": "纯黑场尾",
+      "exit_state": "本镜结束，按源片切点硬切。",
+      "continuity_anchor": "同一身份、红色插入服、红手套与红色高跟踝靴；V01 相邻窗口为源长镜连续阶段，V02 段间为源片切点硬切。",
+      "claim": "reconstructed",
+      "status": "prompted",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "V02 33.633–36.309s 的源镜头/快切组（2.676s）：纯黑场尾。不与其他完整源镜头合并。",
+          "why_this_mode": "用 <Picture 1> 锁定身份/发型/服装/鞋履，逐镜文字写清源时间窗内动作与真实物理摄影机机位；Ref2VA 保持单镜动作与镜头自由度。",
+          "why_keyframes": "逐镜独立生成，不靠首尾关键帧压缩动作；源片切点硬切分隔。",
+          "why_not_others": "i2va/fl2va 会把静态参考图变成硬首帧并限制动作；本工程不使用源视频槽，逐镜 Ref2VA 最稳。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "required": false,
+        "reason": "按源视频逐阶段/逐镜翻拍；动作和机位由源片离线证据给出，参考图锁身份鞋服，无需线稿或预演。"
+      }
+    }
+  ]
+}

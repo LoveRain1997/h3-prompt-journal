@@ -1,0 +1,184 @@
+{
+  "schema_version": "shot-spec/v1",
+  "mode": "faithful_remake",
+  "authority_policy": {
+    "timeline": "preserve",
+    "cuts": "preserve",
+    "camera": "preserve",
+    "action": "preserve",
+    "allow_shorten": false,
+    "allow_add_cuts": false,
+    "allow_drop_actions": false,
+    "authorized_changes": []
+  },
+  "sources": [
+    {
+      "source_id": "V01",
+      "file": "inputs/source_videos/V01_y55TodiM.mp4",
+      "sha256": "cdfa2f68c5482aea0127e2d3f2dce75084326e4d9444f1329bbbc4acee9259c6",
+      "duration": 20.167,
+      "fps": 60.0,
+      "shots": [
+        {
+          "shot_id": "V01-SH01",
+          "start": 0.0,
+          "end": 20.167,
+          "kind": "continuous_take"
+        }
+      ]
+    },
+    {
+      "source_id": "V02",
+      "file": "inputs/source_videos/V02_nM1DqUjt.mp4",
+      "sha256": "d7a7000825773e25fd5db1890a709684d483f40c8891f49526bc52d2fb4a30b4",
+      "duration": 36.309,
+      "fps": 60.0,
+      "shots": [
+        {
+          "shot_id": "V02-SH01",
+          "start": 0.0,
+          "end": 5.083,
+          "kind": "normal"
+        },
+        {
+          "shot_id": "V02-SH02",
+          "start": 5.083,
+          "end": 7.617,
+          "kind": "normal"
+        },
+        {
+          "shot_id": "V02-SH03",
+          "start": 7.617,
+          "end": 8.467,
+          "kind": "normal"
+        },
+        {
+          "shot_id": "V02-SH04",
+          "start": 8.467,
+          "end": 8.883,
+          "kind": "micro_cut"
+        },
+        {
+          "shot_id": "V02-SH05",
+          "start": 8.883,
+          "end": 9.733,
+          "kind": "micro_cut"
+        },
+        {
+          "shot_id": "V02-SH06",
+          "start": 9.733,
+          "end": 10.983,
+          "kind": "normal"
+        },
+        {
+          "shot_id": "V02-SH07",
+          "start": 10.983,
+          "end": 11.833,
+          "kind": "normal"
+        },
+        {
+          "shot_id": "V02-SH08",
+          "start": 11.833,
+          "end": 14.133,
+          "kind": "normal"
+        },
+        {
+          "shot_id": "V02-SH09",
+          "start": 14.133,
+          "end": 15.2,
+          "kind": "micro_cut"
+        },
+        {
+          "shot_id": "V02-SH10",
+          "start": 15.2,
+          "end": 17.717,
+          "kind": "normal"
+        },
+        {
+          "shot_id": "V02-SH11",
+          "start": 17.717,
+          "end": 18.983,
+          "kind": "normal"
+        },
+        {
+          "shot_id": "V02-SH12",
+          "start": 18.983,
+          "end": 20.25,
+          "kind": "normal"
+        },
+        {
+          "shot_id": "V02-SH13",
+          "start": 20.25,
+          "end": 21.283,
+          "kind": "normal"
+        },
+        {
+          "shot_id": "V02-SH14",
+          "start": 21.283,
+          "end": 21.917,
+          "kind": "normal"
+        },
+        {
+          "shot_id": "V02-SH15",
+          "start": 21.917,
+          "end": 22.767,
+          "kind": "normal"
+        },
+        {
+          "shot_id": "V02-SH16",
+          "start": 22.767,
+          "end": 24.85,
+          "kind": "normal"
+        },
+        {
+          "shot_id": "V02-SH17",
+          "start": 24.85,
+          "end": 25.267,
+          "kind": "normal"
+        },
+        {
+          "shot_id": "V02-SH18",
+          "start": 25.267,
+          "end": 25.883,
+          "kind": "micro_cut"
+        },
+        {
+          "shot_id": "V02-SH19",
+          "start": 25.883,
+          "end": 26.75,
+          "kind": "micro_cut"
+        },
+        {
+          "shot_id": "V02-SH20",
+          "start": 26.75,
+          "end": 27.467,
+          "kind": "micro_cut"
+        },
+        {
+          "shot_id": "V02-SH21",
+          "start": 27.467,
+          "end": 28.067,
+          "kind": "micro_cut"
+        },
+        {
+          "shot_id": "V02-SH22",
+          "start": 28.067,
+          "end": 28.633,
+          "kind": "micro_cut"
+        },
+        {
+          "shot_id": "V02-SH23",
+          "start": 28.633,
+          "end": 33.633,
+          "kind": "normal"
+        },
+        {
+          "shot_id": "V02-SH24",
+          "start": 33.633,
+          "end": 36.309,
+          "kind": "normal"
+        }
+      ]
+    }
+  ]
+}
