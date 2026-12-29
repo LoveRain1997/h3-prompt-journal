@@ -4,9 +4,9 @@
 
 # 🎬 H3 Prompt Journal
 
-**MiniMax H3 视频/舞蹈提示词案例日记 —— 38 篇真实反推与实测，每篇附可直接粘贴的完整提示词。核心资产是[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)。**
+**MiniMax H3 视频/舞蹈提示词案例日记 —— 39 篇真实反推与实测，每篇附可直接粘贴的完整提示词。核心资产是[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)。**
 
-[![Cases](https://img.shields.io/badge/case_studies-38-blue)](./case-studies)
+[![Cases](https://img.shields.io/badge/case_studies-39-blue)](./case-studies)
 [![Upgraded](https://img.shields.io/badge/⬆️_已升级-H3_AutoVideo_Skillpack-2ea44f)](https://github.com/LoveRain1997/H3-AutoVideo-Skillpack)
 [![Library](https://img.shields.io/badge/🎯_首选入口-舞蹈动链_H3_库_518+_链-orange)](./case-studies/2026-10-dance-motion-chain-library/)
 [![Platform](https://img.shields.io/badge/model-MiniMax_H3-red)](https://github.com/MiniMax-AI/MiniMax-H3)
@@ -21,7 +21,7 @@
 本仓库的内容已并入并升级为 **[H3 AutoVideo Skillpack](https://github.com/LoveRain1997/H3-AutoVideo-Skillpack)** —— 一个面向 MiniMax H3 的完整创作编译工具链，从 Skill 总入口一直打通到执行记录与验收。
 
 - **新仓库负责执行链路**：Skill 总入口 → 意图识别与任务分流 → 导演与专业知识 Skill → 创作设计与能力需求 → 执行能力判定（缺失 → 寻找替代实现 / 需要授权 → 用户裁决 / 满足 → 生成执行方案）→ 统一能力解析 → 展示配置与可修改参数 → 统一执行前检查 → 执行引擎（ComfyUI / Tela）→ 执行记录与验收。
-- **本仓库保留为案例档案**：38 篇反推与实测、舞蹈动链 H3 库、拉片研究继续可读可检索；新的提示词工程、Skill 与执行链维护全部在新仓库进行。
+- **本仓库保留为案例档案**：39 篇反推与实测、舞蹈动链 H3 库、拉片研究继续可读可检索；新的提示词工程、Skill 与执行链维护全部在新仓库进行。
 
 <p align="center">
   <img src="docs/images/architecture-overview.png" width="880" alt="H3 AutoVideo Skillpack 业务链路：用户需求 → Skill 总入口 → 意图识别与任务分流 → 导演与专业知识 Skill → 创作设计与能力需求 → 统一能力解析 → 生成执行方案 → 统一执行前检查 → ComfyUI / Tela → 执行记录与验收">
@@ -51,7 +51,7 @@ H3 提示词工程的难点不在调参数，而在**教会模型一种关于"�
   </a>
 </p>
 
-案例是**结果**，这座库是**原料**。38 篇案例里的每一次编舞，几乎都从这座库里取链、拼舞、再回写；它不是某一支视频的提示词，而是把动作拆成了**可以像积木一样首尾相接的标准件**——每条链一个 2–8 拍的完整编舞单元，带明确的**入态 / 出态**，英文描述可直接粘进 H3，拍位用**相对拍**因此能挂到任何 BPM 网格上。
+案例是**结果**，这座库是**原料**。39 篇案例里的每一次编舞，几乎都从这座库里取链、拼舞、再回写；它不是某一支视频的提示词，而是把动作拆成了**可以像积木一样首尾相接的标准件**——每条链一个 2–8 拍的完整编舞单元，带明确的**入态 / 出态**，英文描述可直接粘进 H3，拍位用**相对拍**因此能挂到任何 BPM 网格上。
 
 | 库里有什么 | 规模 |
 |---|---|
@@ -102,7 +102,7 @@ case-studies/YYYY-MM-short-name/
 
 ## 🧭 案例导航
 
-> 先看核心资产 → **[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)**（518+ 条标准动作链，案例编舞的原料）；下面是按月份与主题展开的 38 篇案例。
+> 先看核心资产 → **[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)**（518+ 条标准动作链，案例编舞的原料）；下面是按月份与主题展开的 39 篇案例。
 
 ### 2026-08 · 基础篇：运镜、结构与多主体
 
@@ -165,6 +165,7 @@ case-studies/YYYY-MM-short-name/
 | <img src="case-studies/2026-12-pool-summer-remake-2-segment/images/picture-1-silver-blue-pool-summer-dress.png" width="160"> | [036 · 泳池夏日礼裙 × V01 单源换装翻拍 (Two Segments)](./case-studies/2026-12-pool-summer-remake-2-segment/) | 泳池夏日礼裙 15s hyperpop 图形棚单源换装翻拍（15.042s · 160 BPM · 9:16 · CF 1.0MP 低清晰度展示版 768×1376）：单张 `<Picture 1>` 只锁身份、银蓝长发、花饰与蓝白荷叶边挂脖礼裙，不作首帧；`<Video 1>` 严格定义动作、机位、硬切与 1–4 帧闪切，`<Audio 1>` 原声按 7.750s 同界预切 fully_copy；在 7.750s 硬切处分 SEG01/SEG02 独立生成、不共享首帧，SEG02 把 8 个高潮闪切逐块写成 0.250s 镜头；正文保留 `no added/removed/advanced/delayed` 动作迁移语义。🎬 [成片（低清晰度）](./case-studies/2026-12-pool-summer-remake-2-segment/result-video-lowres.mp4) |
 | <img src="case-studies/2026-12-sky-grass-remake-2-segment/images/picture-1-blue-sky.png" width="160"> | [037 · 蓝天草地白衣舞 × 抖动剪辑翻拍 (Two Segments)](./case-studies/2026-12-sky-grass-remake-2-segment/) | 蓝天草地白衣舞 10.125s 逐拍抖动剪辑翻拍（130 BPM · 9:16 · CF 1.0MP 低清晰度展示版 768×1376）：单张 `<Picture 1>` 只锁身份、黑发半扎发饰与白色国风立领短上衣/金绣边层叠短裙，不作首帧；`<Video 1>` 提供动作、走位、裙摆物理与机位高度，原剪辑弃用；`<Audio 1>` 原声按 5.538s 节拍边界预切 fully_copy；SEG01/SEG02 独立生成、不共享首帧，`one-shake-one-shake` 逐拍抖动写成 1–2 帧轻碰/104–108% 推镜/2–4 帧横移跳切/2 帧停顿；音乐 00:09.620 收束后保持干净定格到 00:10.125。🎬 [成片（低清晰度）](./case-studies/2026-12-sky-grass-remake-2-segment/result-video-lowres.mp4) |
 | <img src="case-studies/2026-12-asuka-remake-27-segment/images/picture-1-asuka-hangar-fullbody.png" width="160"> | [038 · 明日香 · 厚涂降世 × V02 逐镜翻拍 (Twenty-Seven Segments)](./case-studies/2026-12-asuka-remake-27-segment/) | 明日香 56.458s（1355 帧）双源结构翻拍（9:16 · CF 1.0MP 768×1376 · 24fps · 27 段独立 Ref2VA）：V01 前 20.167s 湿厚涂红颜料从红靴向上塑出人物的 3 段连续长镜 + V02 后 36.309s 霓虹机库/红墙鱼眼/白青网格/红礼盒/漫画对半插帧/故障图形的 24 段逐镜快切；`<Picture 1>` 全片唯一身份/橙色双马尾/完整红色插入服/红色高跟踝靴/霓虹机库权威，`<Picture 2>`（无脸机甲半侧）与 `<Picture 3>`（红黑白橙墨线纹理）仅用于 SEG20；不绑定 `<Video>`，源时间窗只作离线证据，每段预切 `<Audio 1>` 器乐 cover fully_copy、段内从 0 计时、不共享首帧；最终版剔除参考服不存在的腰带/腰缝/颈部丝带，SEG12/23/25 写实负片闪帧、VHS 撕裂、datamosh、RGB 色散与红黑半调；附 27 段完整提示词、3 张参考图与 11 个输入参数文件。 |
+| <img src="case-studies/2026-12-bluehair-maid-cyber-guofeng-remake-12-segment/images/picture-1-bluehair-maid-cyber-guofeng.png" width="160"> | [039 · 蓝发女仆 · 赛博古风 × V02 侧身自拍 + V03 打底裤翻拍 (Twelve Segments)](./case-studies/2026-12-bluehair-maid-cyber-guofeng-remake-12-segment/) | 蓝发女仆 · 赛博古风 26.25s（630 帧）12 段整合翻拍（9:16 · CF 1.0MP 768×1376 · 24fps · 独立 Ref2VA）：Part A 为 V02 新版 3 段（11.25s / 270f）——侧身单手自拍、右手持机驱动镜头上下弹动、左手上举扫额按顶、极近贴脸整舌前伸展示舌体正中的银色弯杆舌钉，无吐舌段清除全部舌钉词防唇部银点；Part B 为 V03/K5 旧版打底裤 9 段（15.00s / 360f）——白瓷粉蓝棚/墨黑流光屏/月洞青花窗/白瓷庭院/青金宫灯霓虹廊/青花数据墙/白瓷墨屏/青花穹室/赤金符纹控室，裙下不透明白色全包覆棉质打底裤；全片共用同一张 `<Picture 1>` 身份服装权威、逐镜前景隔离 `<Video 1>` 迁移动作与机位、每段预切 `<Audio 1>` fully_copy、不共享首帧。🎬 [整合成片（26.25s）](./case-studies/2026-12-bluehair-maid-cyber-guofeng-remake-12-segment/result-video-combined-26s.mp4) · [Part A 三段合并](./case-studies/2026-12-bluehair-maid-cyber-guofeng-remake-12-segment/result-video-v02-3seg.mp4) |
 
 ### 摄影机语言工具箱 · 双系统标准 ＋ 舞蹈动链 H3 库（★ 第一顺位）
 
