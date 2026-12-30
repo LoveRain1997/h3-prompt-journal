@@ -1,0 +1,2939 @@
+{
+  "schema": "storyboard/v1",
+  "singing": "none",
+  "composition": "task/dance-composition.json",
+  "segments": [
+    {
+      "id": "SEG01",
+      "seconds": 12.32,
+      "shots": [
+        {
+          "id": "SEG01-SH01",
+          "start": 0,
+          "end": 0.995,
+          "music_event": "裙摆追旋 · 0.000s | 100 BPM",
+          "motion_refs": [
+            "M01"
+          ],
+          "motion_detail": "外脚承重，金鞋与红鞋先后画月牙弧，踝部屈伸带动裙摆滞后，收踝准备错拍追旋",
+          "visible_action_focus": "金鞋划弧带红鞋",
+          "size": "脚踝特写",
+          "subject": "美琴画左、黑子画右，各守独立舞位",
+          "visual_goal": "裙摆追旋。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "脚踝特写/地面横移/金鞋划弧带红鞋",
+          "focus": "金鞋划弧带红鞋",
+          "camera": {
+            "viewpoint": "脚踝特写",
+            "movement": "地面横移",
+            "geometry": "脚踝特写/地面横移/金鞋划弧带红鞋",
+            "position": "脚踝特写",
+            "path": "地面横移",
+            "end_position": "收踝接错拍追旋"
+          },
+          "transition_in": null,
+          "transition_kind": "continuous_camera",
+          "transition_note": "两人并肩朝前，外脚承重，内脚尖点地，双臂低圆",
+          "start_state": "两人并肩朝前，外脚承重，内脚尖点地，双臂低圆",
+          "end_state": "收踝接错拍追旋",
+          "handoff_point": "收踝接错拍追旋",
+          "shot_id": null
+        },
+        {
+          "id": "SEG01-SH02",
+          "start": 0.995,
+          "end": 5.8,
+          "music_event": "收踝接错拍追旋 · 0.995s | 100 BPM",
+          "motion_refs": [
+            "M01"
+          ],
+          "motion_detail": "收踝提踵，金裙先开红裙后追，各转一圈后同拍落跟；接肩胛下拉、反向斜线挥臂与同步推窗压腕，末拍落外脚双肘后收",
+          "visible_action_focus": "收踝接错拍追旋",
+          "size": "双人全身",
+          "subject": "美琴画左、黑子画右，各守独立舞位",
+          "visual_goal": "裙摆追旋。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "双人全身/月窗中轴固定/收踝接错拍追旋",
+          "focus": "收踝接错拍追旋",
+          "camera": {
+            "viewpoint": "双人全身",
+            "movement": "月窗中轴固定",
+            "geometry": "双人全身/月窗中轴固定/收踝接错拍追旋",
+            "position": "双人全身",
+            "path": "月窗中轴固定",
+            "end_position": "两人各落外脚，内脚尖收至支撑踝，屈膝，双肘向后制动"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：收踝接错拍追旋",
+          "start_state": "收踝接错拍追旋",
+          "end_state": "两人各落外脚，内脚尖收至支撑踝，屈膝，双肘向后制动",
+          "handoff_point": "两人各落外脚，内脚尖收至支撑踝，屈膝，双肘向后制动",
+          "shot_id": null
+        },
+        {
+          "id": "SEG01-SH03",
+          "start": 5.8,
+          "end": 12.32,
+          "music_event": "反向开窗 · 5.800s | 100 BPM",
+          "motion_refs": [
+            "M02"
+          ],
+          "motion_detail": "肩胛下沉拉肘后收，交替高低臂侧倾；前臂交叉后同步推掌开窗，肩高腕波浪下压，末拍落外脚低圆臂准备三步换重",
+          "visible_action_focus": "肩胛下拉与同步推窗",
+          "size": "双人全身",
+          "subject": "美琴画左、黑子画右，各守独立舞位",
+          "visual_goal": "反向开窗。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。",
+          "composition": "双人全身/正轴固定/落跟下压接肩胛",
+          "focus": "肩胛下拉与同步推窗",
+          "camera": {
+            "viewpoint": "双人全身",
+            "movement": "正轴固定",
+            "geometry": "双人全身/正轴固定/肩胛下拉与同步推窗",
+            "position": "双人全身",
+            "path": "正轴固定",
+            "end_position": "重心压在外脚，内脚轻点身后，双臂低圆，准备三步换重"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "两人各落外脚，内脚尖收至支撑踝，屈膝，双肘向后制动",
+          "start_state": "两人各落外脚，内脚尖收至支撑踝，屈膝，双肘向后制动",
+          "end_state": "重心压在外脚，内脚轻点身后，双臂低圆，准备三步换重",
+          "handoff_point": "重心压在外脚，内脚轻点身后，双臂低圆，准备三步换重",
+          "still_design": {
+            "facts": "美琴画左、黑子画右，各走独立通道，两掌停在胸高相隔一掌。左短发侧玫瑰，右双马尾兔耳。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。",
+            "composition": "9:16，胸高50mm。头饰以上5%，鞋底以下3%。左树右烛，月窗在上，人物轮廓与手臂之间留暖金负空间。",
+            "narrative": "原姿态切成黑影。以上一任务末帧为姿态依据，锁定支撑脚和手腕高度。沿用同景别同机位，零帧硬切。",
+            "motif": "回声"
+          },
+          "shot_id": null
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG01-J01",
+          "shots": [
+            "SEG01-SH01",
+            "SEG01-SH02"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "两人并肩朝前，外脚承重，内脚尖点地，双臂低圆；脚踝特写/地面横移/金鞋划弧带红鞋",
+            "source_basis": "Picture 1 / Picture 2"
+          }
+        },
+        {
+          "id": "SEG01-J02",
+          "shots": [
+            "SEG01-SH03"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "两张单人身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "两人各落外脚，内脚尖收至支撑踝，屈膝，双肘向后制动；双人全身/正轴固定/落跟下压接肩胛",
+            "source_basis": "Picture 1 / Picture 2",
+            "boundary_tradeoff": {
+              "previous_job": "SEG01-J01",
+              "intent": "match_cut",
+              "preserve": "两人各落外脚，内脚尖收至支撑踝，屈膝，双肘向后制动",
+              "change": "同一落跟相位切入月窗逆光"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG02",
+      "seconds": 11.402,
+      "shots": [
+        {
+          "id": "SEG02-SH01",
+          "start": 0,
+          "end": 4.275,
+          "music_event": "滑步回弹 · 12.320s | 100 BPM",
+          "motion_refs": [
+            "M03"
+          ],
+          "motion_detail": "古典芭蕾 demi-plié 预载到 relevé 碎步，三步换重、两次滑步、并脚小跳与落地回弹，两人错半拍各守左右",
+          "visible_action_focus": "芭蕾碎步与追并滑步",
+          "size": "双人全身",
+          "subject": "美琴画左、黑子画右，各守独立舞位",
+          "visual_goal": "滑步回弹。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。",
+          "composition": "双人全身/平行短轨/追并错落",
+          "focus": "芭蕾碎步与追并滑步",
+          "camera": {
+            "viewpoint": "双人全身",
+            "movement": "平行短轨",
+            "geometry": "双人全身/平行短轨/芭蕾碎步与追并滑步",
+            "position": "双人全身",
+            "path": "平行短轨",
+            "end_position": "落地回弹接内侧臂上举"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "重心压在外脚，内脚轻点身后，双臂低圆，准备三步换重",
+          "start_state": "重心压在外脚，内脚轻点身后，双臂低圆，准备三步换重",
+          "end_state": "落地回弹接内侧臂上举",
+          "handoff_point": "落地回弹接内侧臂上举",
+          "still_design": {
+            "facts": "美琴画左、黑子画右，各走独立通道，两内掌相对，脚底压稳。左短发侧玫瑰，右双马尾兔耳。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。",
+            "composition": "9:16，胸高50mm。头饰以上5%，鞋底以下3%。左树右烛，月窗在上，人物轮廓与手臂之间留暖金负空间。",
+            "narrative": "接掌收肘。以上一任务末帧为姿态依据，锁定支撑脚和手腕高度。延续剪影内的动作方向。",
+            "motif": "指间月光"
+          },
+          "shot_id": null
+        },
+        {
+          "id": "SEG02-SH02",
+          "start": 4.275,
+          "end": 7.875,
+          "music_event": "落地与上提反向 · 16.595s | 100 BPM",
+          "motion_refs": [
+            "M03"
+          ],
+          "motion_detail": "接滑步与低位小跳回弹，内腕上提指向月窗，头向内倾；落回 demi-plié 保持双人轮廓分明",
+          "visible_action_focus": "落地与上提反向",
+          "size": "双人全身",
+          "subject": "美琴画左、黑子画右，各守独立舞位",
+          "visual_goal": "滑步回弹。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。",
+          "composition": "双人全身/正面锁轴/落地与上提反向",
+          "focus": "落地与上提反向",
+          "camera": {
+            "viewpoint": "双人全身",
+            "movement": "正面锁轴",
+            "geometry": "双人全身/正面锁轴/落地与上提反向",
+            "position": "双人全身",
+            "path": "正面锁轴",
+            "end_position": "两内腕各斜指月窗，头向内倾"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：落地与上提反向",
+          "start_state": "落地回弹接内侧臂上举",
+          "end_state": "两内腕各斜指月窗，头向内倾",
+          "handoff_point": "两内腕各斜指月窗，头向内倾",
+          "still_design": {
+            "facts": "美琴画左、黑子画右，各走独立通道，两内掌相对，脚底压稳。左短发侧玫瑰，右双马尾兔耳。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。",
+            "composition": "9:16，胸高50mm。头饰以上5%，鞋底以下3%。左树右烛，月窗在上，人物轮廓与手臂之间留暖金负空间。",
+            "narrative": "接掌收肘。以上一任务末帧为姿态依据，锁定支撑脚和手腕高度。延续剪影内的动作方向。",
+            "motif": "指间月光"
+          },
+          "shot_id": null
+        },
+        {
+          "id": "SEG02-SH03",
+          "start": 7.875,
+          "end": 11.402,
+          "music_event": "显影 · 20.195s | 100 BPM",
+          "motion_refs": [
+            "M04"
+          ],
+          "motion_detail": "高低分层：黑子低位膝弹合掌单臂开，美琴长弧引向玫瑰；双腕开缝交错视线，美琴右手掠过右脸，黑子目光停驻",
+          "visible_action_focus": "双腕开缝交视线",
+          "size": "双人全身至半身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "显影。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "双人全身至半身/左滑近推/双腕开缝交视线",
+          "focus": "双腕开缝交视线",
+          "camera": {
+            "viewpoint": "双人全身至半身",
+            "movement": "左滑近推",
+            "geometry": "双人全身至半身/左滑近推/双腕开缝交视线",
+            "position": "双人全身至半身",
+            "path": "左滑近推",
+            "end_position": "美琴右手掠过右脸，黑子目光停在她手上"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "腕线对位硬切，两内腕各斜指月窗，头向内倾",
+          "start_state": "两内腕各斜指月窗，头向内倾",
+          "end_state": "美琴右手掠过右脸，黑子目光停在她手上",
+          "handoff_point": "美琴右手掠过右脸，黑子目光停在她手上",
+          "still_design": {
+            "facts": "美琴画左、黑子画右，各走独立通道，两内腕各斜指月窗，头向内倾。左短发侧玫瑰，右双马尾兔耳。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+            "composition": "9:16，胸高50mm。头饰以上5%，鞋底以下3%。左树右烛，月窗在上，人物轮廓与手臂之间留暖金负空间。",
+            "narrative": "腕线对位硬切。以上一任务末帧为姿态依据，锁定支撑脚和手腕高度。沿用同景别同机位，零帧硬切。",
+            "motif": "显影"
+          },
+          "shot_id": null
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG02-J01",
+          "shots": [
+            "SEG02-SH01",
+            "SEG02-SH02"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "两张单人身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "重心压在外脚，内脚轻点身后，双臂低圆，准备三步换重；双人全身/平行短轨/追并错落",
+            "source_basis": "Picture 1 / Picture 2",
+            "boundary_tradeoff": {
+              "previous_job": "SEG01-J02",
+              "intent": "match_cut",
+              "preserve": "重心压在外脚，内脚轻点身后，双臂低圆，准备三步换重",
+              "change": "延续逆光，内脚从点地转为承重"
+            }
+          }
+        },
+        {
+          "id": "SEG02-J02",
+          "shots": [
+            "SEG02-SH03"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "两张单人身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "两内腕各斜指月窗，头向内倾；双人全身至半身/左滑近推/双腕开缝交视线",
+            "source_basis": "Picture 1 / Picture 2",
+            "boundary_tradeoff": {
+              "previous_job": "SEG02-J01",
+              "intent": "match_cut",
+              "preserve": "两内腕各斜指月窗，头向内倾",
+              "change": "腕线对位硬切，两内腕各斜指月窗，头向内倾；原高度恢复全彩，随视线滑向左侧双人中景"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG03",
+      "seconds": 10.34,
+      "shots": [
+        {
+          "id": "SEG03-SH01",
+          "start": 0,
+          "end": 1.273,
+          "music_event": "玫瑰起拍 · 23.722s | 100 BPM",
+          "motion_refs": [
+            "M05"
+          ],
+          "motion_detail": "右手自脸侧慢落，眼神先从睫毛下露出；重心移上右脚掌，开始留头点转",
+          "visible_action_focus": "下落手指露眼神",
+          "size": "近肖像",
+          "subject": "美琴单人",
+          "visual_goal": "玫瑰起拍。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "近肖像/过烛侧滑/下落手指露眼神",
+          "focus": "下落手指露眼神",
+          "camera": {
+            "viewpoint": "近肖像",
+            "movement": "过烛侧滑",
+            "geometry": "近肖像/过烛侧滑/下落手指露眼神",
+            "position": "近肖像",
+            "path": "过烛侧滑",
+            "end_position": "留头反向划脚"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "沿手势切近，右手在脸侧下落",
+          "start_state": "右手在脸侧下落",
+          "end_state": "留头反向划脚",
+          "handoff_point": "留头反向划脚",
+          "shot_id": null
+        },
+        {
+          "id": "SEG03-SH02",
+          "start": 1.273,
+          "end": 7.873,
+          "music_event": "留头反向划脚 · 24.995s | 100 BPM",
+          "motion_refs": [
+            "M05"
+          ],
+          "motion_detail": "右轴留头平转一圈，落掌接左脚反向长划弧与二次小划弧；收脚立住，右手指尖停向玫瑰，视线垂下",
+          "visible_action_focus": "留头反向划脚",
+          "size": "全身三分侧",
+          "subject": "美琴单人",
+          "visual_goal": "玫瑰起拍。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "全身三分侧/绕支撑腿六十度/留头反向划脚",
+          "focus": "留头反向划脚",
+          "camera": {
+            "viewpoint": "全身三分侧",
+            "movement": "绕支撑腿六十度",
+            "geometry": "全身三分侧/绕支撑腿六十度/留头反向划脚",
+            "position": "全身三分侧",
+            "path": "绕支撑腿六十度",
+            "end_position": "玫瑰停指转视线"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：留头反向划脚",
+          "start_state": "留头反向划脚",
+          "end_state": "玫瑰停指转视线",
+          "handoff_point": "玫瑰停指转视线",
+          "shot_id": null
+        },
+        {
+          "id": "SEG03-SH03",
+          "start": 7.873,
+          "end": 10.34,
+          "music_event": "玫瑰停指转视线 · 31.595s | 100 BPM",
+          "motion_refs": [
+            "M05"
+          ],
+          "motion_detail": "指尖悬在玫瑰旁后轻轻掠过花瓣，手腕弯转，视线先于下巴转向画右并定住",
+          "visible_action_focus": "玫瑰停指转视线",
+          "size": "胸上近景",
+          "subject": "美琴单人",
+          "visual_goal": "玫瑰起拍。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "胸上近景/弧末轻推/玫瑰停指转视线",
+          "focus": "玫瑰停指转视线",
+          "camera": {
+            "viewpoint": "胸上近景",
+            "movement": "弧末轻推",
+            "geometry": "胸上近景/弧末轻推/玫瑰停指转视线",
+            "position": "胸上近景",
+            "path": "弧末轻推",
+            "end_position": "右手掠过玫瑰，视线投向右方"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：玫瑰停指转视线",
+          "start_state": "玫瑰停指转视线",
+          "end_state": "右手掠过玫瑰，视线投向右方",
+          "handoff_point": "右手掠过玫瑰，视线投向右方",
+          "shot_id": null
+        }
+      ],
+      "entry_preparation": {
+        "method": "inline_recomposition",
+        "source_fit": "mismatch",
+        "reason": "身份图只提供造型，按舞句重新建立构图。",
+        "target_state": "右手在脸侧下落；近肖像/过烛侧滑/下落手指露眼神",
+        "source_basis": "Picture 1",
+        "boundary_tradeoff": {
+          "previous_job": "SEG02-J02",
+          "intent": "match_cut",
+          "preserve": "美琴右手掠过右脸，黑子目光停在她手上",
+          "change": "沿手势切近，右手在脸侧下落；由脸侧近景随手下降到近身全身，绕支撑脚走60度"
+        }
+      }
+    },
+    {
+      "id": "SEG04",
+      "seconds": 11.261,
+      "shots": [
+        {
+          "id": "SEG04-SH01",
+          "start": 0,
+          "end": 11.261,
+          "music_event": "接风 · 34.062s | 100 BPM",
+          "motion_refs": [
+            "M06",
+            "M37"
+          ],
+          "motion_detail": "连续单人现代舞舞句（局部吸收芭蕾线条）：回望起势——软膝下沉到高半脚尖快速交替步——轻三步换重心——低位滑步——并脚小跳落地回弹——快速小步与两次低位轻跳——连接步——紧凑交叉转正——收脚落跟，右脚尖悬停",
+          "visible_action_focus": "整句芭蕾轻快小跳",
+          "size": "连续全身三分之二侧到正面",
+          "subject": "黑子单人",
+          "visual_goal": "接风。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "[Shot 1] One continuous full-body three-quarter shot at eye height, gliding alongside Kuroko's travelling phrase from the moon axis toward the candle wall without a cut. Keep her ears, both shoes and the floor reflection in frame from start to finish so the modern-dance footwork, released torso and continuous travelling momentum read as one unbroken dance sentence.",
+          "focus": "整句芭蕾轻快小跳",
+          "camera": {
+            "viewpoint": "连续全身三分之二侧",
+            "movement": "连续横轨跟拍，不切镜",
+            "geometry": "[Shot 1] One continuous full-body three-quarter shot at eye height, gliding alongside Kuroko's travelling phrase from the moon axis toward the candle wall without a cut. Keep her ears, both shoes and the floor reflection in frame from start to finish so the modern-dance footwork, released torso and continuous travelling momentum read as one unbroken dance sentence.",
+            "position": "连续全身三分之二侧",
+            "path": "连续横轨跟拍，不切镜",
+            "end_position": "右脚尖悬在地板反光上"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "接上一段视线反打，从回望起势，不切镜连续完成整句芭蕾",
+          "start_state": "从画右向左回望",
+          "end_state": "右脚尖悬在地板反光上",
+          "handoff_point": "右脚尖悬在地板反光上",
+          "shot_id": null
+        }
+      ],
+      "entry_preparation": {
+        "method": "inline_recomposition",
+        "source_fit": "mismatch",
+        "reason": "身份图只提供造型，按舞句重新建立构图。",
+        "target_state": "从画右向左回望；右侧半身/眼平向左跟拍/先眼后肩",
+        "source_basis": "Picture 2",
+        "boundary_tradeoff": {
+          "previous_job": "SEG03",
+          "intent": "match_cut",
+          "preserve": "右手掠过玫瑰，视线投向右方",
+          "change": "视线反打，从画右向左回望；从回望半身向左平移，落到双脚可见的全身"
+        }
+      }
+    },
+    {
+      "id": "SEG05",
+      "seconds": 10.501,
+      "shots": [
+        {
+          "id": "SEG05-SH01",
+          "start": 0,
+          "end": 3.672,
+          "music_event": "两次回弹 · 45.323s | 100 BPM",
+          "motion_refs": [
+            "M07"
+          ],
+          "motion_detail": "左脚承重、左手叉腰右手贴腿，右点地回弹收并；镜像左侧，收步落回小屈膝，头部延迟回正",
+          "visible_action_focus": "两次点收",
+          "size": "低位全身",
+          "subject": "黑子单人",
+          "visual_goal": "两次回弹。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "低位全身/短促反向滑轨/两次点收",
+          "focus": "两次点收",
+          "camera": {
+            "viewpoint": "低位全身",
+            "movement": "短促反向滑轨",
+            "geometry": "低位全身/短促反向滑轨/两次点收",
+            "position": "低位全身",
+            "path": "短促反向滑轨",
+            "end_position": "头部延迟回正"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "脚尖落地接动作，右脚尖向下",
+          "start_state": "右脚尖向下",
+          "end_state": "头部延迟回正",
+          "handoff_point": "头部延迟回正",
+          "shot_id": null
+        },
+        {
+          "id": "SEG05-SH02",
+          "start": 3.672,
+          "end": 8.472,
+          "music_event": "头部延迟回正 · 48.995s | 100 BPM",
+          "motion_refs": [
+            "M07",
+            "M38"
+          ],
+          "motion_detail": "A20末两拍定住宽立顶胯与点头；解冻后右手离胯、左臂向画左慢扫、重心侧移并收回腰侧",
+          "visible_action_focus": "开立顶胯",
+          "size": "三分侧全身",
+          "subject": "黑子单人",
+          "visual_goal": "两次回弹。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "三分侧全身/绕左前掌再上升/头部延迟回正",
+          "focus": "开立顶胯",
+          "camera": {
+            "viewpoint": "三分侧全身",
+            "movement": "绕左前掌再上升",
+            "geometry": "三分侧全身/绕左前掌再上升/开立顶胯",
+            "position": "三分侧全身",
+            "path": "绕左前掌再上升",
+            "end_position": "脚跟落下时眼神回答"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：头部延迟回正",
+          "start_state": "头部延迟回正",
+          "end_state": "宽立定住，左臂低位向画左打开",
+          "handoff_point": "宽立定住，左臂低位向画左打开",
+          "shot_id": null
+        },
+        {
+          "id": "SEG05-SH03",
+          "start": 8.472,
+          "end": 10.501,
+          "music_event": "脚跟落下时眼神回答 · 53.795s | 100 BPM",
+          "motion_refs": [
+            "M39"
+          ],
+          "motion_detail": "肩上一寸近景定住，左臂向画左伸展，眼神回镜头浅笑",
+          "visible_action_focus": "定镜眼神回答",
+          "size": "肩上写真",
+          "subject": "黑子单人",
+          "visual_goal": "两次回弹。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "肩上写真/定镜浅焦/脚跟落下时眼神回答",
+          "focus": "定镜眼神回答",
+          "camera": {
+            "viewpoint": "肩上写真",
+            "movement": "定镜浅焦",
+            "geometry": "肩上写真/定镜浅焦/定镜眼神回答",
+            "position": "肩上写真",
+            "path": "定镜浅焦",
+            "end_position": "左手向画左扫出"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：脚跟落下时眼神回答",
+          "start_state": "宽立定住，左臂低位向画左打开",
+          "end_state": "左手向画左扫出",
+          "handoff_point": "左手向画左扫出",
+          "shot_id": null
+        }
+      ],
+      "entry_preparation": {
+        "method": "inline_recomposition",
+        "source_fit": "mismatch",
+        "reason": "身份图只提供造型，按舞句重新建立构图。",
+        "target_state": "右脚尖向下；低位全身/短促反向滑轨/两次点收",
+        "source_basis": "Picture 2",
+        "boundary_tradeoff": {
+          "previous_job": "SEG04",
+          "intent": "match_cut",
+          "preserve": "右脚尖悬在地板反光上",
+          "change": "脚尖落地接动作，右脚尖向下；低位跟脚，随起踵摇臂升至眼平近景，停在笑眼"
+        }
+      }
+    },
+    {
+      "id": "SEG06",
+      "seconds": 13.041,
+      "shots": [
+        {
+          "id": "SEG06-SH01",
+          "start": 0,
+          "end": 3.371,
+          "music_event": "迎风 · 55.824s | 100 BPM",
+          "motion_refs": [
+            "M08"
+          ],
+          "motion_detail": "右手领云手螺旋横抹，左盖步、掌心翻转，躯干随臂缠绕；前臂过镜后亮出脚步，裙摆滞后，右手抽出邀请线",
+          "visible_action_focus": "前臂遮挡后亮出脚步",
+          "size": "半身到全身",
+          "subject": "美琴单人",
+          "visual_goal": "迎风。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "半身到全身/绕过近手/前臂遮挡后亮出脚步",
+          "focus": "前臂遮挡后亮出脚步",
+          "camera": {
+            "viewpoint": "半身到全身",
+            "movement": "绕过近手",
+            "geometry": "半身到全身/绕过近手/前臂遮挡后亮出脚步",
+            "position": "半身到全身",
+            "path": "绕过近手",
+            "end_position": "裙摆滞后递出邀请"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "沿手扫方向换人，右手沿画左接入",
+          "start_state": "右手沿画左接入",
+          "end_state": "裙摆滞后递出邀请",
+          "handoff_point": "裙摆滞后递出邀请",
+          "shot_id": null
+        },
+        {
+          "id": "SEG06-SH02",
+          "start": 3.371,
+          "end": 8.771,
+          "music_event": "裙摆滞后递出邀请 · 59.195s | 100 BPM",
+          "motion_refs": [
+            "M08",
+            "M40"
+          ],
+          "motion_detail": "左轴踏回背转前、双臂经脸前交叉下沉；开手落位，右臂向画右空位拉出邀请长线，眼神随指尖",
+          "visible_action_focus": "裙摆滞后递出邀请",
+          "size": "全身三分侧",
+          "subject": "美琴单人",
+          "visual_goal": "迎风。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "全身三分侧/环绕减速/裙摆滞后递出邀请",
+          "focus": "裙摆滞后递出邀请",
+          "camera": {
+            "viewpoint": "全身三分侧",
+            "movement": "环绕减速",
+            "geometry": "全身三分侧/环绕减速/裙摆滞后递出邀请",
+            "position": "全身三分侧",
+            "path": "环绕减速",
+            "end_position": "右臂指向画右空位"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：裙摆滞后递出邀请",
+          "start_state": "裙摆滞后递出邀请",
+          "end_state": "右臂指向画右空位",
+          "handoff_point": "右臂指向画右空位",
+          "shot_id": null
+        },
+        {
+          "id": "SEG06-SH03",
+          "start": 8.771,
+          "end": 13.041,
+          "music_event": "第一次合拍 · 64.595s | 100 BPM",
+          "motion_refs": [
+            "M41",
+            "M09",
+            "M42"
+          ],
+          "motion_detail": "美琴留出空拍，黑子从右侧进画右脚双击；两人合掌同落、单臂侧开、回胸点头，首拍只同步落地，末拍双肘折回胸前",
+          "visible_action_focus": "红鞋双击接金裙",
+          "size": "双人全身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "第一次合拍。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "双人全身/轻摇后锁定/红鞋双击接金裙",
+          "focus": "红鞋双击接金裙",
+          "camera": {
+            "viewpoint": "双人全身",
+            "movement": "轻摇后锁定",
+            "geometry": "双人全身/轻摇后锁定/红鞋双击接金裙",
+            "position": "双人全身",
+            "path": "轻摇后锁定",
+            "end_position": "内侧肘部折回胸前"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "手指指向的人入画，美琴右臂指右，黑子自右侧起步",
+          "start_state": "美琴右臂指右，黑子自右侧起步",
+          "end_state": "内侧肘部折回胸前",
+          "handoff_point": "内侧肘部折回胸前",
+          "shot_id": null
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG06-J01",
+          "shots": [
+            "SEG06-SH01",
+            "SEG06-SH02"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "右手沿画左接入；半身到全身/绕过近手/前臂遮挡后亮出脚步",
+            "source_basis": "Picture 1",
+            "boundary_tradeoff": {
+              "previous_job": "SEG05",
+              "intent": "match_cut",
+              "preserve": "左手向画左扫出",
+              "change": "沿手扫方向换人，右手沿画左接入；侧后跟随裙摆，弧行至三分之二侧脸近身全身"
+            }
+          }
+        },
+        {
+          "id": "SEG06-J02",
+          "shots": [
+            "SEG06-SH03"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "美琴右臂指右，黑子自右侧起步；双人全身/轻摇后锁定/红鞋双击接金裙",
+            "source_basis": "Picture 1 / Picture 2",
+            "boundary_tradeoff": {
+              "previous_job": "SEG06-J01",
+              "intent": "match_cut",
+              "preserve": "右臂指向画右空位",
+              "change": "双人近身全景，固定到共同落跟，保留细小反弹"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG07",
+      "seconds": 14.001,
+      "shots": [
+        {
+          "id": "SEG07-SH01",
+          "start": 0,
+          "end": 5.33,
+          "music_event": "折翼 · 68.865s | 100 BPM",
+          "motion_refs": [
+            "M10",
+            "M43"
+          ],
+          "motion_detail": "K41三拍原速：内倾拳收下巴屈膝；左先右后外转背对镜头、越肩回眸；回正双弹；接低位折翼内收与提踵起势",
+          "visible_action_focus": "原速对靠转身接低位折翼",
+          "size": "近全身转背",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "折翼。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "近全身转背/跟肩起摇臂/反向拧开",
+          "focus": "原速对靠转身接低位折翼",
+          "camera": {
+            "viewpoint": "近全身转背",
+            "movement": "跟肩起摇臂",
+            "geometry": "近全身转背/跟肩起摇臂/反向拧开",
+            "position": "近全身转背",
+            "path": "跟肩起摇臂",
+            "end_position": "低位折翼蓄势"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "肘部折叠接上，内侧肘部折回胸前",
+          "start_state": "内侧肘部折回胸前",
+          "end_state": "低位折翼蓄势",
+          "handoff_point": "低位折翼蓄势",
+          "shot_id": null
+        },
+        {
+          "id": "SEG07-SH02",
+          "start": 5.33,
+          "end": 9.53,
+          "music_event": "折肘双弹 · 74.195s | 100 BPM",
+          "motion_refs": [
+            "M43"
+          ],
+          "motion_detail": "低位折翼展开：背面俯视起身、双臂高展；外转回正、低位收翼，外脚承重双臂折在胸前",
+          "visible_action_focus": "折翼收束",
+          "size": "背面俯视至正面全身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "折翼。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "背面俯视起身至正面全身/摇臂落回中轴/折翼收束",
+          "focus": "折翼收束",
+          "camera": {
+            "viewpoint": "背面俯视起身至正面全身",
+            "movement": "摇臂落回中轴",
+            "geometry": "背面俯视起身至正面全身/摇臂落回中轴/折翼收束",
+            "position": "背面俯视起身至正面全身",
+            "path": "摇臂落回中轴",
+            "end_position": "各自外脚承重，双臂折在胸前"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：低位折翼收束",
+          "start_state": "低位折翼蓄势",
+          "end_state": "各自外脚承重，双臂折在胸前",
+          "handoff_point": "各自外脚承重，双臂折在胸前",
+          "shot_id": null
+        },
+        {
+          "id": "SEG07-SH03",
+          "start": 9.53,
+          "end": 14.001,
+          "music_event": "启翼 · 78.395s | 100 BPM",
+          "motion_refs": [
+            "M11",
+            "M44"
+          ],
+          "motion_detail": "髋驱侧摇接肩肘回弹，前臂横扫；双掌前推下传至屈膝下沉，双臂后扫换向回弹，外转回正后低位交叉翼线收住",
+          "visible_action_focus": "翼线下收",
+          "size": "双人全身（腰高起）",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "启翼。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。",
+          "composition": "双人全身/腰高降至膝高浅弧绕右30°/回弹上摇回中轴/翼线下收",
+          "focus": "翼线下收",
+          "camera": {
+            "viewpoint": "腰高全身起至胸高中轴全身",
+            "movement": "下沉至膝高、右向浅弧30°、回弹上摇回中轴",
+            "geometry": "腰高50mm双人全身/降至膝高绕右30°/升至胸高回中轴",
+            "position": "正面略偏左腰高",
+            "path": "腰高降至膝高→向右浅弧30°→升至胸高回到正面中轴",
+            "end_position": "正面中轴胸高，外脚屈膝承重，内脚尖斜点向中线，双前臂低位交叉"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "肘尖相位切黑，各自外脚承重，双臂折在胸前",
+          "start_state": "各自外脚承重，双臂折在胸前",
+          "end_state": "外脚屈膝承重，内脚尖斜点向中线，双前臂低位交叉",
+          "handoff_point": "外脚屈膝承重，内脚尖斜点向中线，双前臂低位交叉",
+          "still_design": {
+            "facts": "美琴画左、黑子画右，各走独立通道，各自外脚承重，双臂折在胸前。左短发侧玫瑰，右双马尾兔耳。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。",
+            "composition": "9:16，腰高50mm双人全身起，头顶5%、鞋底3%；左树右烛，月窗在上，人物轮廓与手臂之间留暖金负空间。",
+            "narrative": "肘尖相位切黑。以上一任务末帧为姿态依据，锁定支撑脚和手腕高度；切黑后从正面略偏左腰高全身起，保持单镜完成下沉浅弧与回弹上摇。",
+            "motif": "启翼"
+          },
+          "shot_id": null
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG07-J01",
+          "shots": [
+            "SEG07-SH01",
+            "SEG07-SH02"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "内侧肘部折回胸前；K41原速完成接低位折翼展开，收束至外脚承重、双臂折在胸前",
+            "source_basis": "Picture 1 / Picture 2",
+            "boundary_tradeoff": {
+              "previous_job": "SEG06-J02",
+              "intent": "match_cut",
+              "preserve": "内侧肘部折回胸前",
+              "change": "肘部折叠接上，K41三拍原速完成后接低位折翼与背面起身展翼，返回胸高正轴收束；摇臂随背转升高看地面双弧"
+            }
+          }
+        },
+        {
+          "id": "SEG07-J02",
+          "shots": [
+            "SEG07-SH03"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "两张单人身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "各自外脚承重，双臂折在胸前；腰高降至膝高、向右浅弧30°后回弹上摇回到正面中轴全身，低位交叉翼线收住",
+            "source_basis": "Picture 1 / Picture 2",
+            "boundary_tradeoff": {
+              "previous_job": "SEG07-J01",
+              "intent": "match_cut",
+              "preserve": "各自外脚承重，双臂折在胸前",
+              "change": "肘尖相位切黑，各自外脚承重，双臂折在胸前；从腰高全身下沉至膝高，沿30°浅弧绕右，再随外转回弹上摇回中轴全身，定格低位交叉翼线"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG08",
+      "seconds": 10.6,
+      "shots": [
+        {
+          "id": "SEG08-SH01",
+          "start": 0,
+          "end": 2.729,
+          "music_event": "悬停 · 82.866s | 100 BPM",
+          "motion_refs": [
+            "M12"
+          ],
+          "motion_detail": "低位交叉臂静蓄；肘领双臂向两侧弧形展开，外臂斜上到顶，脚跟最后离地提踵成高对低对角",
+          "visible_action_focus": "足跟最后离地",
+          "size": "双人全身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "悬停。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。",
+          "composition": "双人全身/静止留顶空/足跟最后离地",
+          "focus": "足跟最后离地",
+          "camera": {
+            "viewpoint": "双人全身",
+            "movement": "静止留顶空",
+            "geometry": "双人全身/静止留顶空/足跟最后离地",
+            "position": "双人全身",
+            "path": "静止留顶空",
+            "end_position": "外臂斜上到顶，脚跟刚提起"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "接住低位悬停，支撑脚蹬地先于外臂展开",
+          "start_state": "外脚屈膝承重，内脚尖斜点向中线，双前臂低位交叉",
+          "end_state": "外臂斜上到顶，脚跟刚提起",
+          "handoff_point": "外臂斜上到顶，脚跟刚提起",
+          "still_design": {
+            "facts": "美琴画左、黑子画右，各走独立通道，外臂伸向斜上，内臂低垂。左短发侧玫瑰，右双马尾兔耳。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。",
+            "composition": "9:16，胸高50mm。头饰以上5%，鞋底以下3%。左树右烛，月窗在上，人物轮廓与手臂之间留暖金负空间。",
+            "narrative": "同一姿态延续。以上一任务末帧为姿态依据，锁定支撑脚和手腕高度。延续剪影内的动作方向。",
+            "motif": "悬停"
+          },
+          "shot_id": null
+        },
+        {
+          "id": "SEG08-SH02",
+          "start": 2.729,
+          "end": 7.529,
+          "music_event": "金翼 · 85.595s | 100 BPM",
+          "motion_refs": [
+            "M13",
+            "M45"
+          ],
+          "motion_detail": "提踵落软膝，黑子窄半径先收踝转一圈，美琴迟半拍宽弧跟转；同拍落外跟裙摆一窄一宽，黑子直接接轻跳",
+          "visible_action_focus": "黑子先收轴",
+          "size": "双人全身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "金翼。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "双人全身/静机看两圈/黑子先收轴",
+          "focus": "黑子先收轴",
+          "camera": {
+            "viewpoint": "双人全身",
+            "movement": "静机看两圈",
+            "geometry": "双人全身/静机看两圈/黑子先收轴",
+            "position": "双人全身",
+            "path": "静机看两圈",
+            "end_position": "黑子接起跳"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "升腕顶点显影，外臂斜上到顶，脚跟刚提起",
+          "start_state": "外臂斜上到顶，脚跟刚提起",
+          "end_state": "黑子接起跳",
+          "handoff_point": "黑子接起跳",
+          "still_design": {
+            "facts": "美琴画左、黑子画右，各走独立通道，外臂斜上到顶，脚跟刚提起。左短发侧玫瑰，右双马尾兔耳。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+            "composition": "9:16，胸高50mm。头饰以上5%，鞋底以下3%。左树右烛，月窗在上，人物轮廓与手臂之间留暖金负空间。",
+            "narrative": "升腕顶点显影。以上一任务末帧为姿态依据，锁定支撑脚和手腕高度。沿用同景别同机位，零帧硬切。",
+            "motif": "金翼"
+          },
+          "shot_id": null
+        },
+        {
+          "id": "SEG08-SH03",
+          "start": 7.529,
+          "end": 10.6,
+          "music_event": "黑子接起跳 · 90.395s | 100 BPM",
+          "motion_refs": [
+            "M45"
+          ],
+          "motion_detail": "黑子轻跳接右转，落地肩带小半转，双马尾向右甩出；美琴稳停左侧，手臂低开",
+          "visible_action_focus": "黑子接起跳",
+          "size": "双人全身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "金翼。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "双人全身/先近后缓退全身/黑子接起跳",
+          "focus": "黑子接起跳",
+          "camera": {
+            "viewpoint": "双人全身",
+            "movement": "先近后缓退全身",
+            "geometry": "双人全身/先近后缓退全身/黑子接起跳",
+            "position": "双人全身",
+            "path": "先近后缓退全身",
+            "end_position": "黑子右转甩出发梢，美琴停在左侧"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：黑子接起跳",
+          "start_state": "黑子接起跳",
+          "end_state": "黑子右转甩出发梢，美琴停在左侧",
+          "handoff_point": "黑子右转甩出发梢，美琴停在左侧",
+          "still_design": {
+            "facts": "美琴画左、黑子画右，各走独立通道，外臂斜上到顶，脚跟刚提起。左短发侧玫瑰，右双马尾兔耳。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+            "composition": "9:16，胸高50mm。头饰以上5%，鞋底以下3%。左树右烛，月窗在上，人物轮廓与手臂之间留暖金负空间。",
+            "narrative": "升腕顶点显影。以上一任务末帧为姿态依据，锁定支撑脚和手腕高度。沿用同景别同机位，零帧硬切。",
+            "motif": "金翼"
+          },
+          "shot_id": null
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG08-J01",
+          "shots": [
+            "SEG08-SH01"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "两张单人身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "外脚屈膝承重，内脚尖斜点向中线，双前臂低位交叉；双人全身/静止留顶空/足跟最后离地",
+            "source_basis": "Picture 1 / Picture 2",
+            "boundary_tradeoff": {
+              "previous_job": "SEG07-J02",
+              "intent": "match_cut",
+              "preserve": "外脚屈膝承重，内脚尖斜点向中线，双前臂低位交叉",
+              "change": "低位悬停接蹬地"
+            }
+          }
+        },
+        {
+          "id": "SEG08-J02",
+          "shots": [
+            "SEG08-SH02",
+            "SEG08-SH03"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "两张单人身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "外臂斜上到顶，脚跟刚提起；双人全身/静机看两圈/黑子先收轴",
+            "source_basis": "Picture 1 / Picture 2",
+            "boundary_tradeoff": {
+              "previous_job": "SEG08-J01",
+              "intent": "match_cut",
+              "preserve": "外臂斜上到顶，脚跟刚提起",
+              "change": "胸高全身锁住两圈落点，黑子小跳落地后镜头先近后缓退回全身，给SEG09单人切入留下同景别接点"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG09",
+      "seconds": 10.729,
+      "shots": [
+        {
+          "id": "SEG09-SH01",
+          "start": 0,
+          "end": 10.729,
+          "music_event": "轻跳 · 93.466s | 100 BPM",
+          "motion_refs": [
+            "M46",
+            "M14",
+            "M47"
+          ],
+          "motion_detail": "回望收臂接A10两拍并脚小跳；交叉步后撤接低位横扫半转、轻三步换重心、低位滑步、紧凑交叉转正，收脚落跟后右脚前伸悬趾，眼神转向画左",
+          "visible_action_focus": "交叉步低扫转与悬趾",
+          "size": "单人全身",
+          "subject": "黑子单人",
+          "visual_goal": "轻跳。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "单人全身/正面固定轻漂/交叉步低扫转留出位移",
+          "focus": "交叉步低扫转与悬趾",
+          "camera": {
+            "viewpoint": "单人全身",
+            "movement": "正面固定轻漂",
+            "geometry": "单人全身/正面固定轻漂/交叉步低扫转留出位移",
+            "position": "单人全身",
+            "path": "正面固定轻漂",
+            "end_position": "右脚尖悬起，准备落跟"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "发梢甩动接转身，顺着右转收回目光；同景别切到单人全身，不切鞋跟特写",
+          "start_state": "顺着右转收回目光",
+          "end_state": "右脚尖悬起，准备落跟",
+          "handoff_point": "右脚尖悬起，准备落跟",
+          "shot_id": null
+        }
+      ],
+      "entry_preparation": {
+        "method": "inline_recomposition",
+        "source_fit": "mismatch",
+        "reason": "身份图只提供造型，按舞句重新建立构图。",
+        "target_state": "顺着右转收回目光；单人全身/正面固定轻漂/交叉步低扫转留出位移",
+        "source_basis": "Picture 2",
+        "boundary_tradeoff": {
+          "previous_job": "SEG08-J02",
+          "intent": "match_cut",
+          "preserve": "黑子右转甩出发梢，美琴停在左侧",
+          "change": "发梢甩动接转身，顺着右转收回目光；同景别接单人全身，镜头只轻漂不跟速，完整显示交叉步、低扫转、滑步与转正的位移"
+        }
+      }
+    },
+    {
+      "id": "SEG10",
+      "seconds": 13.773,
+      "shots": [
+        {
+          "id": "SEG10-SH01",
+          "start": 0,
+          "end": 4.2,
+          "music_event": "双弧 · 104.195s | 100 BPM",
+          "motion_refs": [
+            "M15"
+          ],
+          "motion_detail": "黑子右跟落定、美琴左脚启动；张臂借角动量提踵各转两圈，肘收加速、开臂制动，背身急停外臂直举",
+          "visible_action_focus": "半径差与收肘",
+          "size": "双人全身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "双弧。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "双人全身/腰高短弧/半径差与收肘",
+          "focus": "半径差与收肘",
+          "camera": {
+            "viewpoint": "双人全身",
+            "movement": "腰高短弧",
+            "geometry": "双人全身/腰高短弧/半径差与收肘",
+            "position": "双人全身",
+            "path": "腰高短弧",
+            "end_position": "背对镜头，外臂直举，发梢惯性回甩"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "落跟声势扩大到双人，黑子落右跟，美琴从左脚启动",
+          "start_state": "黑子落右跟，美琴从左脚启动",
+          "end_state": "背对镜头，外臂直举，发梢惯性回甩",
+          "handoff_point": "背对镜头，外臂直举，发梢惯性回甩",
+          "shot_id": null
+        },
+        {
+          "id": "SEG10-SH02",
+          "start": 4.2,
+          "end": 10.2,
+          "music_event": "脚下双扇分离 · 108.395s | 100 BPM",
+          "motion_refs": [
+            "M48"
+          ],
+          "motion_detail": "背面高位定格后外臂慢落，双肩呼吸；头越左肩回望镜头，重心沉外脚、内脚收拢，背面定住",
+          "visible_action_focus": "背身呼吸与回望",
+          "size": "背面大全景",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "双弧。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "背面高位至背面全身/摇臂渐停/背身呼吸回望",
+          "focus": "背身呼吸与回望",
+          "camera": {
+            "viewpoint": "背面高位至背面全身",
+            "movement": "摇臂渐停",
+            "geometry": "背面高位至背面全身/摇臂渐停/背身呼吸回望",
+            "position": "背面高位至背面全身",
+            "path": "摇臂渐停",
+            "end_position": "背对镜头，双脚交叉，双臂低垂，越肩回望"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：背身外臂直举",
+          "start_state": "背对镜头，外臂直举，发梢惯性回甩",
+          "end_state": "背对镜头，双脚交叉，双臂低垂，越肩回望",
+          "handoff_point": "背对镜头，双脚交叉，双臂低垂，越肩回望",
+          "shot_id": null
+        },
+        {
+          "id": "SEG10-SH03",
+          "start": 10.2,
+          "end": 13.773,
+          "music_event": "脚尖交叉接八字 · 114.395s | 100 BPM",
+          "motion_refs": [
+            "M49"
+          ],
+          "motion_detail": "双鞋局部：脚尖交叉换重心、开合走八字底环；收在背身站姿，美琴左鞋沿弧向前送出",
+          "visible_action_focus": "脚尖交叉接八字",
+          "size": "鞋尖双人局部",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "双弧。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "鞋尖双人局部/下降收向画左/脚尖交叉接八字",
+          "focus": "脚尖交叉接八字",
+          "camera": {
+            "viewpoint": "鞋尖双人局部",
+            "movement": "下降收向画左",
+            "geometry": "鞋尖双人局部/下降收向画左/脚尖交叉接八字",
+            "position": "鞋尖双人局部",
+            "path": "下降收向画左",
+            "end_position": "两人背向镜头，美琴左鞋沿弧向前"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：脚尖交叉接八字",
+          "start_state": "背对镜头，双脚交叉，双臂低垂，越肩回望",
+          "end_state": "两人背向镜头，美琴左鞋沿弧向前",
+          "handoff_point": "两人背向镜头，美琴左鞋沿弧向前",
+          "shot_id": null
+        }
+      ],
+      "entry_preparation": {
+        "method": "inline_recomposition",
+        "source_fit": "mismatch",
+        "reason": "身份图只提供造型，按舞句重新建立构图。",
+        "target_state": "黑子落右跟，美琴从左脚启动；双人全身/腰高短弧/半径差与收肘",
+        "source_basis": "Picture 1 / Picture 2",
+        "boundary_tradeoff": {
+          "previous_job": "SEG09",
+          "intent": "match_cut",
+          "preserve": "右跟悬起，准备落下",
+          "change": "落跟声势扩大到双人，黑子落右跟，美琴从左脚启动；背身时摇臂向后升成全景，俯看两条足迹，收向金鞋"
+        }
+      }
+    },
+    {
+      "id": "SEG11",
+      "seconds": 13.761,
+      "shots": [
+        {
+          "id": "SEG11-SH01",
+          "start": 0,
+          "end": 3.627,
+          "music_event": "金色八字 · 117.968s | 100 BPM",
+          "motion_refs": [
+            "M50"
+          ],
+          "motion_detail": "左鞋贴地画前半弧，左右脚交替走八字底环，膝屈伸、骨盆随踝螺旋上提，左跟抬起把动力送到肩",
+          "visible_action_focus": "接八字底环",
+          "size": "足部特写",
+          "subject": "美琴单人",
+          "visual_goal": "金色八字。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "足部特写/贴地绕半弧/接八字底环",
+          "focus": "接八字底环",
+          "camera": {
+            "viewpoint": "足部特写",
+            "movement": "贴地绕半弧",
+            "geometry": "足部特写/贴地绕半弧/接八字底环",
+            "position": "足部特写",
+            "path": "贴地绕半弧",
+            "end_position": "足下八字传到肩"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "沿鞋尖弧线进入特写，左鞋沿弧向前",
+          "start_state": "左鞋沿弧向前",
+          "end_state": "足下八字传到肩",
+          "handoff_point": "足下八字传到肩",
+          "shot_id": null
+        },
+        {
+          "id": "SEG11-SH02",
+          "start": 3.627,
+          "end": 9.627,
+          "music_event": "足下八字传到肩 · 121.595s | 100 BPM",
+          "motion_refs": [
+            "M16"
+          ],
+          "motion_detail": "右领云手横磨过面，左盖步翻腕；左轴踏转背回前，双臂经面前交叉下沉后低开，重心停左掌、右跟落定",
+          "visible_action_focus": "足下八字传到肩",
+          "size": "全身绕至近景",
+          "subject": "美琴单人",
+          "visual_goal": "金色八字。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "全身绕至近景/随掌螺旋上升/足下八字传到肩",
+          "focus": "足下八字传到肩",
+          "camera": {
+            "viewpoint": "全身绕至近景",
+            "movement": "随掌螺旋上升",
+            "geometry": "全身绕至近景/随掌螺旋上升/足下八字传到肩",
+            "position": "全身绕至近景",
+            "path": "随掌螺旋上升",
+            "end_position": "停跟后肘起"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：足下八字传到肩",
+          "start_state": "足下八字传到肩",
+          "end_state": "停跟后肘起",
+          "handoff_point": "停跟后肘起",
+          "shot_id": null
+        },
+        {
+          "id": "SEG11-SH03",
+          "start": 9.627,
+          "end": 13.761,
+          "music_event": "停跟后肘起 · 127.595s | 100 BPM",
+          "motion_refs": [
+            "M51"
+          ],
+          "motion_detail": "左跟停住、左肘先起，右指尖缓缓移向玫瑰；指尖停在花瓣前，视线仍低垂，肩颈安静呼吸",
+          "visible_action_focus": "停跟后肘起",
+          "size": "肩上侧写",
+          "subject": "美琴单人",
+          "visual_goal": "金色八字。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "肩上侧写/静镜慢换焦/停跟后肘起",
+          "focus": "停跟后肘起",
+          "camera": {
+            "viewpoint": "肩上侧写",
+            "movement": "静镜慢换焦",
+            "geometry": "肩上侧写/静镜慢换焦/停跟后肘起",
+            "position": "肩上侧写",
+            "path": "静镜慢换焦",
+            "end_position": "指尖将触玫瑰，视线仍垂下"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：停跟后肘起",
+          "start_state": "停跟后肘起",
+          "end_state": "指尖将触玫瑰，视线仍垂下",
+          "handoff_point": "指尖将触玫瑰，视线仍垂下",
+          "shot_id": null
+        }
+      ],
+      "entry_preparation": {
+        "method": "inline_recomposition",
+        "source_fit": "mismatch",
+        "reason": "身份图只提供造型，按舞句重新建立构图。",
+        "target_state": "左鞋沿弧向前；足部特写/贴地绕半弧/接八字底环",
+        "source_basis": "Picture 1",
+        "boundary_tradeoff": {
+          "previous_job": "SEG10",
+          "intent": "match_cut",
+          "preserve": "两人背向镜头，美琴左鞋沿弧向前",
+          "change": "沿鞋尖弧线进入特写，左鞋沿弧向前；金鞋特写随身体螺旋上升，背后环绕150度，靠近后才见正脸"
+        }
+      }
+    },
+    {
+      "id": "SEG12",
+      "seconds": 11.541,
+      "shots": [
+        {
+          "id": "SEG12-SH01",
+          "start": 0,
+          "end": 11.541,
+          "music_event": "冬夜肖像 · 131.729s | 100 BPM",
+          "motion_refs": [
+            "M17",
+            "M52"
+          ],
+          "motion_detail": "肩沉肋收、膝微沉、重心移动一厘米，手指逐节调整；眼神先回镜头再抬下巴，单臂慢侧伸回收，指尖掠过肩头金花结后静持",
+          "visible_action_focus": "视线晚于脊柱",
+          "size": "连续肖像至全身再回肩",
+          "subject": "美琴单人",
+          "visual_goal": "冬夜肖像。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "连续肖像至全身再回肩/慢退回旋/视线晚于脊柱",
+          "focus": "视线晚于脊柱",
+          "camera": {
+            "viewpoint": "连续肖像至全身再回肩",
+            "movement": "慢退回旋",
+            "geometry": "连续肖像至全身再回肩/慢退回旋/视线晚于脊柱",
+            "position": "连续肖像至全身再回肩",
+            "path": "慢退回旋",
+            "end_position": "手指掠过肩头金色花结"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "玫瑰形状接特写，指尖将触玫瑰",
+          "start_state": "指尖将触玫瑰",
+          "end_state": "手指掠过肩头金色花结",
+          "handoff_point": "手指掠过肩头金色花结",
+          "shot_id": null
+        }
+      ],
+      "single_take_reason": "延长一次完整呼吸，退到侧伸再从另一侧靠近，金花占位与下一镜红结相接。",
+      "entry_preparation": {
+        "method": "inline_recomposition",
+        "source_fit": "mismatch",
+        "reason": "身份图只提供造型，按舞句重新建立构图。",
+        "target_state": "指尖将触玫瑰；连续肖像至全身再回肩/慢退回旋/视线晚于脊柱",
+        "source_basis": "Picture 1",
+        "boundary_tradeoff": {
+          "previous_job": "SEG11",
+          "intent": "match_cut",
+          "preserve": "指尖将触玫瑰，视线仍垂下",
+          "change": "玫瑰形状接特写，指尖将触玫瑰；85mm肩部写真，从花瓣移焦眼睛，沿下降手势退至膝上"
+        }
+      }
+    },
+    {
+      "id": "SEG13",
+      "seconds": 12.581,
+      "shots": [
+        {
+          "id": "SEG13-SH01",
+          "start": 0,
+          "end": 2.925,
+          "music_event": "红结 · 143.270s | 100 BPM",
+          "motion_refs": [
+            "M18"
+          ],
+          "motion_detail": "指尖离红结，右腕内绕收胸弹指，左腕跟随；双腕外绕甩开五指，右手托腮左手镜像，双臂上波浪后甩腕下落",
+          "visible_action_focus": "手腕穿花",
+          "size": "蝴蝶结特写",
+          "subject": "黑子单人",
+          "visual_goal": "红结。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "蝴蝶结特写/从红结抬到侧脸/手腕穿花",
+          "focus": "手腕穿花",
+          "camera": {
+            "viewpoint": "蝴蝶结特写",
+            "movement": "从红结抬到侧脸",
+            "geometry": "蝴蝶结特写/从红结抬到侧脸/手腕穿花",
+            "position": "蝴蝶结特写",
+            "path": "从红结抬到侧脸",
+            "end_position": "双掌弹开"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "花结同位置换人，指尖从红色蝴蝶结旁离开",
+          "start_state": "指尖从红色蝴蝶结旁离开",
+          "end_state": "双掌弹开",
+          "handoff_point": "双掌弹开",
+          "shot_id": null
+        },
+        {
+          "id": "SEG13-SH02",
+          "start": 2.925,
+          "end": 8.325,
+          "music_event": "双掌弹开 · 146.195s | 100 BPM",
+          "motion_refs": [
+            "M18",
+            "M53"
+          ],
+          "motion_detail": "收腕下落与屈膝反拍；接原创跨步、收脚反向换步与腕波浪，双掌前推收脚",
+          "visible_action_focus": "双掌弹开",
+          "size": "三分侧全身",
+          "subject": "黑子单人",
+          "visual_goal": "红结。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "三分侧全身/直退让出交叉步/双掌弹开",
+          "focus": "双掌弹开",
+          "camera": {
+            "viewpoint": "三分侧全身",
+            "movement": "直退让出交叉步",
+            "geometry": "三分侧全身/直退让出交叉步/双掌弹开",
+            "position": "三分侧全身",
+            "path": "直退让出交叉步",
+            "end_position": "翻掌与脚尖同反转"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：双掌弹开",
+          "start_state": "双掌弹开",
+          "end_state": "翻掌与脚尖同反转",
+          "handoff_point": "翻掌与脚尖同反转",
+          "shot_id": null
+        },
+        {
+          "id": "SEG13-SH03",
+          "start": 8.325,
+          "end": 12.581,
+          "music_event": "翻掌与脚尖同反转 · 151.595s | 100 BPM",
+          "motion_refs": [
+            "M53"
+          ],
+          "motion_detail": "踏左脚右趾前点，双掌翻转与脚尖内转同拍；落小屈膝 做最后外绕腕再甩落，重心移左，左腕肩高翻开、右膝微屈",
+          "visible_action_focus": "翻掌与脚尖同反转",
+          "size": "高位全身",
+          "subject": "黑子单人",
+          "visual_goal": "红结。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "高位全身/斜俯跟足后回平/翻掌与脚尖同反转",
+          "focus": "翻掌与脚尖同反转",
+          "camera": {
+            "viewpoint": "高位全身",
+            "movement": "斜俯跟足后回平",
+            "geometry": "高位全身/斜俯跟足后回平/翻掌与脚尖同反转",
+            "position": "高位全身",
+            "path": "斜俯跟足后回平",
+            "end_position": "左腕翻开，右膝微屈"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：翻掌与脚尖同反转",
+          "start_state": "翻掌与脚尖同反转",
+          "end_state": "左腕翻开，右膝微屈",
+          "handoff_point": "左腕翻开，右膝微屈",
+          "shot_id": null
+        }
+      ],
+      "entry_preparation": {
+        "method": "inline_recomposition",
+        "source_fit": "mismatch",
+        "reason": "身份图只提供造型，按舞句重新建立构图。",
+        "target_state": "指尖从红色蝴蝶结旁离开；蝴蝶结特写/从红结抬到侧脸/手腕穿花",
+        "source_basis": "Picture 2",
+        "boundary_tradeoff": {
+          "previous_job": "SEG12",
+          "intent": "match_cut",
+          "preserve": "手指掠过肩头金色花结",
+          "change": "花结同位置换人，指尖从红色蝴蝶结旁离开；从蝴蝶结细节横滑到侧脸，升眼时托住半身，踏步跟出全身"
+        }
+      }
+    },
+    {
+      "id": "SEG14",
+      "seconds": 11.42,
+      "shots": [
+        {
+          "id": "SEG14-SH01",
+          "start": 0,
+          "end": 2.6,
+          "music_event": "逆拍 · 155.851s | 100 BPM",
+          "motion_refs": [
+            "M19"
+          ],
+          "motion_detail": "左腕翻开起势，斜上举臂接对侧小腿后勾、脚跟弹向臀部，换边一次，落低位屈膝双掌脸侧弹两下",
+          "visible_action_focus": "反拍勾腿",
+          "size": "正面全身",
+          "subject": "黑子单人",
+          "visual_goal": "逆拍。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "正面全身/低位平轨/反拍勾腿",
+          "focus": "反拍勾腿",
+          "camera": {
+            "viewpoint": "正面全身",
+            "movement": "低位平轨",
+            "geometry": "正面全身/低位平轨/反拍勾腿",
+            "position": "正面全身",
+            "path": "低位平轨",
+            "end_position": "低位屈膝，双掌立脸侧，落地弹尽"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "屈膝接弹步，左腕翻开，右膝微屈",
+          "start_state": "左腕翻开，右膝微屈",
+          "end_state": "低位屈膝，双掌立脸侧，落地弹尽",
+          "handoff_point": "低位屈膝，双掌立脸侧，落地弹尽",
+          "shot_id": null
+        },
+        {
+          "id": "SEG14-SH02",
+          "start": 2.6,
+          "end": 6.544,
+          "music_event": "空拍留在地面 · 159.995s | 100 BPM",
+          "motion_refs": [
+            "M54"
+          ],
+          "motion_detail": "撤掉预期第二跳，低位停住双臂落腰侧；躯干左倾视线左移，留出空拍后重心移左脚准备伸手",
+          "visible_action_focus": "空拍留在地面",
+          "size": "全身侧面",
+          "subject": "黑子单人",
+          "visual_goal": "逆拍。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "全身侧面/镜头停住/空拍留在地面",
+          "focus": "空拍留在地面",
+          "camera": {
+            "viewpoint": "全身侧面",
+            "movement": "镜头停住",
+            "geometry": "全身侧面/镜头停住/空拍留在地面",
+            "position": "全身侧面",
+            "path": "镜头停住",
+            "end_position": "画左留应答位"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：低位屈膝落地",
+          "start_state": "低位屈膝，双掌立脸侧，落地弹尽",
+          "end_state": "重心左移，右趾轻点，左肩起势",
+          "handoff_point": "重心左移，右趾轻点，左肩起势",
+          "shot_id": null
+        },
+        {
+          "id": "SEG14-SH03",
+          "start": 6.544,
+          "end": 11.42,
+          "music_event": "画左留应答位 · 162.395s | 100 BPM",
+          "motion_refs": [
+            "M55"
+          ],
+          "motion_detail": "起身左掌自腰高向画左抬出，肩胛带躯干随行，右跟轻起；左掌伸至胸高最远点，右手护心，视线留左",
+          "visible_action_focus": "画左留应答位",
+          "size": "半身到伸手",
+          "subject": "黑子单人",
+          "visual_goal": "逆拍。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "半身到伸手/顺肩胛缓推/画左留应答位",
+          "focus": "画左留应答位",
+          "camera": {
+            "viewpoint": "半身到伸手",
+            "movement": "顺肩胛缓推",
+            "geometry": "半身到伸手/顺肩胛缓推/画左留应答位",
+            "position": "半身到伸手",
+            "path": "顺肩胛缓推",
+            "end_position": "左掌伸向画左"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：画左留应答位",
+          "start_state": "重心左移，右趾轻点，左肩起势",
+          "end_state": "左掌伸向画左",
+          "handoff_point": "左掌伸向画左",
+          "shot_id": null
+        }
+      ],
+      "entry_preparation": {
+        "method": "inline_recomposition",
+        "source_fit": "mismatch",
+        "reason": "身份图只提供造型，按舞句重新建立构图。",
+        "target_state": "左腕翻开，右膝微屈；正面全身/低位平轨/反拍勾腿",
+        "source_basis": "Picture 2",
+        "boundary_tradeoff": {
+          "previous_job": "SEG13",
+          "intent": "match_cut",
+          "preserve": "左腕翻开，右膝微屈",
+          "change": "屈膝接弹步，左腕翻开，右膝微屈；向右跟移再反向短摇，急停时正好落在眼平"
+        }
+      }
+    },
+    {
+      "id": "SEG15",
+      "seconds": 11.861,
+      "shots": [
+        {
+          "id": "SEG15-SH01",
+          "start": 0,
+          "end": 2.824,
+          "music_event": "回信 · 167.271s | 100 BPM",
+          "motion_refs": [
+            "M56",
+            "M20",
+            "M57"
+          ],
+          "motion_detail": "右手自画左入画至中线，双前臂胸前交叉成 X，肩胛控制水平展开掌心翻上；右掌悬停中线左侧，左臂留画外",
+          "visible_action_focus": "接住画左掌位",
+          "size": "腕部近景",
+          "subject": "美琴单人",
+          "visual_goal": "回信。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "腕部近景/沿前臂移焦/接住画左掌位",
+          "focus": "接住画左掌位",
+          "camera": {
+            "viewpoint": "腕部近景",
+            "movement": "沿前臂移焦",
+            "geometry": "腕部近景/沿前臂移焦/接住画左掌位",
+            "position": "腕部近景",
+            "path": "沿前臂移焦",
+            "end_position": "右掌悬在中线左侧"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "左右掌隔镜相接，右手从画左伸向中线",
+          "start_state": "右手从画左伸向中线",
+          "end_state": "右掌悬在中线左侧",
+          "handoff_point": "右掌悬在中线左侧",
+          "shot_id": null
+        },
+        {
+          "id": "SEG15-SH02",
+          "start": 2.824,
+          "end": 6.524,
+          "music_event": "并肩 · 170.095s | 100 BPM",
+          "motion_refs": [
+            "M21"
+          ],
+          "motion_detail": "两掌相接后退步落 并脚软膝下沉，提踵走紧凑碎步、三次换重与滑步，黑子迟半拍跟随；保持肩距恒定",
+          "visible_action_focus": "红袖从右应邀",
+          "size": "双人中景到全身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "并肩。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "双人中景到全身/循掌退轨/红袖从右应邀",
+          "focus": "红袖从右应邀",
+          "camera": {
+            "viewpoint": "双人中景到全身",
+            "movement": "循掌退轨",
+            "geometry": "双人中景到全身/循掌退轨/红袖从右应邀",
+            "position": "双人中景到全身",
+            "path": "循掌退轨",
+            "end_position": "屈膝接反拍"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "揭示接掌者，美琴右掌停在中线左侧，黑子左掌迎上",
+          "start_state": "美琴右掌停在中线左侧，黑子左掌迎上",
+          "end_state": "屈膝接反拍",
+          "handoff_point": "屈膝接反拍",
+          "shot_id": null
+        },
+        {
+          "id": "SEG15-SH03",
+          "start": 6.524,
+          "end": 11.861,
+          "music_event": "屈膝接反拍 · 173.795s | 100 BPM",
+          "motion_refs": [
+            "M21",
+            "M58"
+          ],
+          "motion_detail": "并脚小跳落软膝，第二次滑步与反向三步换重，不落跟直接小并跳；收成平行站姿，黑子先提右跟、美琴仍站左脚",
+          "visible_action_focus": "屈膝接反拍",
+          "size": "双人全身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "并肩。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "双人全身/贴地横移后急停/屈膝接反拍",
+          "focus": "屈膝接反拍",
+          "camera": {
+            "viewpoint": "双人全身",
+            "movement": "贴地横移后急停",
+            "geometry": "双人全身/贴地横移后急停/屈膝接反拍",
+            "position": "双人全身",
+            "path": "贴地横移后急停",
+            "end_position": "黑子先提右跟，美琴仍在左脚"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：屈膝接反拍",
+          "start_state": "屈膝接反拍",
+          "end_state": "黑子先提右跟，美琴仍在左脚",
+          "handoff_point": "黑子先提右跟，美琴仍在左脚",
+          "shot_id": null
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG15-J01",
+          "shots": [
+            "SEG15-SH01"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "右手从画左伸向中线；腕部近景/沿前臂移焦/接住画左掌位",
+            "source_basis": "Picture 1",
+            "boundary_tradeoff": {
+              "previous_job": "SEG14",
+              "intent": "match_cut",
+              "preserve": "左掌伸向画左",
+              "change": "左右掌隔镜相接，右手从画左伸向中线；手掌近景移焦脸，保持手在中线"
+            }
+          }
+        },
+        {
+          "id": "SEG15-J02",
+          "shots": [
+            "SEG15-SH02",
+            "SEG15-SH03"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "美琴右掌停在中线左侧，黑子左掌迎上；双人中景到全身/循掌退轨/红袖从右应邀",
+            "source_basis": "Picture 1 / Picture 2",
+            "boundary_tradeoff": {
+              "previous_job": "SEG15-J01",
+              "intent": "match_cut",
+              "preserve": "右掌悬在中线左侧",
+              "change": "揭示接掌者，美琴右掌停在中线左侧，黑子左掌迎上；切近身双人，等速倒轨随前进，头顶留足兔耳"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG16",
+      "seconds": 10.201,
+      "shots": [
+        {
+          "id": "SEG16-SH01",
+          "start": 0,
+          "end": 3.663,
+          "music_event": "月轮 · 179.132s | 100 BPM",
+          "motion_refs": [
+            "M22",
+            "M59"
+          ],
+          "motion_detail": "黑子右跟起、美琴左脚承重；双人高低斜指、平行前指，交叉步交换前后景但指线不断，再斜下点地回斜上",
+          "visible_action_focus": "交换远近",
+          "size": "斜向双人全身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "月轮。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "斜向双人全身/随红裙后移/交换远近",
+          "focus": "交换远近",
+          "camera": {
+            "viewpoint": "斜向双人全身",
+            "movement": "随红裙后移",
+            "geometry": "斜向双人全身/随红裙后移/交换远近",
+            "position": "斜向双人全身",
+            "path": "随红裙后移",
+            "end_position": "侧弓步托金弧"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "黑子提跟引出第一道斜线，美琴接方向",
+          "start_state": "黑子右跟起，美琴左脚承重",
+          "end_state": "侧弓步托金弧",
+          "handoff_point": "侧弓步托金弧",
+          "shot_id": null
+        },
+        {
+          "id": "SEG16-SH02",
+          "start": 3.663,
+          "end": 6.063,
+          "music_event": "侧弓步托金弧 · 182.795s | 100 BPM",
+          "motion_refs": [
+            "M59"
+          ],
+          "motion_detail": "低位侧穿臂线进入黑子主景：右弓步侧倾、指线高低交换，推弓步换边，手指伸直不断线",
+          "visible_action_focus": "侧弓步托金弧",
+          "size": "黑子主景",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "月轮。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "黑子主景/低侧穿过臂线/侧弓步托金弧",
+          "focus": "侧弓步托金弧",
+          "camera": {
+            "viewpoint": "黑子主景",
+            "movement": "低侧穿过臂线",
+            "geometry": "黑子主景/低侧穿过臂线/侧弓步托金弧",
+            "position": "黑子主景",
+            "path": "低侧穿过臂线",
+            "end_position": "低位接高位"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：侧弓步托金弧",
+          "start_state": "侧弓步托金弧",
+          "end_state": "低位接高位",
+          "handoff_point": "低位接高位",
+          "shot_id": null
+        },
+        {
+          "id": "SEG16-SH03",
+          "start": 6.063,
+          "end": 10.201,
+          "music_event": "低位接高位 · 185.195s | 100 BPM",
+          "motion_refs": [
+            "M59"
+          ],
+          "motion_detail": "美琴主景侧弓步托金弧，双人高低交换两次；收臂回正，美琴右手抬至眼侧，黑子停在右侧",
+          "visible_action_focus": "低位接高位",
+          "size": "美琴主景到双人",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "月轮。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "美琴主景到双人/随高度交换回平/低位接高位",
+          "focus": "低位接高位",
+          "camera": {
+            "viewpoint": "美琴主景到双人",
+            "movement": "随高度交换回平",
+            "geometry": "美琴主景到双人/随高度交换回平/低位接高位",
+            "position": "美琴主景到双人",
+            "path": "随高度交换回平",
+            "end_position": "美琴抬右手至眼侧，黑子停右侧"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：低位接高位",
+          "start_state": "低位接高位",
+          "end_state": "美琴抬右手至眼侧，黑子停右侧",
+          "handoff_point": "美琴抬右手至眼侧，黑子停右侧",
+          "shot_id": null
+        }
+      ],
+      "entry_preparation": {
+        "method": "inline_recomposition",
+        "source_fit": "mismatch",
+        "reason": "身份图只提供造型，按舞句重新建立构图。",
+        "target_state": "黑子右跟起，美琴左脚承重；斜向双人全身/随红裙后移/交换远近",
+        "source_basis": "Picture 1 / Picture 2",
+        "boundary_tradeoff": {
+          "previous_job": "SEG15-J02",
+          "intent": "match_cut",
+          "preserve": "黑子先提右跟，美琴仍在左脚",
+          "change": "右跟领转，黑子右跟起，美琴左脚承重；从侧前绕至侧后再回正，保持两人分列，过侧时升高避免遮挡"
+        }
+      }
+    },
+    {
+      "id": "SEG17",
+      "seconds": 9.741,
+      "shots": [
+        {
+          "id": "SEG17-SH01",
+          "start": 0,
+          "end": 3.662,
+          "music_event": "目光 · 189.333s | 100 BPM",
+          "motion_refs": [
+            "M23"
+          ],
+          "motion_detail": "右手眼侧凝视，肩线先动带双臂过顶交腕半转背身；背身 T 展后右肘搭顶、顶胯成 back pose，转回正面右手回眼侧，眼神先镜头后右滑",
+          "visible_action_focus": "腕下视线落地",
+          "size": "近肖像到侧面全身",
+          "subject": "美琴单人",
+          "visual_goal": "目光。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "近肖像到侧面全身/肩外缓退/腕下视线落地",
+          "focus": "腕下视线落地",
+          "camera": {
+            "viewpoint": "近肖像到侧面全身",
+            "movement": "肩外缓退",
+            "geometry": "近肖像到侧面全身/肩外缓退/腕下视线落地",
+            "position": "近肖像到侧面全身",
+            "path": "肩外缓退",
+            "end_position": "金色掠镜"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "在抬眼前切入肖像，右手在眼侧，视线微垂",
+          "start_state": "右手在眼侧，视线微垂",
+          "end_state": "金色掠镜",
+          "handoff_point": "金色掠镜",
+          "shot_id": null
+        },
+        {
+          "id": "SEG17-SH02",
+          "start": 3.662,
+          "end": 9.741,
+          "music_event": "金色掠镜 · 192.995s | 100 BPM",
+          "motion_refs": [
+            "M23",
+            "M60"
+          ],
+          "motion_detail": "定住三拍后只送右肩向后旋转，不做整圈；左臂低开配重，右肩与金裙向右扫出，侧身定住交给下一人",
+          "visible_action_focus": "金色掠镜",
+          "size": "全身侧写",
+          "subject": "美琴单人",
+          "visual_goal": "目光。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "全身侧写/锁定转轴/金色掠镜",
+          "focus": "金色掠镜",
+          "camera": {
+            "viewpoint": "全身侧写",
+            "movement": "锁定转轴",
+            "geometry": "全身侧写/锁定转轴/金色掠镜",
+            "position": "全身侧写",
+            "path": "锁定转轴",
+            "end_position": "右肩向后旋转，金色裙摆向右扫过"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：金色掠镜",
+          "start_state": "金色掠镜",
+          "end_state": "右肩向后旋转，金色裙摆向右扫过",
+          "handoff_point": "右肩向后旋转，金色裙摆向右扫过",
+          "shot_id": null
+        }
+      ],
+      "entry_preparation": {
+        "method": "inline_recomposition",
+        "source_fit": "mismatch",
+        "reason": "身份图只提供造型，按舞句重新建立构图。",
+        "target_state": "右手在眼侧，视线微垂；近肖像到侧面全身/肩外缓退/腕下视线落地",
+        "source_basis": "Picture 1",
+        "boundary_tradeoff": {
+          "previous_job": "SEG16",
+          "intent": "match_cut",
+          "preserve": "美琴抬右手至眼侧，黑子停右侧",
+          "change": "在抬眼前切入肖像，右手在眼侧，视线微垂；眼睛近景静持，肩部发动时弧退至近身全身"
+        }
+      }
+    },
+    {
+      "id": "SEG18",
+      "seconds": 10.66,
+      "shots": [
+        {
+          "id": "SEG18-SH01",
+          "start": 0,
+          "end": 4.121,
+          "music_event": "接旋 · 199.074s | 100 BPM",
+          "motion_refs": [
+            "M24",
+            "M61"
+          ],
+          "motion_detail": "右肩接金裙右扫转入，左脚前交叉上掌，留头后半转甩发；侧身落稳，双臂低斜高低打开，重心落右脚准备再推",
+          "visible_action_focus": "红格延续金弧",
+          "size": "裙边至全身",
+          "subject": "黑子单人",
+          "visual_goal": "接旋。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "裙边至全身/沿前缘让开/红格延续金弧",
+          "focus": "红格延续金弧",
+          "camera": {
+            "viewpoint": "裙边至全身",
+            "movement": "沿前缘让开",
+            "geometry": "裙边至全身/沿前缘让开/红格延续金弧",
+            "position": "裙边至全身",
+            "path": "沿前缘让开",
+            "end_position": "双臂高低反向"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "以裙摆同向运动换人，右肩沿同一方向转入",
+          "start_state": "右肩沿同一方向转入",
+          "end_state": "双臂高低反向",
+          "handoff_point": "双臂高低反向",
+          "shot_id": null
+        },
+        {
+          "id": "SEG18-SH02",
+          "start": 4.121,
+          "end": 10.66,
+          "music_event": "双臂高低反向 · 203.195s | 100 BPM",
+          "motion_refs": [
+            "M61"
+          ],
+          "motion_detail": "右脚 软膝 蹬地接第二次紧凑半转，屈肘收轴再开臂制动，落左脚掌；重心上提，左腕上翻至肩下，右脚后点",
+          "visible_action_focus": "双臂高低反向",
+          "size": "正侧全身至半身",
+          "subject": "黑子单人",
+          "visual_goal": "接旋。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "正侧全身至半身/支点锁定再推/双臂高低反向",
+          "focus": "双臂高低反向",
+          "camera": {
+            "viewpoint": "正侧全身至半身",
+            "movement": "支点锁定再推",
+            "geometry": "正侧全身至半身/支点锁定再推/双臂高低反向",
+            "position": "正侧全身至半身",
+            "path": "支点锁定再推",
+            "end_position": "左腕上翻至肩下"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：双臂高低反向",
+          "start_state": "双臂高低反向",
+          "end_state": "左腕上翻至肩下",
+          "handoff_point": "左腕上翻至肩下",
+          "shot_id": null
+        }
+      ],
+      "entry_preparation": {
+        "method": "inline_recomposition",
+        "source_fit": "mismatch",
+        "reason": "身份图只提供造型，按舞句重新建立构图。",
+        "target_state": "右肩沿同一方向转入；裙边至全身/沿前缘让开/红格延续金弧",
+        "source_basis": "Picture 2",
+        "boundary_tradeoff": {
+          "previous_job": "SEG17",
+          "intent": "match_cut",
+          "preserve": "右肩向后旋转，金色裙摆向右扫过",
+          "change": "以裙摆同向运动换人，右肩沿同一方向转入；同向横摇接红裙，围绕单人转轴180度，背面过渡后停在侧脸"
+        }
+      }
+    },
+    {
+      "id": "SEG19",
+      "seconds": 11.521,
+      "shots": [
+        {
+          "id": "SEG19-SH01",
+          "start": 0,
+          "end": 11.521,
+          "music_event": "合流 · 209.734s | 100 BPM",
+          "motion_refs": [
+            "M25",
+            "M71"
+          ],
+          "motion_detail": "B11底座律动4.8秒：黑子左腕上翻与美琴右臂慢开进入膝弹律动，四拍慢循环叠加半拍快屈伸与交替提肩；随后合臂蓄力，沿浅斜线完整行进平转一圈、开臂制动落软膝，两次软膝弹把双掌收至胸前、手指合拢",
+          "visible_action_focus": "完整行进平转与收掌",
+          "size": "双人全身至半身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "合流。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "双人全身/轻移跟随行进旋转/末段缓收至胸前",
+          "focus": "完整行进平转与收掌",
+          "camera": {
+            "viewpoint": "双人全身至半身",
+            "movement": "轻移跟随后缓推",
+            "geometry": "双人全身/轻移跟随行进旋转/末段缓收至胸前",
+            "position": "双人全身",
+            "path": "轻移跟随后缓推",
+            "end_position": "双掌收在胸前，手指逐渐合拢"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "腕线接合流，黑子左腕上翻，美琴右臂缓慢伸开",
+          "start_state": "黑子左腕上翻，美琴右臂缓慢伸开",
+          "end_state": "双掌收在胸前，手指逐渐合拢",
+          "handoff_point": "双掌收在胸前，手指逐渐合拢",
+          "shot_id": null
+        }
+      ],
+      "entry_preparation": {
+        "method": "inline_recomposition",
+        "source_fit": "mismatch",
+        "reason": "身份图只提供造型，按舞句重新建立构图。",
+        "target_state": "黑子左腕上翻，美琴右臂缓慢伸开；双人全身/正面轻移/合流后完整行进平转",
+        "source_basis": "Picture 1 / Picture 2",
+        "boundary_tradeoff": {
+          "previous_job": "SEG18",
+          "intent": "match_cut",
+          "preserve": "左腕上翻至肩下",
+          "change": "腕线接合流，黑子左腕上翻，美琴右臂缓慢伸开；B11底座律动后接合臂行进平转，镜头轻移跟随把位移读出来，末段缓收至胸前合掌"
+        }
+      }
+    },
+    {
+      "id": "SEG20",
+      "seconds": 12.801,
+      "shots": [
+        {
+          "id": "SEG20-SH01",
+          "start": 0,
+          "end": 3.54,
+          "music_event": "等待 · 221.255s | 100 BPM",
+          "motion_refs": [
+            "M26"
+          ],
+          "motion_detail": "胸前合掌，右腕小幅内绕弹指、左腕跟随；双腕仅至肩宽外绕，右手托腮左手镜像，双臂肘起上波浪后软落",
+          "visible_action_focus": "双掌传递",
+          "size": "双手近景",
+          "subject": "美琴单人",
+          "visual_goal": "等待。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "双手近景/循肘抬到侧脸/双掌传递",
+          "focus": "双掌传递",
+          "camera": {
+            "viewpoint": "双手近景",
+            "movement": "循肘抬到侧脸",
+            "geometry": "双手近景/循肘抬到侧脸/双掌传递",
+            "position": "双手近景",
+            "path": "循肘抬到侧脸",
+            "end_position": "递出右掌"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "沿合拢的手切到独舞，双手在胸前合拢",
+          "start_state": "双手在胸前合拢",
+          "end_state": "递出右掌",
+          "handoff_point": "递出右掌",
+          "shot_id": null
+        },
+        {
+          "id": "SEG20-SH02",
+          "start": 3.54,
+          "end": 7.14,
+          "music_event": "递出右掌 · 224.795s | 100 BPM",
+          "motion_refs": [
+            "M26",
+            "M62"
+          ],
+          "motion_detail": "退到中轴，双手回收胸前；右肘先领慢外绕上起，掌心翻上向画右伸出，躯干随之侧向右，左肩留在后",
+          "visible_action_focus": "递出右掌",
+          "size": "单人全身",
+          "subject": "美琴单人",
+          "visual_goal": "等待。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "单人全身/退到中轴/递出右掌",
+          "focus": "递出右掌",
+          "camera": {
+            "viewpoint": "单人全身",
+            "movement": "退到中轴",
+            "geometry": "单人全身/退到中轴/递出右掌",
+            "position": "单人全身",
+            "path": "退到中轴",
+            "end_position": "右掌朝上向右伸，身体侧向右"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：递出右掌",
+          "start_state": "递出右掌",
+          "end_state": "右掌朝上向右伸，身体侧向右",
+          "handoff_point": "右掌朝上向右伸，身体侧向右",
+          "shot_id": null
+        },
+        {
+          "id": "SEG20-SH03",
+          "start": 7.14,
+          "end": 12.801,
+          "music_event": "问 · 228.395s | 100 BPM",
+          "motion_refs": [
+            "M27",
+            "M63"
+          ],
+          "motion_detail": "右掌领云手横抹过面，左脚贴地画半圆盖步，掌心翻转肘沉；重心落左脚跟停，右掌低开再翻上伸向画右，悬停留白",
+          "visible_action_focus": "掌心翻转留白",
+          "size": "单人全身",
+          "subject": "美琴单人",
+          "visual_goal": "问。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴单人，短发侧玫瑰。",
+          "composition": "单人全身/正轴静止/掌心翻转留白",
+          "focus": "掌心翻转留白",
+          "camera": {
+            "viewpoint": "单人全身",
+            "movement": "正轴静止",
+            "geometry": "单人全身/正轴静止/掌心翻转留白",
+            "position": "单人全身",
+            "path": "正轴静止",
+            "end_position": "右手向画右悬停"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "掌心位置切黑，右掌朝上向右伸，身体侧向右",
+          "start_state": "右掌朝上向右伸，身体侧向右",
+          "end_state": "右手向画右悬停",
+          "handoff_point": "右手向画右悬停",
+          "still_design": {
+            "facts": "美琴单人，右掌朝上向右伸，身体侧向右。短发侧玫瑰。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴单人，短发侧玫瑰。",
+            "composition": "9:16，胸高50mm。头饰以上5%，鞋底以下3%。左树右烛，月窗在上，人物轮廓与手臂之间留暖金负空间。",
+            "narrative": "掌心位置切黑。以上一任务末帧为姿态依据，锁定支撑脚和手腕高度。沿用同景别同机位，零帧硬切。",
+            "motif": "问"
+          },
+          "shot_id": null
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG20-J01",
+          "shots": [
+            "SEG20-SH01",
+            "SEG20-SH02"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "双手在胸前合拢；双手近景/循肘抬到侧脸/双掌传递",
+            "source_basis": "Picture 1",
+            "boundary_tradeoff": {
+              "previous_job": "SEG19",
+              "intent": "match_cut",
+              "preserve": "双掌收在胸前，手指逐渐合拢",
+              "change": "沿合拢的手切到独舞，双手在胸前合拢；从掌心细节抬至侧脸，最后退至锁定近身全身"
+            }
+          }
+        },
+        {
+          "id": "SEG20-J02",
+          "shots": [
+            "SEG20-SH03"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "右掌朝上向右伸，身体侧向右；单人全身/正轴静止/掌心翻转留白",
+            "source_basis": "Picture 1",
+            "boundary_tradeoff": {
+              "previous_job": "SEG20-J01",
+              "intent": "match_cut",
+              "preserve": "右掌朝上向右伸，身体侧向右",
+              "change": "掌心位置切黑，右掌朝上向右伸，身体侧向右；胸高锁定侧身全形，掌心与躯干分开"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG21",
+      "seconds": 12.901,
+      "shots": [
+        {
+          "id": "SEG21-SH01",
+          "start": 0,
+          "end": 3.75,
+          "music_event": "答 · 234.056s | 100 BPM",
+          "motion_refs": [
+            "M64",
+            "M28",
+            "M65"
+          ],
+          "motion_detail": "剪影中左右伸手同高，合掌胸前、双膝同弹一次；外侧臂同高侧开掌心向上，合掌点头两次，双肘收腰侧、双膝微屈蓄力",
+          "visible_action_focus": "低位掌心入隙",
+          "size": "双人全身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "答。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。",
+          "composition": "双人全身/保持画左坐标/低位掌心入隙",
+          "focus": "低位掌心入隙",
+          "camera": {
+            "viewpoint": "双人全身",
+            "movement": "保持画左坐标",
+            "geometry": "双人全身/保持画左坐标/低位掌心入隙",
+            "position": "双人全身",
+            "path": "保持画左坐标",
+            "end_position": "双肘蓄在腰侧，双膝微屈"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "从单人留白切到双人回应，左侧美琴向右伸手，黑子从右侧抬左掌",
+          "start_state": "左侧美琴向右伸手，黑子从右侧抬左掌",
+          "end_state": "双肘蓄在腰侧，双膝微屈",
+          "handoff_point": "双肘蓄在腰侧，双膝微屈",
+          "still_design": {
+            "facts": "美琴画左、黑子画右，各走独立通道，左侧美琴向右伸手，黑子从右侧抬左掌。左短发侧玫瑰，右双马尾兔耳。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。",
+            "composition": "9:16，胸高50mm。头饰以上5%，鞋底以下3%。左树右烛，月窗在上，人物轮廓与手臂之间留暖金负空间。",
+            "narrative": "从单人留白切到双人回应。以上一任务末帧为姿态依据，锁定支撑脚和手腕高度。延续剪影内的动作方向。",
+            "motif": "答"
+          },
+          "shot_id": null
+        },
+        {
+          "id": "SEG21-SH02",
+          "start": 3.75,
+          "end": 6.939,
+          "music_event": "盛放 · 237.875s | 100 BPM",
+          "motion_refs": [
+            "M29"
+          ],
+          "motion_detail": "双脚踏步起势、左臂上领，顺时针各转一整圈，中段收肘加速、开臂制动；屈膝缓冲并保持两裙分开",
+          "visible_action_focus": "低位弹开两裙",
+          "size": "双人全身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "盛放。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "双人全身/中轴不动/低位弹开两裙",
+          "focus": "低位弹开两裙",
+          "camera": {
+            "viewpoint": "双人全身",
+            "movement": "中轴不动",
+            "geometry": "双人全身/中轴不动/低位弹开两裙",
+            "position": "双人全身",
+            "path": "中轴不动",
+            "end_position": "裙摆反向揭出大厅"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "膝盖最低点显影，双肘蓄在腰侧，双膝微屈",
+          "start_state": "双肘蓄在腰侧，双膝微屈",
+          "end_state": "裙摆反向揭出大厅",
+          "handoff_point": "裙摆反向揭出大厅",
+          "still_design": {
+            "facts": "美琴画左、黑子画右，各走独立通道，双肘蓄在腰侧，双膝微屈。左短发侧玫瑰，右双马尾兔耳。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+            "composition": "9:16，胸高50mm。头饰以上5%，鞋底以下3%。左树右烛，月窗在上，人物轮廓与手臂之间留暖金负空间。",
+            "narrative": "膝盖最低点显影。以上一任务末帧为姿态依据，锁定支撑脚和手腕高度。沿用同景别同机位，零帧硬切。",
+            "motif": "盛放"
+          },
+          "shot_id": null
+        },
+        {
+          "id": "SEG21-SH03",
+          "start": 6.939,
+          "end": 12.901,
+          "music_event": "裙摆反向揭出大厅 · 240.995s | 100 BPM",
+          "motion_refs": [
+            "M29",
+            "M66"
+          ],
+          "motion_detail": "反击回弹再接逆时针整圈，面镜张臂制动、并脚弹动；借回弹再转背，双臂低开，双裙向外飘起",
+          "visible_action_focus": "裙摆反向揭出大厅",
+          "size": "双人全身到背面远景",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "盛放。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "双人全身到背面远景/横弧接大摇臂/裙摆反向揭出大厅",
+          "focus": "裙摆反向揭出大厅",
+          "camera": {
+            "viewpoint": "双人全身到背面远景",
+            "movement": "横弧接大摇臂",
+            "geometry": "双人全身到背面远景/横弧接大摇臂/裙摆反向揭出大厅",
+            "position": "双人全身到背面远景",
+            "path": "横弧接大摇臂",
+            "end_position": "两人背向镜头，裙摆向外飘起"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：裙摆反向揭出大厅",
+          "start_state": "裙摆反向揭出大厅",
+          "end_state": "两人背向镜头，裙摆向外飘起",
+          "handoff_point": "两人背向镜头，裙摆向外飘起",
+          "still_design": {
+            "facts": "美琴画左、黑子画右，各走独立通道，双肘蓄在腰侧，双膝微屈。左短发侧玫瑰，右双马尾兔耳。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+            "composition": "9:16，胸高50mm。头饰以上5%，鞋底以下3%。左树右烛，月窗在上，人物轮廓与手臂之间留暖金负空间。",
+            "narrative": "膝盖最低点显影。以上一任务末帧为姿态依据，锁定支撑脚和手腕高度。沿用同景别同机位，零帧硬切。",
+            "motif": "盛放"
+          },
+          "shot_id": null
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG21-J01",
+          "shots": [
+            "SEG21-SH01"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "两张单人身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "左侧美琴向右伸手，黑子从右侧抬左掌；双人全身/保持画左坐标/低位掌心入隙",
+            "source_basis": "Picture 1 / Picture 2",
+            "boundary_tradeoff": {
+              "previous_job": "SEG20-J02",
+              "intent": "match_cut",
+              "preserve": "右手向画右悬停",
+              "change": "从单人留白切到双人回应，左侧美琴向右伸手，黑子从右侧抬左掌；切双人正轴，锁住内手空隙"
+            }
+          }
+        },
+        {
+          "id": "SEG21-J02",
+          "shots": [
+            "SEG21-SH02",
+            "SEG21-SH03"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "两张单人身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "双肘蓄在腰侧，双膝微屈；双人全身/中轴不动/低位弹开两裙",
+            "source_basis": "Picture 1 / Picture 2",
+            "boundary_tradeoff": {
+              "previous_job": "SEG21-J01",
+              "intent": "match_cut",
+              "preserve": "双肘蓄在腰侧，双膝微屈",
+              "change": "膝盖最低点显影，双肘蓄在腰侧，双膝微屈；原位显影，随手臂上升摇臂抬高，转背后拉开"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG22",
+      "seconds": 12.561,
+      "shots": [
+        {
+          "id": "SEG22-SH01",
+          "start": 0,
+          "end": 4.238,
+          "music_event": "圣诞穹顶 · 246.957s | 100 BPM",
+          "motion_refs": [
+            "M30",
+            "M67"
+          ],
+          "motion_detail": "背身开立、双臂斜下展开，髋移带贴地滑步，双臂沿体侧下压到胯侧、深膝弯；双臂后甩换向起身，裙摆滞后两拍",
+          "visible_action_focus": "滑开见月窗",
+          "size": "高位背影到全身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "圣诞穹顶。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "高位背影到全身/摇臂沿中线落下/滑开见月窗",
+          "focus": "滑开见月窗",
+          "camera": {
+            "viewpoint": "高位背影到全身",
+            "movement": "摇臂沿中线落下",
+            "geometry": "高位背影到全身/摇臂沿中线落下/滑开见月窗",
+            "position": "高位背影到全身",
+            "path": "摇臂沿中线落下",
+            "end_position": "长弧送向画右"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "接背身展开大厅，背向镜头，裙摆向外飘起",
+          "start_state": "背向镜头，裙摆向外飘起",
+          "end_state": "长弧送向画右",
+          "handoff_point": "长弧送向画右",
+          "shot_id": null
+        },
+        {
+          "id": "SEG22-SH02",
+          "start": 4.238,
+          "end": 7.838,
+          "music_event": "长弧送向画右 · 251.195s | 100 BPM",
+          "motion_refs": [
+            "M67"
+          ],
+          "motion_detail": "美琴主景：重心移左脚，右臂四拍长弧由侧经前送向画右，躯干肋侧弯、眼神随指尖；左手也送向中线",
+          "visible_action_focus": "长弧送向画右",
+          "size": "美琴主景",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "圣诞穹顶。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "美琴主景/同侧短推/长弧送向画右",
+          "focus": "长弧送向画右",
+          "camera": {
+            "viewpoint": "美琴主景",
+            "movement": "同侧短推",
+            "geometry": "美琴主景/同侧短推/长弧送向画右",
+            "position": "美琴主景",
+            "path": "同侧短推",
+            "end_position": "指尖迎住下落长线"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：长弧送向画右",
+          "start_state": "长弧送向画右",
+          "end_state": "指尖迎住下落长线",
+          "handoff_point": "指尖迎住下落长线",
+          "shot_id": null
+        },
+        {
+          "id": "SEG22-SH03",
+          "start": 7.838,
+          "end": 9.638,
+          "music_event": "指尖迎住下落长线 · 254.795s | 100 BPM",
+          "motion_refs": [
+            "M67"
+          ],
+          "motion_detail": "黑子主景：左掌托接长线，右脚跟压地左脚点二次脚下重音；双手把线收向左肩，躯干微内转低头",
+          "visible_action_focus": "指尖迎住下落长线",
+          "size": "黑子主景",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "圣诞穹顶。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "黑子主景/沿手移焦/指尖迎住下落长线",
+          "focus": "指尖迎住下落长线",
+          "camera": {
+            "viewpoint": "黑子主景",
+            "movement": "沿手移焦",
+            "geometry": "黑子主景/沿手移焦/指尖迎住下落长线",
+            "position": "黑子主景",
+            "path": "沿手移焦",
+            "end_position": "送回左肩"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：指尖迎住下落长线",
+          "start_state": "指尖迎住下落长线",
+          "end_state": "送回左肩",
+          "handoff_point": "送回左肩",
+          "shot_id": null
+        },
+        {
+          "id": "SEG22-SH04",
+          "start": 9.638,
+          "end": 12.561,
+          "music_event": "送回左肩 · 256.595s | 100 BPM",
+          "motion_refs": [
+            "M67"
+          ],
+          "motion_detail": "双人半身：共同把长线送回左肩，美琴右臂落下，黑子左手停锁骨旁；美琴向右转头，黑子手臂完全垂下",
+          "visible_action_focus": "送回左肩",
+          "size": "双人半身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "圣诞穹顶。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "双人半身/沿下落腕线横摇/送回左肩",
+          "focus": "送回左肩",
+          "camera": {
+            "viewpoint": "双人半身",
+            "movement": "沿下落腕线横摇",
+            "geometry": "双人半身/沿下落腕线横摇/送回左肩",
+            "position": "双人半身",
+            "path": "沿下落腕线横摇",
+            "end_position": "美琴向右转头，黑子手臂落下"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：送回左肩",
+          "start_state": "送回左肩",
+          "end_state": "美琴向右转头，黑子手臂落下",
+          "handoff_point": "美琴向右转头，黑子手臂落下",
+          "shot_id": null
+        }
+      ],
+      "entry_preparation": {
+        "method": "inline_recomposition",
+        "source_fit": "mismatch",
+        "reason": "身份图只提供造型，按舞句重新建立构图。",
+        "target_state": "背向镜头，裙摆向外飘起；高位背影到全身/摇臂沿中线落下/滑开见月窗",
+        "source_basis": "Picture 1 / Picture 2",
+        "boundary_tradeoff": {
+          "previous_job": "SEG21-J02",
+          "intent": "match_cut",
+          "preserve": "两人背向镜头，裙摆向外飘起",
+          "change": "接背身展开大厅，背向镜头，裙摆向外飘起；高位背面全景下降，接近后沿前方弧轨横扫，回脸时已是近身全身"
+        }
+      }
+    },
+    {
+      "id": "SEG23",
+      "seconds": 9.102,
+      "shots": [
+        {
+          "id": "SEG23-SH01",
+          "start": 0,
+          "end": 4.0,
+          "music_event": "追光 · 259.518s | 100 BPM",
+          "motion_refs": [
+            "M31",
+            "M68"
+          ],
+          "motion_detail": "右回头起势，左膝软屈、右脚前交叉上掌半转，右肩先动、腕内绕领；头留位后右甩，软膝制动，右肩过冲带右手在肩高扫向右",
+          "visible_action_focus": "腕快于肩",
+          "size": "单人半身",
+          "subject": "美琴单人",
+          "visual_goal": "追光。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "单人半身/贴肩半环绕转右甩/腕快于肩",
+          "focus": "腕快于肩",
+          "camera": {
+            "viewpoint": "单人半身",
+            "movement": "贴肩半环绕转右甩",
+            "geometry": "单人半身/贴肩半环绕转右甩/腕快于肩",
+            "position": "单人半身",
+            "path": "贴肩半环绕转右甩",
+            "end_position": "右手扫向画右"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "接回头动势，向右回头",
+          "start_state": "向右回头",
+          "end_state": "右手扫向画右",
+          "handoff_point": "右手扫向画右",
+          "shot_id": null
+        },
+        {
+          "id": "SEG23-SH02",
+          "start": 4.0,
+          "end": 9.102,
+          "music_event": "接光 · 263.518s | 100 BPM",
+          "motion_refs": [
+            "M32",
+            "M69"
+          ],
+          "motion_detail": "接腕后交替拍对侧肩再前下推掌，右手点左腕看表后外甩；左脚侧点、双臂下压并前后换位，原地平转一圈落定叉腰后仰15°回眸，末拍左掌伸向画左停胸高",
+          "visible_action_focus": "目光回左",
+          "size": "近手至全身",
+          "subject": "黑子单人",
+          "visual_goal": "接光。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "近手至全身/右摇接掌骤停/目光回左",
+          "focus": "目光回左",
+          "camera": {
+            "viewpoint": "近手至全身",
+            "movement": "右摇接掌骤停",
+            "geometry": "近手至全身/右摇接掌骤停/目光回左",
+            "position": "近手至全身",
+            "path": "右摇接掌骤停",
+            "end_position": "左掌朝画左停在胸高"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "甩动最快时换人，从右侧接住横向腕线",
+          "start_state": "从右侧接住横向腕线",
+          "end_state": "左掌朝画左停在胸高",
+          "handoff_point": "左掌朝画左停在胸高",
+          "shot_id": null
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG23-J01",
+          "shots": [
+            "SEG23-SH01"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "向右回头；单人半身/贴肩半环绕转右甩/腕快于肩",
+            "source_basis": "Picture 1",
+            "boundary_tradeoff": {
+              "previous_job": "SEG22",
+              "intent": "match_cut",
+              "preserve": "美琴向右转头，黑子手臂落下",
+              "change": "接回头动势，向右回头；近身半环绕跟转，沿腕甩向右"
+            }
+          }
+        },
+        {
+          "id": "SEG23-J02",
+          "shots": [
+            "SEG23-SH02"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "从右侧接住横向腕线；近手至全身/右摇接掌骤停/目光回左",
+            "source_basis": "Picture 2",
+            "boundary_tradeoff": {
+              "previous_job": "SEG23-J01",
+              "intent": "match_cut",
+              "preserve": "右手扫向画右",
+              "change": "甩动最快时换人，从右侧接住横向腕线；同向甩入，停在眼神，再随退步回到近身全身"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG24",
+      "seconds": 11.9,
+      "shots": [
+        {
+          "id": "SEG24-SH01",
+          "start": 0,
+          "end": 0.917,
+          "music_event": "记起 · 268.620s | 100 BPM",
+          "motion_refs": [
+            "M33"
+          ],
+          "motion_detail": "剪影双人：黑子左掌朝左、美琴右手抬起对掌；黑子留掌半拍，两人内脚尖同时收外踝后、双膝微屈，掌心相隔一掌",
+          "visible_action_focus": "足踝提前交代",
+          "size": "正面双人全身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "一拍之隔。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。",
+          "composition": "正面双人全身/锁住月窗/足踝提前交代",
+          "focus": "足踝提前交代",
+          "camera": {
+            "viewpoint": "正面双人全身",
+            "movement": "锁住月窗",
+            "geometry": "正面双人全身/锁住月窗/足踝提前交代",
+            "position": "正面双人全身",
+            "path": "锁住月窗",
+            "end_position": "两掌相隔一掌，内脚尖收至外踝后，双膝微屈"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "接黑子悬掌，从手势落到脚尖",
+          "start_state": "黑子左掌朝左，美琴右手从左抬起",
+          "end_state": "两掌相隔一掌，内脚尖收至外踝后，双膝微屈",
+          "handoff_point": "两掌相隔一掌，内脚尖收至外踝后，双膝微屈",
+          "shot_id": null
+        },
+        {
+          "id": "SEG24-SH02",
+          "start": 0.917,
+          "end": 3.575,
+          "music_event": "一拍之隔 · 269.795s | 100 BPM",
+          "motion_refs": [
+            "M34"
+          ],
+          "motion_detail": "剪影双人：掌心相对留空，双膝同步一弹；双脚贴地同步外扫弧再收踝，双人提踵上升，掌心间距不变",
+          "visible_action_focus": "双脚同步扫弧",
+          "size": "双人全身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "一拍之隔。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。",
+          "composition": "双人全身/全程静置/双脚同步扫弧",
+          "focus": "双脚同步扫弧",
+          "camera": {
+            "viewpoint": "双人全身",
+            "movement": "全程静置",
+            "geometry": "双人全身/全程静置/双脚同步扫弧",
+            "position": "双人全身",
+            "path": "全程静置",
+            "end_position": "掌心仍相对，两人脚跟提起"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "掌位固定，脚尖沿地面画弧，两掌相隔一掌，内脚尖收至外踝后，双膝微屈",
+          "start_state": "两掌相隔一掌，内脚尖收至外踝后，双膝微屈",
+          "end_state": "掌心仍相对，两人脚跟提起",
+          "handoff_point": "掌心仍相对，两人脚跟提起",
+          "still_design": {
+            "facts": "美琴画左、黑子画右，各走独立通道，两掌停在胸高相隔一掌。左短发侧玫瑰，右双马尾兔耳。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。",
+            "composition": "9:16，胸高50mm。头饰以上5%，鞋底以下3%。左树右烛，月窗在上，人物轮廓与手臂之间留暖金负空间。",
+            "narrative": "借伴奏谷底切黑。以上一任务末帧为姿态依据，锁定支撑脚和手腕高度。沿用同景别同机位，零帧硬切。",
+            "motif": "一拍之隔"
+          },
+          "shot_id": null
+        },
+        {
+          "id": "SEG24-SH03",
+          "start": 3.575,
+          "end": 7.775,
+          "music_event": "同时起舞 · 272.195s | 100 BPM",
+          "motion_refs": [
+            "M35",
+            "M70"
+          ],
+          "motion_detail": "提踵收内脚落软膝，双人同时向外各转一整圈，开臂再收肘加速、留头；同拍落外跟 absorbs，裙摆双圆同刹",
+          "visible_action_focus": "同起同刹",
+          "size": "正面双人全身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "同时起舞。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "正面双人全身/复现开场中轴/同起同刹",
+          "focus": "同起同刹",
+          "camera": {
+            "viewpoint": "正面双人全身",
+            "movement": "复现开场中轴",
+            "geometry": "正面双人全身/复现开场中轴/同起同刹",
+            "position": "正面双人全身",
+            "path": "复现开场中轴",
+            "end_position": "第二次提踵取消旋转"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "提跟落地恢复全彩，掌心仍相对，两人脚跟提起",
+          "start_state": "掌心仍相对，两人脚跟提起",
+          "end_state": "第二次提踵取消旋转",
+          "handoff_point": "第二次提踵取消旋转",
+          "still_design": {
+            "facts": "美琴画左、黑子画右，各走独立通道，掌心仍相对，两人脚跟提起。左短发侧玫瑰，右双马尾兔耳。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+            "composition": "9:16，胸高50mm。头饰以上5%，鞋底以下3%。左树右烛，月窗在上，人物轮廓与手臂之间留暖金负空间。",
+            "narrative": "提跟落地恢复全彩。以上一任务末帧为姿态依据，锁定支撑脚和手腕高度。沿用同景别同机位，零帧硬切。",
+            "motif": "同时起舞"
+          },
+          "shot_id": null
+        },
+        {
+          "id": "SEG24-SH04",
+          "start": 7.775,
+          "end": 11.9,
+          "music_event": "第二次提踵取消旋转 · 276.395s | 100 BPM",
+          "motion_refs": [
+            "M70"
+          ],
+          "motion_detail": "双鞋特写：再次提踵收脚似要复旋，悬停半拍改开肘不转；脚跟落回 软膝，双手沿裙侧滑落，视线回正",
+          "visible_action_focus": "第二次提踵取消旋转",
+          "size": "双鞋特写到双人半身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "同时起舞。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "双鞋特写到双人半身/沿衣褶上升/第二次提踵取消旋转",
+          "focus": "第二次提踵取消旋转",
+          "camera": {
+            "viewpoint": "双鞋特写到双人半身",
+            "movement": "沿衣褶上升",
+            "geometry": "双鞋特写到双人半身/沿衣褶上升/第二次提踵取消旋转",
+            "position": "双鞋特写到双人半身",
+            "path": "沿衣褶上升",
+            "end_position": "两人手落向裙侧，视线回正"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：第二次提踵取消旋转",
+          "start_state": "第二次提踵取消旋转",
+          "end_state": "两人手落向裙侧，视线回正",
+          "handoff_point": "两人手落向裙侧，视线回正",
+          "still_design": {
+            "facts": "美琴画左、黑子画右，各走独立通道，掌心仍相对，两人脚跟提起。左短发侧玫瑰，右双马尾兔耳。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+            "composition": "9:16，胸高50mm。头饰以上5%，鞋底以下3%。左树右烛，月窗在上，人物轮廓与手臂之间留暖金负空间。",
+            "narrative": "提跟落地恢复全彩。以上一任务末帧为姿态依据，锁定支撑脚和手腕高度。沿用同景别同机位，零帧硬切。",
+            "motif": "同时起舞"
+          },
+          "shot_id": null
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG24-J01",
+          "shots": [
+            "SEG24-SH01"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "黑子左掌朝左，美琴右手从左抬起；正面双人全身/锁住月窗/足踝提前交代",
+            "source_basis": "Picture 1 / Picture 2",
+            "boundary_tradeoff": {
+              "previous_job": "SEG23-J02",
+              "intent": "match_cut",
+              "preserve": "左掌朝画左停在胸高",
+              "change": "美琴接住掌高，两人内脚尖同时收入外踝后"
+            }
+          }
+        },
+        {
+          "id": "SEG24-J02",
+          "shots": [
+            "SEG24-SH02"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "两张单人身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "两掌相隔一掌，内脚尖收至外踝后，双膝微屈；双人全身/全程静置/双脚同步扫弧",
+            "source_basis": "Picture 1 / Picture 2",
+            "boundary_tradeoff": {
+              "previous_job": "SEG24-J01",
+              "intent": "match_cut",
+              "preserve": "两掌相隔一掌，内脚尖收至外踝后，双膝微屈",
+              "change": "逆光接掌距与屈膝位，内脚同时扫弧"
+            }
+          }
+        },
+        {
+          "id": "SEG24-J03",
+          "shots": [
+            "SEG24-SH03",
+            "SEG24-SH04"
+          ],
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "两张单人身份图只提供造型，按舞句重新建立构图。",
+            "target_state": "掌心仍相对，两人脚跟提起；正面双人全身/复现开场中轴/同起同刹",
+            "source_basis": "Picture 1 / Picture 2",
+            "boundary_tradeoff": {
+              "previous_job": "SEG24-J02",
+              "intent": "match_cut",
+              "preserve": "掌心仍相对，两人脚跟提起",
+              "change": "在提踵顶点恢复全彩，0.30秒后落跟，同轴锁定同转同落"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG25",
+      "seconds": 11.64,
+      "shots": [
+        {
+          "id": "SEG25-SH01",
+          "start": 0,
+          "end": 4.875,
+          "music_event": "回礼 · 280.520s | 100 BPM",
+          "motion_refs": [
+            "M36"
+          ],
+          "motion_detail": "双手沿裙侧、低头；屈膝躬身美琴正拍、黑子迟半拍，手指随裙侧滑下；起身展臂完全同拍，抬头回正",
+          "visible_action_focus": "屈膝错拍起身同拍",
+          "size": "双人全身至肩上",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "回礼。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "双人全身至肩上/缓进/屈膝错拍起身同拍",
+          "focus": "屈膝错拍起身同拍",
+          "camera": {
+            "viewpoint": "双人全身至肩上",
+            "movement": "缓进",
+            "geometry": "双人全身至肩上/缓进/屈膝错拍起身同拍",
+            "position": "双人全身至肩上",
+            "path": "缓进",
+            "end_position": "让观众晚半拍发现对视"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "沿手落裙侧完成回礼，两人手落向裙侧，视线回正",
+          "start_state": "两人手落向裙侧，视线回正",
+          "end_state": "让观众晚半拍发现对视",
+          "handoff_point": "让观众晚半拍发现对视",
+          "shot_id": null
+        },
+        {
+          "id": "SEG25-SH02",
+          "start": 4.875,
+          "end": 7.875,
+          "music_event": "让观众晚半拍发现对视 · 285.395s | 100 BPM",
+          "motion_refs": [
+            "M36"
+          ],
+          "motion_detail": "双人近肖像：肩先落定，美琴先抬眼、黑子稍后才接上，观众晚半拍发现对视；手在胸高留缝，呼吸安静",
+          "visible_action_focus": "让观众晚半拍发现对视",
+          "size": "双人近肖像",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "回礼。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "双人近肖像/定轴移焦/让观众晚半拍发现对视",
+          "focus": "让观众晚半拍发现对视",
+          "camera": {
+            "viewpoint": "双人近肖像",
+            "movement": "定轴移焦",
+            "geometry": "双人近肖像/定轴移焦/让观众晚半拍发现对视",
+            "position": "双人近肖像",
+            "path": "定轴移焦",
+            "end_position": "最后一笔脚尖弧"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：让观众晚半拍发现对视",
+          "start_state": "让观众晚半拍发现对视",
+          "end_state": "最后一笔脚尖弧",
+          "handoff_point": "最后一笔脚尖弧",
+          "shot_id": null
+        },
+        {
+          "id": "SEG25-SH03",
+          "start": 7.875,
+          "end": 11.64,
+          "music_event": "最后一笔脚尖弧 · 288.395s | 100 BPM",
+          "motion_refs": [
+            "M36"
+          ],
+          "motion_detail": "回到正面全身：右/左脚尖各画最后小弧后收脚站稳，双掌抬起相对留一掌月光；脚底扎稳，隔掌对视定住",
+          "visible_action_focus": "最后一笔脚尖弧",
+          "size": "正面双人全身",
+          "subject": "美琴画左、黑子画右，各走独立通道",
+          "visual_goal": "回礼。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。",
+          "composition": "正面双人全身/回到首轴/最后一笔脚尖弧",
+          "focus": "最后一笔脚尖弧",
+          "camera": {
+            "viewpoint": "正面双人全身",
+            "movement": "回到首轴",
+            "geometry": "正面双人全身/回到首轴/最后一笔脚尖弧",
+            "position": "正面双人全身",
+            "path": "回到首轴",
+            "end_position": "双掌相对留一道月光，脚底站稳，两人隔掌对视"
+          },
+          "transition_in": "hard_cut",
+          "transition_kind": "hard_cut",
+          "transition_note": "动作匹配：最后一笔脚尖弧",
+          "start_state": "最后一笔脚尖弧",
+          "end_state": "双掌相对留一道月光，脚底站稳，两人隔掌对视",
+          "handoff_point": "双掌相对留一道月光，脚底站稳，两人隔掌对视",
+          "shot_id": null
+        }
+      ],
+      "entry_preparation": {
+        "method": "inline_recomposition",
+        "source_fit": "mismatch",
+        "reason": "身份图只提供造型，按舞句重新建立构图。",
+        "target_state": "两人手落向裙侧，视线回正；双人全身至肩上/缓进/屈膝错拍起身同拍",
+        "source_basis": "Picture 1 / Picture 2",
+        "boundary_tradeoff": {
+          "previous_job": "SEG24-J03",
+          "intent": "match_cut",
+          "preserve": "两人手落向裙侧，视线回正",
+          "change": "沿手落裙侧完成回礼，两人手落向裙侧，视线回正；随回礼下降，起身推到双人肩部肖像，再循手势收回开场近身全身"
+        }
+      }
+    }
+  ]
+}

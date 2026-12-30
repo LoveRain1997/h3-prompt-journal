@@ -1,0 +1,413 @@
+{
+  "schema_version": "creative-context/v2",
+  "task": {
+    "route": "dance",
+    "unit": "whole_music_work",
+    "task_type": "full_music_mv",
+    "source_mode": "create_from_full_song"
+  },
+  "participation": {
+    "audio": {
+      "participation": "creative_basis"
+    },
+    "lyrics": {
+      "participation": "creative_basis"
+    }
+  },
+  "user_requirements": [
+    {
+      "requirement_id": "REQ01",
+      "kind": "require_original_choreography",
+      "statement": "先以完整4分52秒长歌和原创舞蹈为唯一主轴：按整首100 BPM歌曲的序曲、主歌、两遍副歌、间奏、桥段、终副歌和尾奏设计完整双人舞弧线，美琴=发起者与稳定轴，黑子=半拍回应者。翻拍元素只作为第二层叠加，不继承翻拍源音乐。",
+      "evidence_excerpt": "首先应该根据是舞蹈其次才是翻拍叠加我的需求；我的歌是很长的。",
+      "source_ids": [
+        "MASTER",
+        "IMG_ROSE",
+        "IMG_BUNNY_A"
+      ]
+    },
+    {
+      "requirement_id": "REQ02",
+      "kind": "require_reference_fusion",
+      "statement": "翻拍参考只在选定乐句叠加可辨识的动作动机、构图或灯光机制，不照搬源人物、服装、场景、原声音轨和动漫画风；不直接传入视频切片，全部重新编舞。",
+      "evidence_excerpt": "首先应该根据是舞蹈其次才是翻拍叠加我的需求；参考视频主要提供剧情、动作、表演、构图和镜头语言的创作依据。",
+      "source_ids": [
+        "REF01",
+        "REF02",
+        "REF03",
+        "REF04",
+        "REF05",
+        "REF06"
+      ]
+    },
+    {
+      "requirement_id": "REQ03",
+      "kind": "other",
+      "statement": "开灯为角色图全彩盛装，关灯切掉暖白前主光，以圣诞树灯与烛台作暖金逆光，把人物压成暖金边黑色胴体轮廓；禁止蓝白/电蓝/白闪/换装溶解/负片故障。全片胸高50mm近身满幅双人镜头，头到脚占约90%画面，只留一线地面；每段一镜到底，仅在6个结构性节点切换灯光；金环只在SEG24–25脚边最下缘出现。",
+      "evidence_excerpt": "开灯正常服装 关灯变成胴体轮廓；整体多用近身镜头，头到脚都占满画面；是暖光源黑色身体轮廓背光拍摄。",
+      "source_ids": [
+        "IMG_ROSE",
+        "IMG_BUNNY_A"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "IMG_ROSE",
+      "kind": "image",
+      "path": "assets/images/月光圣诞玫瑰礼服人像.png",
+      "content_class": "binary",
+      "role": "美琴金橙玫瑰礼服身份、服装与场景光色参考"
+    },
+    {
+      "source_id": "IMG_BUNNY_A",
+      "kind": "image",
+      "path": "assets/images/月夜圣诞兔女郎肖像.png",
+      "content_class": "binary",
+      "role": "黑子红白金格兔耳裙身份、服装与场景光色参考"
+    },
+    {
+      "source_id": "REF01",
+      "kind": "video",
+      "path": "inputs/video/💗凡人女修们的圣诞新装💗.mp4",
+      "content_class": "binary",
+      "role": "节日圣诞质感与回礼气质分析参考"
+    },
+    {
+      "source_id": "REF02",
+      "kind": "video",
+      "path": "inputs/video/愿人生常驻 上上上上上升期！.mp4",
+      "content_class": "binary",
+      "role": "独舞连续重心与转身动势分析参考"
+    },
+    {
+      "source_id": "REF03",
+      "kind": "video",
+      "path": "inputs/video/无奖竞猜.mp4",
+      "content_class": "binary",
+      "role": "室内近景俏皮视线互动分析参考"
+    },
+    {
+      "source_id": "REF04",
+      "kind": "video",
+      "path": "inputs/video/愿人生常驻 上上上上上上升期～#圣诞舞蹈 #爱乐之城.mp4",
+      "content_class": "binary",
+      "role": "暖光节奏、举臂上扬与脚边星环机制分析参考"
+    },
+    {
+      "source_id": "REF05",
+      "kind": "video",
+      "path": "inputs/video/猜猜娅娅川了嘛～.mp4",
+      "content_class": "binary",
+      "role": "开灯/关灯剪影切换机制分析参考"
+    },
+    {
+      "source_id": "REF06",
+      "kind": "video",
+      "path": "inputs/video/琉璃川椿 换装.mp4",
+      "content_class": "binary",
+      "role": "换装亮相节奏分析参考"
+    },
+    {
+      "source_id": "MASTER",
+      "kind": "audio",
+      "path": "assets/audio/master.mp3",
+      "content_class": "binary",
+      "role": "完整歌曲母带（292.16秒）"
+    },
+    {
+      "source_id": "LYRICS",
+      "kind": "lyrics",
+      "path": "assets/audio/lyrics.txt",
+      "content_class": "text",
+      "role": "全曲英文歌词",
+      "declared_coverage": "full",
+      "read_ranges": [
+        {
+          "start_line": 1,
+          "end_line": 43,
+          "range_sha256": "2212e85b131aa5809b459a29c78831a26fac2b618682745222dbe9ef616cbd10",
+          "char_count": 1792,
+          "source_sha256": "6e45e0ab109d273c0441894322a7feb85216353fef11acbbdc0b545b90b3db40"
+        }
+      ]
+    }
+  ],
+  "computed": {
+    "resolver_version": "c1-rev1",
+    "contract_resolution": {
+      "state": "RESOLVED",
+      "required_sources": [
+        {
+          "source_id": "MASTER",
+          "required_by_contract": true,
+          "reason_codes": [
+            "ROUTE_MATERIAL"
+          ],
+          "scope_state": "IN_SCOPE",
+          "requirement_state": "REQUIRED",
+          "availability": "PRESENT"
+        },
+        {
+          "source_id": "LYRICS",
+          "required_by_contract": true,
+          "reason_codes": [
+            "ROUTE_MATERIAL"
+          ],
+          "scope_state": "IN_SCOPE",
+          "requirement_state": "REQUIRED",
+          "availability": "PRESENT"
+        }
+      ],
+      "unresolved_reasons": []
+    },
+    "source_integrity": [
+      {
+        "source_id": "IMG_ROSE",
+        "locked_snapshot": {
+          "resolved_path": "assets/images/月光圣诞玫瑰礼服人像.png",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 2228037,
+          "total_lines": null,
+          "source_sha256": "1e79c0c7cb62813155c937a13e4514dc3e0d4cf76c6dfe6288605ba51e4e59ce"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2026-12-28T20:11:53+08:00",
+          "observed": {
+            "resolved_path": "assets/images/月光圣诞玫瑰礼服人像.png",
+            "byte_length": 2228037,
+            "total_lines": null,
+            "source_sha256": "1e79c0c7cb62813155c937a13e4514dc3e0d4cf76c6dfe6288605ba51e4e59ce"
+          }
+        }
+      },
+      {
+        "source_id": "IMG_BUNNY_A",
+        "locked_snapshot": {
+          "resolved_path": "assets/images/月夜圣诞兔女郎肖像.png",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 2154266,
+          "total_lines": null,
+          "source_sha256": "f08e8f73d5fde99c5dbacd2a2fd7a005f0d09c0e3888b58c9a6e01c0614ffa5c"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2026-12-28T20:11:53+08:00",
+          "observed": {
+            "resolved_path": "assets/images/月夜圣诞兔女郎肖像.png",
+            "byte_length": 2154266,
+            "total_lines": null,
+            "source_sha256": "f08e8f73d5fde99c5dbacd2a2fd7a005f0d09c0e3888b58c9a6e01c0614ffa5c"
+          }
+        }
+      },
+      {
+        "source_id": "REF01",
+        "locked_snapshot": {
+          "resolved_path": "inputs/video/💗凡人女修们的圣诞新装💗.mp4",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 41823338,
+          "total_lines": null,
+          "source_sha256": "787dc353e15e0e91574adb3772cdb598ade5bda2aec00b999922ce27e8877cbd"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2026-12-28T20:11:53+08:00",
+          "observed": {
+            "resolved_path": "inputs/video/💗凡人女修们的圣诞新装💗.mp4",
+            "byte_length": 41823338,
+            "total_lines": null,
+            "source_sha256": "787dc353e15e0e91574adb3772cdb598ade5bda2aec00b999922ce27e8877cbd"
+          }
+        }
+      },
+      {
+        "source_id": "REF02",
+        "locked_snapshot": {
+          "resolved_path": "inputs/video/愿人生常驻 上上上上上升期！.mp4",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 58992408,
+          "total_lines": null,
+          "source_sha256": "92e8ff985b7495a42a4e1d750d09406621f27136ce03e60a0057fc17a74e6d68"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2026-12-28T20:11:53+08:00",
+          "observed": {
+            "resolved_path": "inputs/video/愿人生常驻 上上上上上升期！.mp4",
+            "byte_length": 58992408,
+            "total_lines": null,
+            "source_sha256": "92e8ff985b7495a42a4e1d750d09406621f27136ce03e60a0057fc17a74e6d68"
+          }
+        }
+      },
+      {
+        "source_id": "REF03",
+        "locked_snapshot": {
+          "resolved_path": "inputs/video/无奖竞猜.mp4",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 2126690,
+          "total_lines": null,
+          "source_sha256": "021fe9afca463d916d4ee2c64c8d8ba752ca473119751f65f12168afca61f051"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2026-12-28T20:11:53+08:00",
+          "observed": {
+            "resolved_path": "inputs/video/无奖竞猜.mp4",
+            "byte_length": 2126690,
+            "total_lines": null,
+            "source_sha256": "021fe9afca463d916d4ee2c64c8d8ba752ca473119751f65f12168afca61f051"
+          }
+        }
+      },
+      {
+        "source_id": "REF04",
+        "locked_snapshot": {
+          "resolved_path": "inputs/video/愿人生常驻 上上上上上上升期～#圣诞舞蹈 #爱乐之城.mp4",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 9572847,
+          "total_lines": null,
+          "source_sha256": "f279b8c23a3afdbb9a8a76eb0ab4be1059f0876aff401eac8812e043d1f92728"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2026-12-28T20:11:53+08:00",
+          "observed": {
+            "resolved_path": "inputs/video/愿人生常驻 上上上上上上升期～#圣诞舞蹈 #爱乐之城.mp4",
+            "byte_length": 9572847,
+            "total_lines": null,
+            "source_sha256": "f279b8c23a3afdbb9a8a76eb0ab4be1059f0876aff401eac8812e043d1f92728"
+          }
+        }
+      },
+      {
+        "source_id": "REF05",
+        "locked_snapshot": {
+          "resolved_path": "inputs/video/猜猜娅娅川了嘛～.mp4",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 17447511,
+          "total_lines": null,
+          "source_sha256": "c1a4f67885fb128744f12e3fe3bf188990ab7ea829227ceb4629e5a8136bcb66"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2026-12-28T20:11:53+08:00",
+          "observed": {
+            "resolved_path": "inputs/video/猜猜娅娅川了嘛～.mp4",
+            "byte_length": 17447511,
+            "total_lines": null,
+            "source_sha256": "c1a4f67885fb128744f12e3fe3bf188990ab7ea829227ceb4629e5a8136bcb66"
+          }
+        }
+      },
+      {
+        "source_id": "REF06",
+        "locked_snapshot": {
+          "resolved_path": "inputs/video/琉璃川椿 换装.mp4",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 9209587,
+          "total_lines": null,
+          "source_sha256": "30aa648fda7df36527356e0d8a290bb2e70eb434abda74e9dfc08eca25e80f3c"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2026-12-28T20:11:53+08:00",
+          "observed": {
+            "resolved_path": "inputs/video/琉璃川椿 换装.mp4",
+            "byte_length": 9209587,
+            "total_lines": null,
+            "source_sha256": "30aa648fda7df36527356e0d8a290bb2e70eb434abda74e9dfc08eca25e80f3c"
+          }
+        }
+      },
+      {
+        "source_id": "MASTER",
+        "locked_snapshot": {
+          "resolved_path": "assets/audio/master.mp3",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 6723781,
+          "total_lines": null,
+          "source_sha256": "81f39c7cabb9029fa7649b9aa8121ab249b8f38e0dad2ffb2a7bc17904c6e856"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2026-12-28T20:11:53+08:00",
+          "observed": {
+            "resolved_path": "assets/audio/master.mp3",
+            "byte_length": 6723781,
+            "total_lines": null,
+            "source_sha256": "81f39c7cabb9029fa7649b9aa8121ab249b8f38e0dad2ffb2a7bc17904c6e856"
+          }
+        }
+      },
+      {
+        "source_id": "LYRICS",
+        "locked_snapshot": {
+          "resolved_path": "assets/audio/lyrics.txt",
+          "hash_mode": "normalized_text_sha256",
+          "byte_length": 1793,
+          "total_lines": 43,
+          "source_sha256": "6e45e0ab109d273c0441894322a7feb85216353fef11acbbdc0b545b90b3db40"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2026-12-28T20:11:53+08:00",
+          "observed": {
+            "resolved_path": "assets/audio/lyrics.txt",
+            "byte_length": 1793,
+            "total_lines": 43,
+            "source_sha256": "6e45e0ab109d273c0441894322a7feb85216353fef11acbbdc0b545b90b3db40"
+          }
+        }
+      }
+    ],
+    "composition": {
+      "composition_origin": "UNRESOLVED",
+      "trace_state": "UNRESOLVED",
+      "action_count": 0,
+      "conflicts": []
+    },
+    "lock": {
+      "state": "LOCKED",
+      "attempted_at": "2026-12-28T20:11:53+08:00",
+      "locked_at": "2026-12-28T20:11:53+08:00",
+      "input_fingerprint": "8912696c01dac9af5c05b89cf6f9ff3e81861d42ab1528092eab6f304ed509ed",
+      "current_fingerprint": "8912696c01dac9af5c05b89cf6f9ff3e81861d42ab1528092eab6f304ed509ed"
+    }
+  },
+  "execution": {
+    "engine": "comfyui",
+    "engine_locked": true,
+    "engine_selected_by": "explicit",
+    "capability_snapshot_sha256": "492bda46212a2ce3047b84210ceec5980059e410febedfa4d0b312047821ad4a",
+    "workflow_sha256": null,
+    "engine_lock": {
+      "schema": "engine-lock/v2",
+      "policy_version": "engine-lock-policy/v2",
+      "engine": "comfyui",
+      "locked": true,
+      "selected_by": "explicit",
+      "selected_at": "2026-12-27T04:04:17+08:00",
+      "reason": "创建时显式指定 comfyui，不探测",
+      "capability_snapshot_sha256": "492bda46212a2ce3047b84210ceec5980059e410febedfa4d0b312047821ad4a",
+      "workflow_sha256": null,
+      "engine_version": "workflow-defined",
+      "status": "CONFIRMED",
+      "authority": "USER_EXPLICIT",
+      "protected": true,
+      "probe": {
+        "state": "NOT_RUN",
+        "checked_at": null,
+        "result": null,
+        "evidence": [],
+        "engine_version": "workflow-defined",
+        "capability_snapshot_sha256": "492bda46212a2ce3047b84210ceec5980059e410febedfa4d0b312047821ad4a"
+      },
+      "previous_engine": null,
+      "decision_reason": null,
+      "history": []
+    }
+  }
+}

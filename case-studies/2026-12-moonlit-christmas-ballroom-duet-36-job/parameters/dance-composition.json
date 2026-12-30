@@ -1,0 +1,1654 @@
+{
+ "schema": "dance-composition/v1",
+ "status": "final",
+ "author": {
+  "role": "director_ai",
+  "id": "moon-director"
+ },
+ "work": {
+  "id": "MoonlitDevelopment",
+  "title": "月下显影 / Moonlit Development",
+  "style": "美琴先画长弧，黑子用反拍回应。开场扫弧收踝后错半拍外旋，第一次副歌由黑子先转，终段两人同起同落，回礼后脚尖再轻画一次小弧。全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。",
+  "scope": "full",
+  "bpm": 100,
+  "duration_seconds": 292.16,
+  "persistent_layer": "脚底先承重，最后四分之一弧加速，肩停后发梢和裙摆自然跟进。",
+  "micro_expression": "美琴先看手再看人，黑子先抬眼再侧头。",
+  "music": {
+   "file": "assets/audio/master.mp3",
+   "beat_verified": true,
+   "first_beat_offset": 0.395,
+   "beats_per_phrase": 8
+  },
+  "creative_contract": {
+   "song_reading": "100 BPM、4/4拍，0.6秒一拍。整曲4分52秒：序曲与两段主歌铺陈月下独白的期待，第一遍副歌从“有人在我身旁”进入陪伴，间奏打开空间，第二遍副歌把温柔推到大圆回旋，桥段收小成两人几乎静止的依赖，终副歌回到最初轴线并在尾奏留下完整回礼。",
+   "lyric_reading": "月光下的蒲公英、烟花与蜿蜒花路，是孤独里仍想前行的愿望；第一遍副歌迫切问“谁在我身旁”，桥段发现温暖一直就在身边，终副歌把“你是我的小月亮”说成两个人的确认。舞蹈把这份从期待到回应、再到并肩的弧线跳出来。",
+   "camera_language": {
+    "label": "从脚尖到月窗",
+    "grammar": "近身全身头顶含头饰留5%、脚底留3%；摇臂只在转背后展宽，正脸回到近景。大环绕以支撑脚为轴，双人同侧回位；明暗切点锁轴。",
+    "rationale": "按脚下触地、手臂制动、视线和织物遮挡切换景别。明暗只在独立 Job 之间零帧硬切，以同轴姿态和受力方向匹配。身份图不能保证姿态，交付前核对切点两侧相邻帧。"
+   },
+   "dance_language": {
+    "style_label": "现代舞 / 当代抒情与切分爵士（局部吸收芭蕾线条）",
+    "development_notes": "美琴先画长弧，黑子用反拍回应。开场扫弧收踝后错半拍外旋，第一次副歌由黑子先转，终段两人同起同落，回礼后脚尖再轻画一次小弧。",
+    "rationale": "美琴走现代舞长弧，黑子切分追拍，副歌合流；芭蕾只作为局部线条与提踵点缀，不主导整段风格。"
+   }
+  }
+ },
+ "permission": {
+  "level": "L2"
+ },
+ "routines": [],
+ "segments": [
+  {
+   "id": "SEG01",
+   "seconds": 12.32,
+   "section_role": "裙摆追旋 / 反向开窗",
+   "entry": "reset",
+   "reset_reason": "外脚蓄力，双人转身相差半拍，落跟同步。",
+   "motions": [
+    {
+     "id": "M01",
+     "chain": "C37",
+     "origin": "adapted",
+     "description": "Classical ballroom lyrical duet opening: from a low preparation over the outside legs, Misaka draws a crescent with her inside toe and rises through demi-point into one compact skirt-bloom turn, Kuroko answers half a beat later on a tighter radius; both land on outside heels together, then continue directly into the shared shoulder-blade pull, alternating diagonal arms and a simultaneous push-window with wrist wave and finger grasp, ending loaded over the outside legs.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 525,
+      "entry_quote": "分解:拍1 蓄力下沉;拍2-3 连续平转 2-3 圈、裙摆大幅张开如花(俯角微仰拍最出效果);拍4 收裙定住",
+      "reason": "先后扫出月牙弧、收踝转一圈，同拍落跟。金裙先开，红格裙后追，终段再把这半拍消掉。"
+     },
+     "range": [
+      0,
+      5.8
+     ]
+    },
+    {
+     "id": "M02",
+     "chain": "K96",
+     "origin": "adapted",
+     "description": "Synchronized upper-body duet in backlit silhouette, continuing from the heel catch: shoulder-blade pull-down with elbows past the ribs leads into alternating high-low arm diagonals with torso side-bend and level hips; forearms cross then press out into a simultaneous push-window with soft elbows, lift to shoulder height and liquid wrist drop, finish with one open-close finger accent on a small lunge and settle loaded over the outside legs.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 2951,
+      "entry_quote": "分解:拍1 双臂屈肘胸前、拳心向下,向下\"拉杆\"一次(肘向后收,肩胛发力);拍2 右臂向上挥出、左臂下拉(交替互为反相);拍3 换边左上右下,身体随挥臂侧倾;拍4 双臂前平举交叉,随即向两侧\"推窗\"打开(立掌),技术峰值:双掌推开的同步性(与队友镜像零延时);拍5 双臂上提至肩侧屈肘拳向上,身体再侧倾;拍6 双臂前平举、手腕向下压至指尖向下(流水式,腕关节主导);拍7 胸前双手做五指开合抓握(白手套细节),配合弓步交换;拍8 收臂站定;镜头几何:机位横向微移保持双人同框",
+      "reason": "落跟接肩胛下拉，左右反向斜线随弓步换边。前臂交叉后同步打开，最后错拍落到下一次换重。"
+     },
+     "range": [
+      5.8,
+      12.32
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SEG02",
+   "seconds": 11.402,
+   "section_role": "滑步回弹 / 显影",
+   "entry": "reset",
+   "reset_reason": "接掌收肘，从两内掌相对，脚底压稳起舞。",
+   "motions": [
+    {
+     "id": "M03",
+     "chain": "N1",
+     "origin": "adapted",
+     "description": "Classical ballet petite allegro duet: from demi-plié over outside legs and low rounded port de bras, both rise to relevé into quick tight bourrée steps, pass through pas de bourrée and chassé glides, gather under the hips into a small assemblé-style jump with knee absorption, rebound into petit allegro hops, and finish with inner wrists lifted toward the moon window while heads tilt inward; Misaka leads and Kuroko echoes half a beat later without losing separation.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 5616,
+      "entry_quote": "技术语言:古典芭蕾 ballet；Bourrée（小碎步）、Pas de bourrée（三步换重心）、Chassé（滑步）、assemblé-style（并脚小跳）、Petit allegro（轻快小跳）、plié（屈膝）、relevé（提踵）。检索也可用足步、移动、方向反转、落地回弹、低跳、交叉步、古典手位、轻盈、俏皮。",
+      "reason": "用后三步换重、追并滑步、并脚小跳和落地回弹形成快慢差。脚下先停，内臂继续拉长，接月窗显影。"
+     },
+     "range": [
+      0,
+      7.875
+     ]
+    },
+    {
+     "id": "M04",
+     "chain": "D1",
+     "origin": "adapted",
+     "description": "Bright duet release after the ballet phrase: the two paths split into low and high layers on the first bright beat; Kuroko keeps a low knee-pulse bounce with hands folding to chest, one arm opening sideways, two light head nods, while Misaka draws a long arm line toward the rose, inner wrists open a gap for the gaze crossing, and Misaka's right hand brushes past her cheek and rose as Kuroko's eyes follow the hand.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 607,
+      "entry_quote": "分解:拍1 双膝弹动+双手体前合拢;拍2 单臂侧平举打开;拍3 收回胸前;拍4 头部左右轻点",
+      "reason": "两条斜线在亮场第一拍分裂为高低两层。黑子低位连弹，美琴将长线引向玫瑰，视线交接到独舞。"
+     },
+     "range": [
+      7.875,
+      11.402
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SEG03",
+   "seconds": 10.34,
+   "section_role": "玫瑰起拍",
+   "entry": "reset",
+   "reset_reason": "沿手势切近，从右手在脸侧下落起舞。",
+   "motions": [
+    {
+     "id": "M05",
+     "chain": "C7",
+     "origin": "adapted",
+     "description": "Lyrical contemporary-ballet solo for Misaka: right hand falls away from her cheek to reveal the eyes, a plié prep on the right foot leads into one compact flat turn with spotting and a delayed hair-and-head whip; the turn closes on the ball, the left toe brushes a long reverse crescent along the floor with opposing arm curves, then closes to fifth-like stillness as the right fingertips hover and brush past the rose before the gaze turns right.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 349,
+      "entry_quote": "分解:拍1 留头起转;拍2 甩头收;可接连续 2-3 个平转行进,裙摆横扫",
+      "reason": "留头点转之后用反向划脚接花饰近景。"
+     },
+     "range": [
+      0,
+      10.34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SEG04",
+   "seconds": 11.261,
+   "section_role": "接风",
+   "entry": "reset",
+   "reset_reason": "视线反打，从从画右向左回望起舞。",
+   "motions": [
+    {
+     "id": "M06",
+     "chain": "N1",
+     "origin": "adapted",
+     "description": "Modern-dance travelling solo for Kuroko with a light ballet-inflected upper-body accent, one continuous phrase: start from a right-shoulder look back with arms relaxed low; sink into a soft knee bend and rise to high half-point into a tight run of quick alternating steps; pass through a light three-step weight shift crossing behind, opening and closing; low gliding steps; gather under the hips into a small low jump with a soft landing; immediate rebound into three quick small steps and two low buoyant hops with lightly pointed feet; fast alternating connecting steps; compact cross turn to front; close both feet, lower heels into a stable narrow stance and slide the right toe forward until it hovers above the floor reflection. Keep travelling momentum continuous, torso lifted and released, arms loose with only a trace of classical oval line, shoulders quiet.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 5616,
+      "entry_quote": "核心机制:浅屈膝预载 → 提踵 → 连续横移碎步 → 后交叉/侧踏/前收的三步换重心及反向 → 两次滑步 → 双脚在重心下聚合的小跳并屈膝吸收 → 回弹向前三小步 → 两次低跳与快速交替连接步 → 紧凑交叉转向前侧 → 双脚收拢、落跟、稳定支撑。保持舞句动力连续，不把中间动作改成左右摇晃或逐段重置。",
+      "reason": "把直线横移改成后交叉、侧开、前收与反向追并，脚快肩稳。"
+     },
+     "range": [
+      0,
+      9.7
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "N1 7.395s 案例整句",
+       "to": "9.70s（100 BPM 乐句内展开）",
+       "reason": "保留 N1 全舞句顺序与全部步伐机制，按当前音乐乐句重分配；不把整段11.26s都归为N1"
+      }
+     ]
+    },
+    {
+     "id": "M37",
+     "chain": null,
+     "origin": "original",
+     "description": "From the completed cross turn, feet close under the body, heels lower into a stable narrow stance, arms open softly low to the sides while the skirt settles one beat late; weight shifts onto the left foot and the right toe slides forward until it hovers above the polished floor, chest lifted and held to the segment end.",
+     "role": "link",
+     "source": null,
+     "range": [
+      9.7,
+      11.261
+     ],
+     "custom": {
+      "name": "Settle and poised toe hold",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG05",
+   "seconds": 10.501,
+   "section_role": "两次回弹",
+   "entry": "reset",
+   "reset_reason": "脚尖落地接动作，从右脚尖向下起舞。",
+   "motions": [
+    {
+     "id": "M07",
+     "chain": "A20",
+     "origin": "adapted",
+     "description": "Sassy modern point-dance solo for Kuroko from the hand-on-hip side-toe chain: start over the left supporting leg with the right toe pointed forward, left hand on hip and right hand on the right thigh; touch and rebound sharply with a hip pop, collect feet with delayed head return, mirror to the left side, then open both feet into a wide stance with alternating left-right hip pops and a final chin-nod freeze while the left hand sweeps down and out to screen left.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 194,
+      "entry_quote": "分解:拍1 左手叉腰、右腿直腿点出、右手贴右大腿,&点地回弹▲;拍2 收腿并步头回正;拍3 镜像左侧;拍4 收;拍5 双手叉腰开立左顶胯;拍6 右顶胯;拍7-8 定格开立叉腰、下巴 1 点",
+      "reason": "左右点地后立即收腿回弹，肩线反方向制动。"
+     },
+     "range": [
+      0,
+      4.8
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "8拍（源片190–192s）",
+       "to": "4.80s（100 BPM × 8拍）",
+       "reason": "按本片100 BPM完整落8拍，不再把A20拉长到8s；顶胯定格后由原创收势/肖像段接续"
+      }
+     ]
+    },
+    {
+     "id": "M38",
+     "chain": null,
+     "origin": "original",
+     "description": "From the wide hands-on-hip frozen stance after two chin dips, right hand peels off the hip, left arm sweeps out wide toward screen left and eyes follow the hand while feet stay grounded; she lets the arm circle down slowly, shifts weight onto the left hip, returns the right hand to the hip, draws one small low arc with the left hand across the waist and resettles the wide stance with the left hand extended low toward screen left.",
+     "role": "link",
+     "source": null,
+     "range": [
+      4.8,
+      8.472
+     ],
+     "custom": {
+      "name": "Release from hip freeze into sweeping left arm",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    },
+    {
+     "id": "M39",
+     "chain": null,
+     "origin": "original",
+     "description": "Close shoulder-up portrait holding the wide grounded stance, left hand extended low out of frame left, right hand on hip, shoulder line tilted; one last small chin nod, then gaze returns to camera, chest lifts and shoulders settle, breathing quiet through the final hold.",
+     "role": "link",
+     "source": null,
+     "range": [
+      8.472,
+      10.501
+     ],
+     "custom": {
+      "name": "Shoulder-up portrait hold",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG06",
+   "seconds": 13.041,
+   "section_role": "迎风 / 第一次合拍",
+   "entry": "reset",
+   "reset_reason": "沿手扫方向换人，从右手沿画左接入起舞。",
+   "motions": [
+    {
+     "id": "M08",
+     "chain": "C16",
+     "origin": "adapted",
+     "description": "Lyrical contemporary solo with a flowing East Asian cloud-hand influence for Misaka built on cloud-hand through-palm and back-to-front turn: right hand leads a continuous yun-shou spiral across the face toward screen left while the torso winds and the left foot takes a cover step; palm rolls over at the top, hands sink across before the face, then a left-axis step-back turn brings her back to front with spotting; arms open low, and the right hand draws a long upturned invitation line toward screen right with the gaze following.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 396,
+      "entry_quote": "分解:拍1-2 右手领云手经面前向左横磨;拍3-4 穿掌翻腕、左脚盖步;拍5-6 左轴转身上步背转前;拍7-8 双臂经脸前交叉下沉;拍9-10 开手落位",
+      "reason": "反向云手穿掌，利用裙摆落后反向抽出邀请手。"
+     },
+     "range": [
+      0,
+      5.9
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "10拍 / 源片6–12s（6.0s）",
+       "to": "5.90s（与本段镜头5.90s对齐）",
+       "reason": "云手穿掌、盖步、背转前、双臂交叉下沉完整落在5.9s内；其后开臂邀请线另设原创"
+      }
+     ]
+    },
+    {
+     "id": "M40",
+     "chain": null,
+     "origin": "original",
+     "description": "After the crossed wrists sink and the forearms open low, right arm extends toward screen right, left palm rests near the hip, chest lifts, shoulders soften and weight settles into the left leg; then the right arm draws a final long soft line toward the empty space at screen right, palm turning up, eyes following the fingertips and head tilting gently; hold the open line for a breath as the skirt settles.",
+     "role": "link",
+     "source": null,
+     "range": [
+      5.9,
+      8.771
+     ],
+     "custom": {
+      "name": "Open arm low and draw invitation line",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    },
+    {
+     "id": "M41",
+     "chain": null,
+     "origin": "original",
+     "description": "Misaka stands screen left with right arm still pointing into the empty space at screen right, holding one deliberate empty beat, chest lifted and feet light; the gap stays open while her eyes wait.",
+     "role": "link",
+     "source": null,
+     "range": [
+      8.771,
+      9.571
+     ],
+     "custom": {
+      "name": "Misaka holds the empty beat",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    },
+    {
+     "id": "M09",
+     "chain": "D1",
+     "origin": "adapted",
+     "description": "Radiant musical-theatre duet hit on a single shared beat: Misaka holds the empty beat after her invitation; Kuroko enters from screen right with a crisp double toe tap beside her foot; both fold hands at the chest and drop into one synchronized knee bounce, open outer arms sideways, return hands to heart with two light delayed head nods, then fold forearms across the chest with elbows back, ready for the next turn.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 607,
+      "entry_quote": "分解:拍1 双膝弹动+双手体前合拢;拍2 单臂侧平举打开;拍3 收回胸前;拍4 头部左右轻点",
+      "reason": "美琴先留出一个空拍，黑子用脚下双击应邀。第一次同步只给落地，不把整句跳成镜像。"
+     },
+     "range": [
+      9.571,
+      12.521
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "4拍（2.4s@100 BPM）",
+       "to": "2.95s（0.80–3.75s in Job）",
+       "reason": "保留首拍同步落地前的空拍与落地余量；前0.8s与末0.52s另设原创"
+      }
+     ]
+    },
+    {
+     "id": "M42",
+     "chain": null,
+     "origin": "original",
+     "description": "Both draw elbows back and fold forearms across the chest as knees soften; Kuroko closes her right foot beside her left and both settle, ready for the next turn.",
+     "role": "link",
+     "source": null,
+     "range": [
+      12.521,
+      13.041
+     ],
+     "custom": {
+      "name": "Fold forearms and close foot",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG07",
+   "seconds": 14.001,
+   "section_role": "折翼 / 启翼",
+   "entry": "reset",
+   "reset_reason": "肘部折叠接上，从内侧肘部折回胸前起舞。",
+   "motions": [
+    {
+     "id": "M10",
+     "chain": "K41",
+     "origin": "adapted",
+     "description": "Sweet synchronized duet leaning phrase: both stand shoulder-to-shoulder, lean inward until temples nearly meet with fists tucked under chins and elbows down, sink together into a soft knee bend and bounce once on a chin-elbow accent; left initiates an outward quarter turn and right follows half a beat later, ponytails sweeping delayed arcs as each looks back over the shoulder toward camera; both turn front, bounce the fists under the chins twice with soft knee pulses, and settle loaded over the outside legs with forearms folded across the chest.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 2563,
+      "entry_quote": "分解:拍1 [2.4-3.2] 双人相向内倾、头几乎贴鬓,双拳收下巴,同步屈膝(内侧肩几近相碰,唯一的\"接近\"互动);拍2 [3.2-4.2] 左先右随同步向外转身约 90° 背对镜头,双马尾与长发甩出弧线,越肩回眸看镜头;拍3 [4.2-5.0] 转回正面,拳托下巴轻弹两下、身体拉直",
+      "reason": "保留内倾、分向转背和回正双弹，竖屏内避免肩头相遮。"
+     },
+     "range": [
+      0,
+      2.6
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "3拍 / 源片00:02.4–5.0（2.6s）",
+       "to": "2.60s（0–2.60s，一次完成）",
+       "reason": "原速保留三拍一次完成；取消拉长到9.53s及第二循环，后接原创折翼舞句"
+      }
+     ]
+    },
+    {
+     "id": "M43",
+     "chain": null,
+     "origin": "original",
+     "description": "From the front finish of the opening three-beat phrase, both open their arms to a low diagonal wing line with outer arms reaching low and inner hands near the waist, weight over outside feet and inside toes drawing toward centre; sink into soft knees, draw elbows back and fold forearms over the ribs like folded wings while chests stay lifted; pause low, then rise through the balls of the feet as elbows lead outward and arms open to a wide high diagonal wing; pivot a quarter turn outward and back to front, lower the arms in a low semicircle, draw the inner hands across the chest into folded forearms, and settle loaded over the outside legs with inside toes pointed to centre for the silhouette handoff.",
+     "role": "main",
+     "source": null,
+     "range": [
+      2.6,
+      9.53
+     ],
+     "custom": {
+      "name": "Folded-wing low fold and rise to loaded forearms",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    },
+    {
+     "id": "M11",
+     "chain": "K97",
+     "origin": "adapted",
+     "description": "Backlit silhouette duet based on shoulder-side rocking steps, forward push-palm and low wing expansion: from outside-leg load with folded forearms, hip-driven side rocks bend the knees and snap the elbow back, forearms swing across the body, palms press forward and the force travels down through the sternum and bent knees into arms sweeping behind the hips; rebound into a small outward quarter turn, pivot front, cross the elbows low across the ribs and sink into a low rebound with knees bent, inner toes toward centre and forearms crossed low.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 2957,
+      "entry_quote": "分解:拍1-2 双臂屈肘肩侧、拳抬起,身体左右摇+侧向跨步两拍(重心髋部驱动,马尾与披发反向甩);拍3 双臂向前平推掌(推水式),弓步前倾,技术峰值:推掌-前倾-下探三层递进(101.8-103.0s 重心最低);拍4 双臂胸前交叉再向外展开成\"展翅\"(掌张开,身体回升);拍5 双臂前平举、手腕下压指尖向下(波浪,与队友同拍);拍6 侧身转体,双臂展开收势;镜头几何:机位小幅后退跟随前倾",
+      "reason": "将推掌改成身体向下传力。两人向外拧转，翼线在低处完全收住，给下一镜的爆发留出高度。"
+     },
+     "range": [
+      9.53,
+      13.53
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "6拍 / 源片98–106s",
+       "to": "4.00s（Job内0–4.00s）",
+       "reason": "6拍完整一次走完，不重复；末0.47s另设原创低位保持"
+      }
+     ]
+    },
+    {
+     "id": "M44",
+     "chain": null,
+     "origin": "original",
+     "description": "Hold the lowest folded rebound with elbows folded low near the waist, crossed forearms forming a soft V, heels grounded and eyes lifted; a narrow wedge of window light remains under each elbow through the final beat.",
+     "role": "link",
+     "source": null,
+     "range": [
+      13.53,
+      14.001
+     ],
+     "custom": {
+      "name": "Hold the lowest folded rebound",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG08",
+   "seconds": 10.6,
+   "section_role": "悬停 / 金翼",
+   "entry": "reset",
+   "reset_reason": "低位悬停接蹬地，从外脚屈膝承重起舞。",
+   "motions": [
+    {
+     "id": "M12",
+     "chain": "A13",
+     "origin": "adapted",
+     "description": "Backlit silhouette duet opening from a low folded hold: outside knees bent, inside toes pointed toward centre and forearms crossed low; elbows lead the arms apart in a curved low-then-high opening, outer arms lift on a diagonal to the top while inner arms stay low; the heels leave the floor last as both rise onto the balls of the feet, ending tall on high half-point with chest lifted and heads turned toward the high hand.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 152,
+      "entry_quote": "分解:拍1 双臂在体前低位交叉;拍2 向两侧划弧\"展袖\"打开、同时提踵",
+      "reason": "先低位静蓄，再用一次蹬地打开高低对角。脚跟最后才离地，让上身与腿脚分两层到达。"
+     },
+     "range": [
+      0,
+      2.729
+     ]
+    },
+    {
+     "id": "M13",
+     "chain": "C37",
+     "origin": "adapted",
+     "description": "Bright duet turn with two different radii: from the high diagonal both lower into a soft knee bend, Kuroko tucks her inside toe tight for one narrow compact turn while Misaka delays half a beat and sweeps a wide crescent before her broader single turn; elbows draw in mid-turn, heads spot, both land on outside heels together with skirts blooming at different widths; Kuroko rebounds into one light low jump toward screen right, turns her right shoulder in the air and lands with a quick finish while Misaka stays planted screen left.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 525,
+      "entry_quote": "分解:拍1 蓄力下沉;拍2-3 连续平转 2-3 圈、裙摆大幅张开如花(俯角微仰拍最出效果);拍4 收裙定住",
+      "reason": "黑子先以短弧收踝引转，美琴迟半拍借长弧追上。两人一窄一宽同时着地，接黑子的轻跳。"
+     },
+     "range": [
+      2.729,
+      5.429
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "4拍 / 源片13.8–18.3（4.5s，2–3圈）",
+       "to": "2.70s（单圈）",
+       "reason": "只取单圈启动至落跟；不把短链拉长到7.87s，落跟后的轻跳另设原创"
+      }
+     ]
+    },
+    {
+     "id": "M45",
+     "chain": null,
+     "origin": "original",
+     "description": "After both land on outside heels in soft knee bends, gold skirt blooming wide while checked skirt closes faster, Kuroko rebounds from the landing into one light low jump toward screen right with feet pointed and close and arms lifting while Misaka stays grounded on the left watching; cut closer at knee height as Kuroko reaches the top and turns right in the air, lands lightly on the balls of her feet and lets her right shoulder carry one quick finishing quarter turn, twin ponytails whipping right; Misaka opens her arms low toward centre as Kuroko catches her balance, chest lifted and eyes turning back across the gap.",
+     "role": "link",
+     "source": null,
+     "range": [
+      5.429,
+      10.6
+     ],
+     "custom": {
+      "name": "Landing release and light jump finish",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG09",
+   "seconds": 10.729,
+   "section_role": "轻跳",
+   "entry": "reset",
+   "reset_reason": "发梢甩动接转身，从顺着右转收回目光起舞。",
+   "motions": [
+    {
+     "id": "M46",
+     "chain": null,
+     "origin": "original",
+     "description": "Kuroko finishes her rightward look, looks back over her shoulder once, gathers her arms in and sinks weight onto the left ball of the foot before setting both feet parallel in a soft knee load.",
+     "role": "link",
+     "source": null,
+     "range": [
+      0,
+      0.7
+     ],
+     "custom": {
+      "name": "Gather arms from look-back into knee load",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    },
+    {
+     "id": "M14",
+     "chain": "A10",
+     "origin": "adapted",
+     "description": "Solo two-beat light-skipping phrase for Kuroko: from a soft knee bend, two small parallel jumps with ankles close and heels flicking back toward the seat, arms opening out to low sides; land toe-ball-heel with soft knees and rebound directly into the next phrase without pausing.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 134,
+      "entry_quote": "分解:拍1 双脚微离地小跳、小腿向后勾、双臂外开;拍2 落地回弹跳",
+      "reason": "小跳并足、轻勾脚跟、屈膝接腕击，落地后直接反弹。"
+     },
+     "range": [
+      0.7,
+      2.5
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "2拍 / 源片35s（1.2s@100 BPM）",
+       "to": "1.80s（0.70–2.50s，两次并脚小跳）",
+       "reason": "只保留A10两拍并脚小跳作为进入句，两次弹跳后立刻转出，不再延长成连续跳。"
+      }
+     ]
+    },
+    {
+     "id": "M47",
+     "chain": null,
+     "origin": "original",
+     "description": "From the second landing, she crosses the right foot behind the left and uncrosses into a low sweeping half-turn toward screen right, right arm trailing behind the shoulder and left arm opening low for balance; she sinks through both knees to gather the turn and closes it onto the left ball. From the turn she travels toward screen right through a light three-step weight shift—back foot crosses behind, side foot opens, front foot closes—arms weaving low and hips staying level. One low gliding step carries her farther right; she closes both feet under the hips and rolls through a compact cross turn to face front, elbows close to the ribs, spotting the room. She finishes the turn on the ball of the foot, lowers the heel into a narrow stable stance, shifts weight onto the left foot and slides the right toe forward until the right heel lifts and the toe hovers above the floor, eyes turning to screen left, body tall in a poised hold.",
+     "role": "main",
+     "source": null,
+     "range": [
+      2.5,
+      10.729
+     ],
+     "custom": {
+      "name": "Cross-uncross sweeping turn to suspended toe",
+      "reason": "为A10两拍小跳之后的时段单独编写的原创完整舞句：交叉步低扫转、三步换重、低位滑步、紧凑转正接悬趾；不用连续小跳填充时长。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG10",
+   "seconds": 13.773,
+   "section_role": "双弧",
+   "entry": "reset",
+   "reset_reason": "落跟声势扩大到双人，从黑子落右跟，美琴从左脚启动起舞。",
+   "motions": [
+    {
+     "id": "M15",
+     "chain": "K12",
+     "origin": "adapted",
+     "description": "Bright duet flat-turn phrase with two radii: from Kuroko's right-heel catch and Misaka's left-foot launch, both open arms horizontally to gather angular momentum, rise onto the balls of the feet and perform two flat revolutions each around vertical axes—Misaka wider, Kuroko tighter—drawing the elbows inward mid-turn to accelerate and opening to brake; they land outside heels together, finish the second pair of turns, stop back-to-camera with one arm shooting straight up and hair/ribbon whipping late, then lower the arm and turn their heads over the left shoulder while their feet trace crossovers and Misaka's left toe arcs forward.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 2356,
+      "entry_quote": "分解:拍1-2 (01:04-65.5) 以左脚为轴原地平转约两周:双臂先水平张开借角动量、再收拢贴身加速(角动量收缩明显),裙摆与蓝缎带被离心力甩成水平环、地面倒影同步旋转;拍3 (66-66.8) 转毕背对镜头急停、右臂直臂高举、发梢与呆毛惯性回甩过肩;拍4 (67-68) 手臂缓落、头从左肩上回眸镜头,cut 正面近景接发丝落定;旋转轴线始终垂直、无倾倒",
+      "reason": "用张臂收轴转背定格替换背向行走，俯视两条不同半径的圆。"
+     },
+     "range": [
+      0,
+      4.2
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "4拍 / 源片01:04–01:08（4.0s）",
+       "to": "4.20s（0–4.20s）",
+       "reason": "两周平转、背身收臂、缓落回望一次完成；去掉重复展开的第二轮，后接原创背身呼吸与脚部特写"
+      }
+     ]
+    },
+    {
+     "id": "M48",
+     "chain": null,
+     "origin": "original",
+     "description": "From the held back-facing pose with one outside arm raised, the raised arm lowers slowly as shoulders soften; both heads begin turning over the same left shoulder, eyes leading and chins following while bodies remain back-facing, arms settle low and feet crossed on the marked axes; a soft knee pulse settles weight over the outside legs, inside toes draw under, shoulders lift on a quiet breath and both hold the back-facing crossed-foot stance with eyes over the left shoulder.",
+     "role": "link",
+     "source": null,
+     "range": [
+      4.2,
+      10.2
+     ],
+     "custom": {
+      "name": "Back-facing release and over-shoulder look",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    },
+    {
+     "id": "M49",
+     "chain": null,
+     "origin": "original",
+     "description": "Close on the two pairs of shoes: Misaka's left toe draws a slow crossover line while Kuroko's right heel pivots inward, both shift weight across in front and settle into a narrow figure-eight stance; toes separate into two opening arcs then cross again with soft knees, ankles close and weight transfers smoothly from outside heel to inside ball; both finish back to camera over crossed feet, outside arms settled low and slightly curved, heads looking over the left shoulder, Misaka's left shoe arcing forward along the polished floor.",
+     "role": "link",
+     "source": null,
+     "range": [
+      10.2,
+      13.773
+     ],
+     "custom": {
+      "name": "Shoe close-up figure-eight crossover and back-facing finish",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG11",
+   "seconds": 13.761,
+   "section_role": "金色八字",
+   "entry": "reset",
+   "reset_reason": "沿鞋尖弧线进入特写，从左鞋沿弧向前起舞。",
+   "motions": [
+    {
+     "id": "M50",
+     "chain": null,
+     "origin": "original",
+     "description": "Close on Misaka's gold shoe as left toe traces a slow half-circle forward along the floor, heel lifted and ankle supple; left foot traces a figure-eight base, crossing to centre, rolling from ball to inner edge and opening outward while knee bends and extends and pelvis follows; right foot picks up the other half crossing behind left with weight low, hip spiraling through waist to initiate the arm path; one full base loop finishes as she rises through both feet, left heel lifting to carry the spiral upward into knees and pelvis.",
+     "role": "link",
+     "source": null,
+     "range": [
+      0,
+      3.627
+     ],
+     "custom": {
+      "name": "Figure-eight foot base and upward spiral",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    },
+    {
+     "id": "M16",
+     "chain": "C16",
+     "origin": "adapted",
+     "description": "Lyrical contemporary solo with a flowing East Asian cloud-hand influence for Misaka driven by figure-eight footwork: left toe traces a half-circle forward, the base loops through a figure-eight with weight low and knees bending and extending, left heel lifts as the spiral travels up through pelvis and ribs into a cloud-hand led by the right hand across the face; cover step and palm roll, left-axis back-to-front turn with spotting, arms cross before the face and sink, then open low as weight suspends on the left ball, elbow rises first and fingertips hover just short of the rose with eyes down.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 396,
+      "entry_quote": "分解:拍1-2 右手领云手经面前向左横磨;拍3-4 穿掌翻腕、左脚盖步;拍5-6 左轴转身上步背转前;拍7-8 双臂经脸前交叉下沉;拍9-10 开手落位",
+      "reason": "云手扭转由脚下八字驱动，镜头由鞋升至玫瑰。"
+     },
+     "range": [
+      3.627,
+      9.627
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "10拍 / 源片6–12s（6.0s）",
+       "to": "6.00s（3.627–9.627s）",
+       "reason": "中段6s完整保留C16；前3.627s八字脚引子与后4.134s触花收束均另设原创"
+      }
+     ]
+    },
+    {
+     "id": "M51",
+     "chain": null,
+     "origin": "original",
+     "description": "Close shoulder-up: left heel stops and weight suspends on the ball; left elbow rises first, then right fingertips drift toward the rose at shoulder height with soft wrist; fingers hover short of the petals and turn slowly palm down, eyes lowered and chin slightly tucked, breathing quiet; shoulder relaxes an inch, rose catches warm light, hold the suspended touch without further reach.",
+     "role": "link",
+     "source": null,
+     "range": [
+      9.627,
+      13.761
+     ],
+     "custom": {
+      "name": "Suspended fingertips to rose",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG12",
+   "seconds": 11.541,
+   "section_role": "冬夜肖像",
+   "entry": "reset",
+   "reset_reason": "玫瑰形状接特写，从指尖将触玫瑰起舞。",
+   "motions": [
+    {
+     "id": "M17",
+     "chain": "K137",
+     "origin": "adapted",
+     "description": "Couture portrait micro-choreography for Misaka: fingertips rest at the rose with eyes lowered; shoulders drop first, ribs and spine lengthen, knees soften and weight eases one centimetre between the feet; fingers re-grip the rose one knuckle at a time, chin lifts after the eyes find the lens; one arm drifts out in a slow side reach and recovers; the hand leaves the rose and traces a lazy spiral past the shoulder gold flower knot, finishing on a held still portrait.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 3255,
+      "entry_quote": "分解:拍1(大姿势锁死)双腿与蓬裙完全锁死,双手指尖分别压在裙腰两侧蕾丝上,头低垂左 30°(指尖与缎面摩擦力);拍2 微活性:右手五指逐指重新抓握蕾丝一次(只见指节起伏);拍3 微活性:下巴抬起 1cm,眼球先于头转、从下睫毛下缘滑入镜头(眼神先到、头后到);拍4 微活性:重心在双脚间移 1cm,裙体纹丝不动仅腰际缎面反光变宽,头角左偏回收 5°,2.0s 处甩镜糊场转下段(回收顺序:眼→颏→重心;机位绕人物向右缓移 15°)",
+      "reason": "把肖像放进运动里。降肩带动肋骨、沉膝、侧伸，重心回收时视线才回到镜头，金花接红结。"
+     },
+     "range": [
+      0,
+      4.5
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "4拍 / 源片00:00–04（4.0s，2.0s微动作）",
+       "to": "4.50s（0–4.50s）",
+       "reason": "保留微活性、抬眼与1cm重心变化；其后6.9s原创手臂延伸/肩花收束不再归为K137"
+      }
+     ]
+    },
+    {
+     "id": "M52",
+     "chain": null,
+     "origin": "original",
+     "description": "From the lifted gaze, one arm drifts outward in a slow side reach toward the candle wall, wrist turning over and fingers trailing while skirt folds change after the ribs, then weight returns to centre; the hand at the rose leaves the flower and fingers trace a slow spiral near the shoulder knot with elbow floating; head tilts minutely left then recovers; weight settles between both feet, shoulders drop, neck lengthens, gaze stays on camera; hand brushes past the gold shoulder flower knot and pauses with thumb and fingertips grazing as the body holds still.",
+     "role": "link",
+     "source": null,
+     "range": [
+      4.5,
+      11.541
+     ],
+     "custom": {
+      "name": "Slow side reach and shoulder-knot spiral",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG13",
+   "seconds": 12.581,
+   "section_role": "红结",
+   "entry": "reset",
+   "reset_reason": "花结同位置换人，从指尖从红色蝴蝶结旁离开起舞。",
+   "motions": [
+    {
+     "id": "M18",
+     "chain": "B12",
+     "origin": "adapted",
+     "description": "Playful jazz-pop wrist-isolation solo for Kuroko: right wrist circles inward from the red bow to the sternum with an index-finger pop, left wrist circles, both spiral outward and sweep wide with fingers spread; right hand frames the cheek, left mirrors; arms ripple overhead and flick down; the footwork follows with a crisp crossing step behind, side opening and quick close, hips swinging opposite the ribcage; finish with palm flips matching the toe turn, a low knee bend, left wrist flipping open at shoulder height and right knee softening.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 270,
+      "entry_quote": "分解:拍1 右腕内绕一圈收至胸前,&指尖弹出▲;拍2 左腕内绕;拍3 双腕同时外绕;拍4 双手向两侧甩开五指张开;拍5 右手托腮瞬间;拍6 换左手;拍7 双手向上腕波浪;拍8 甩腕落下",
+      "reason": "蝴蝶结近景以双腕绕花引出后交叉与快速收脚。"
+     },
+     "range": [
+      0,
+      4.8
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "8拍（源片182–186s 4s，4.8s@100 BPM）",
+       "to": "4.80s（0–4.80s）",
+       "reason": "完整8拍手腕链按100 BPM落完，不压缩成2.4s；其后交叉步/腕波浪为原创"
+      }
+     ]
+    },
+    {
+     "id": "M53",
+     "chain": null,
+     "origin": "original",
+     "description": "From the sharp arm drop she steps out of the close-up on a light crossing step, right toe behind left with weight low and hips swinging right while ribs counter left; left foot opens and right closes in front in a quick three-step, wrists circling outward; she reverses the crossing pattern, left behind then side then left close, hips swinging left as ribs counter-rotate and arms alternate high-low wrist waves; adds two quick foot closes with a knee bounce and hands sweeping side to side, flips both palms as right toe points forward and turns inward, sinks into a small knee bend for one last outward wrist circle then drops the arms with a sharp flick; weight shifts onto left foot, right knee softens, left wrist flips open at shoulder height palm up, holds as head turns slightly screen right.",
+     "role": "main",
+     "source": null,
+     "range": [
+      4.8,
+      12.581
+     ],
+     "custom": {
+      "name": "Crossing-step wrist-wave phrase and open-wrist finish",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG14",
+   "seconds": 11.42,
+   "section_role": "逆拍",
+   "entry": "reset",
+   "reset_reason": "屈膝接弹步，从左腕翻开，右膝微屈起舞。",
+   "motions": [
+    {
+     "id": "M19",
+     "chain": "K45",
+     "origin": "adapted",
+     "description": "Bright jazz-pop solo for Kuroko built on diagonal arm reaches and a controlled heel flick: left wrist opens at shoulder height, left arm swings to a high diagonal while the right fist tucks at the chest; the right arm shoots to the opposite diagonal as the left heel flicks toward the seat with hip-front lift and opposite-arm counterweight, torso tilting left; switch after a small hop, land into a soft knee bend and bounce twice with hands beside the face. Then subvert the expected second jump: the hop dies into a low held pause, torso and eyes turning left before the left palm extends toward screen left at chest height.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 2592,
+      "entry_quote": "分解:拍1 左手挥至头顶斜上方、右拳收胸;拍2-3 换右臂直臂斜上举,同时左小腿后勾、脚跟踢向臀部,身体向左侧倾——发力来自髋前侧提拉+对侧臂反向配重;拍3-4 换边再做一次,重心经小跳上提;拍4 落地屈膝,双手上抬至脸侧掌心朝前,借落地惯性弹两下收住",
+      "reason": "把黑子的切分放在落脚之间。斜伸对侧勾腿，轻跳换边后抽掉一次预期的跳跃，改用停顿向美琴发问。"
+     },
+     "range": [
+      0,
+      2.6
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "4拍 / 源片00:02.4–4.7（2.2s）",
+       "to": "2.60s（0–2.60s）",
+       "reason": "按原速完成斜举—后踢—换边—落弹一次；4.14s后的空拍与伸手另设原创"
+      }
+     ]
+    },
+    {
+     "id": "M54",
+     "chain": null,
+     "origin": "original",
+     "description": "From the low landing finish, she steps to the side and begins another small hop, but the hop dies on landing: both knees bend low and arms drop to waist height; the held pause sits for a full beat with torso tilted slightly left and eyes sliding toward screen left, breathing visible; weight eases onto the left foot, right toe touches lightly beside it, shoulders lift and left hand begins peeling away from the waist as if about to speak through the body.",
+     "role": "link",
+     "source": null,
+     "range": [
+      2.6,
+      6.544
+     ],
+     "custom": {
+      "name": "Aborted hop, held pause and weight ease",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    },
+    {
+     "id": "M55",
+     "chain": null,
+     "origin": "original",
+     "description": "She rises out of the pause, left hand lifting from waist height and extending toward screen left with palm open and elbow soft; torso follows the shoulder blade, right heel lifts slightly; left palm reaches its furthest point toward screen left at chest height with fingers lengthening, right hand resting near her heart and weight over left foot; she lets the extended arm soften and right heel lower while still looking left, chest open and attentive; holds the open palm and leftward gaze, feet light and balanced.",
+     "role": "link",
+     "source": null,
+     "range": [
+      6.544,
+      11.42
+     ],
+     "custom": {
+      "name": "Extended left palm and waiting hold",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG15",
+   "seconds": 11.861,
+   "section_role": "回信 / 并肩",
+   "entry": "reset",
+   "reset_reason": "左右掌隔镜相接，从右手从画左伸向中线起舞。",
+   "motions": [
+    {
+     "id": "M56",
+     "chain": null,
+     "origin": "original",
+     "description": "Close on Misaka's forearm as her right hand enters from screen left and moves toward centre, wrist soft and fingers long, body steady and lifted.",
+     "role": "link",
+     "source": null,
+     "range": [
+      0,
+      0.6
+     ],
+     "custom": {
+      "name": "Right hand enters from screen left",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    },
+    {
+     "id": "M20",
+     "chain": "A15",
+     "origin": "adapted",
+     "description": "Bright close-up arm phrase for Misaka based on X-cross and horizontal opening: right hand enters from screen left toward centre with soft wrist and long fingers; both forearms cross before the chest in a clean X, elbows close to ribs; arms open horizontally to both sides with palms turning up and fingers lengthening from the shoulder blades; the right palm suspends left of the centre line while the left arm stays out toward frame left.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 164,
+      "entry_quote": "分解:拍1 双臂胸前交叉成 X;拍2 水平展开到两侧",
+      "reason": "近景交腕至单侧展掌，将另一只手留在画外方向。"
+     },
+     "range": [
+      0.6,
+      2.0
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "2拍（1.2s@100 BPM）",
+       "to": "1.40s（0.60–2.00s）",
+       "reason": "完整2拍：0.60s入画后做X交叉与水平展开；前0.6s/后0.824s另设原创"
+      }
+     ]
+    },
+    {
+     "id": "M57",
+     "chain": null,
+     "origin": "original",
+     "description": "Right palm floats on a left-of-centre line with elbow soft while the left arm continues off frame left; she leaves the offered palm there, waiting, breath steady and shoulders quiet.",
+     "role": "link",
+     "source": null,
+     "range": [
+      2.0,
+      2.824
+     ],
+     "custom": {
+      "name": "Hold offered palm left of centre",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    },
+    {
+     "id": "M21",
+     "chain": "N1",
+     "origin": "adapted",
+     "description": "Bright contemporary duet phrase with a light ballet-inflected arm line for Misaka and Kuroko: Misaka's right palm waits left of centre and Kuroko's left palm meets it; both lower into a narrow parallel stance with soft knees, rise to high half-point into quick small alternating steps with outer arms opening, pass through a light three-step weight shift and low gliding steps with Kuroko echoing half a beat later, gather into a small low jump and land with knees absorbing; a second low gliding step and reversed three-step end in a small hop and quiet stance, Kuroko lifting her right heel first while Misaka stays on her left foot.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 5616,
+      "entry_quote": "核心机制:浅屈膝预载 → 提踵 → 连续横移碎步 → 后交叉/侧踏/前收的三步换重心及反向 → 两次滑步 → 双脚在重心下聚合的小跳并屈膝吸收 → 回弹向前三小步 → 两次低跳与快速交替连接步 → 紧凑交叉转向前侧 → 双脚收拢、落跟、稳定支撑。保持舞句动力连续，不把中间动作改成左右摇晃或逐段重置。",
+      "reason": "取消两步前行，改为双人小碎步、反向三步换重与追并侧展。"
+     },
+     "range": [
+      2.824,
+      8.824
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "N1 7.395s 案例整句",
+       "to": "6.00s（Job内0–6.00s，取前段至小跳落地）",
+       "reason": "按当前乐句取前半段舞句6s，后接原创收势与悬跟；不把9.04s全段归为N1"
+      }
+     ]
+    },
+    {
+     "id": "M58",
+     "chain": null,
+     "origin": "original",
+     "description": "After the final small hop and knee absorption, both draw hands toward the chest and settle into a quiet parallel stance, inner hands opening low toward the gap; Kuroko lifts her right heel first while Misaka remains planted on her left foot; Misaka softens her left knee with right foot pointed lightly behind, Kuroko's right heel stays suspended and left hand opens toward Misaka's palm; hold the compact poised asymmetry with lifted chests and one heel raised.",
+     "role": "link",
+     "source": null,
+     "range": [
+      8.824,
+      11.861
+     ],
+     "custom": {
+      "name": "Parallel settle and poised asymmetry",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG16",
+   "seconds": 10.201,
+   "section_role": "月轮",
+   "entry": "reset",
+   "reset_reason": "右跟提起，黑子以斜线邀请美琴。",
+   "motions": [
+    {
+     "id": "M22",
+     "chain": "K103",
+     "origin": "adapted",
+     "description": "Bright duet arrow-arm phrase based on disco counter-beats: both extend index fingers on high-low diagonals with backs arched, sweep both arms level forward with parallel zero-angle finger lines, cross-step to exchange foreground and background while the pointing lines stay unbroken, point diagonally down then back up; they exchange heights in side lunges and high half-point, lower arms, and finish with Misaka lifting her right hand to the side of her eye while Kuroko stops screen right.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 2999,
+      "entry_quote": "分解:拍1 双臂一高一低斜上指(食指伸直、余指握),身体后仰,头抬看指尖;拍2 双臂转前平指(指尖向前),身体前倾,技术峰值:双人指线平行零偏角;拍3 交叉步与队友换位(内侧穿行),手指保持前指不断(指线即\"箭头\"的调度语言);拍4 双臂指斜下方(点地),身体侧倾;拍5 指回斜上(抬头),完成一次上下循环;拍6 收指、双臂落回体侧站定;音乐触发:每次换向咬 2 拍一次的 disco 反拍;服装物理:换位穿行时发梢扫过队友肩;镜头几何:机位后退半步容纳双人换位",
+      "reason": "黑子先指向斜上，美琴接住方向。两人保持平行长线，用后交叉换前后景，再互换高低，始终各守左右。"
+     },
+     "range": [
+      0,
+      3.0
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "6拍 / 源片00:58–62s（4.0s，3.6s@100 BPM）",
+       "to": "3.00s（快切局部）",
+       "reason": "箭头指/交叉换位/指线不断压到3.0s完成；后续弓步与交换另设原创，不拉长K103"
+      }
+     ]
+    },
+    {
+     "id": "M59",
+     "chain": null,
+     "origin": "original",
+     "description": "Kuroko passes under the paired arm lines into a right side lunge, right arm low and left arm high with torso leaning into the diagonal; she reverses arm heights holding the lunge, pushes off to switch sides while index fingers stay extended; Misaka comes forward into her own side lunge with left foot out, right arm high and left low, Kuroko settles to her right with opposite arm diagonal; they exchange heights and paint clean counter-diagonals; arms fold down as feet gather to front, Misaka lifts right hand to the side of her eye to frame a glance while Kuroko stops screen right with arms relaxed; Misaka's eyes settle right with chin lifted and hand near eye.",
+     "role": "link",
+     "source": null,
+     "range": [
+      3.0,
+      10.201
+     ],
+     "custom": {
+      "name": "Lunge arrow height swaps and hand-to-eye glance",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG17",
+   "seconds": 9.741,
+   "section_role": "目光",
+   "entry": "reset",
+   "reset_reason": "在抬眼前切入肖像，从右手在眼侧，视线微垂起舞。",
+   "motions": [
+    {
+     "id": "M23",
+     "chain": "K14",
+     "origin": "adapted",
+     "description": "Elegant jazz-pop solo for Misaka led by the eyes, then the shoulders: right hand rests at eye side with gaze lowered; shoulders initiate a slow lateral arc as both arms lift overhead, wrists cross, half turn to back view; arms open to a horizontal T with palms back, right elbow drapes over the head and hip pushes right into a sassy back pose; return front, right hand returns to eye side, hold a three-beat pose with chin tucked and eyes sliding from camera to right; finally only the right shoulder rotates back as the gold skirt sweeps out to screen right, leaving the turn to the next dancer.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 2368,
+      "entry_quote": "分解:拍1 (02:24-25) 双臂过顶手腕交叉、原地转半圈(正面转至背面);拍2 (25.5-27) 背面双臂水平展开成 T、掌心向后,随即右臂屈肘搭上头顶、胯向右送(sassy back pose);拍3 (27.5-29) 转回正面、双臂落下、右手带至脸侧;拍4 (29.5-33) 定妆:右臂折过头顶、手腕搭在头顶指尖垂向右侧、左手叉腰、下颌内收,眼球先看镜头再瞟向右、嘴角挑起,holds three beats of stillness;镜头腰部以上中近景、微仰、人物居画面左 1/3",
+      "reason": "眼部静止让肩线先动，长侧弧转背后留头回望。第二次只送右肩和金裙出画，交给黑子完成旋转。"
+     },
+     "range": [
+      0,
+      5.0
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "4拍 / 源片02:24–02:33（9s，含3拍定格）",
+       "to": "5.00s（过顶到定妆，缩短定格）",
+       "reason": "过顶—背身T—回正定妆完整保留，定格缩短；5.0s后右肩侧弧另设原创"
+      }
+     ]
+    },
+    {
+     "id": "M60",
+     "chain": null,
+     "origin": "original",
+     "description": "After the three-beat held pose, only her right shoulder rotates back, initiating a long side arc toward back view without completing a full turn—the right shoulder and gold skirt sweep toward screen right while her face stays in profile; left arm opens low for balance, right arm trails the shoulder arc, gold skirt fans right with hem lagging after the torso; she settles side-on with right shoulder back, chin lifted and eyes right as gold fabric still moves and she holds the pose.",
+     "role": "link",
+     "source": null,
+     "range": [
+      5.0,
+      9.741
+     ],
+     "custom": {
+      "name": "Right-shoulder side arc and skirt fan",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG18",
+   "seconds": 10.66,
+   "section_role": "接旋",
+   "entry": "reset",
+   "reset_reason": "以裙摆同向运动换人，从右肩沿同一方向转入起舞。",
+   "motions": [
+    {
+     "id": "M24",
+     "chain": "C7",
+     "origin": "adapted",
+     "description": "Bright lyrical jazz solo for Kuroko receiving the turn: right shoulder continues the sweep of the gold skirt, left foot crosses in front and rolls onto the ball; head spots late then snaps around with twin ponytails whipping, free toe brushes and closes as she completes one half turn; settle side-on, open arms to low diagonals, then from a right-foot softened knee press into a second compact half turn with arms sweeping into an oval; land on the left ball, rise and roll the left wrist upward until it reaches just below shoulder height, finishing with weight on the supporting leg and the free foot pointed.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 349,
+      "entry_quote": "分解:拍1 留头起转;拍2 甩头收;可接连续 2-3 个平转行进,裙摆横扫",
+      "reason": "以红裙接住金裙的右扫，跟完交叉步后锁机，让黑子自己完成半转。"
+     },
+     "range": [
+      0,
+      3.0
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "2–4拍 / 源片2s（2.4s@100 BPM）",
+       "to": "3.00s（首次留头半转）",
+       "reason": "只取第一次半转；第二次半转与腕线收束另设原创，不再把同一C7循环两遍"
+      }
+     ]
+    },
+    {
+     "id": "M61",
+     "chain": null,
+     "origin": "original",
+     "description": "From the first half-turn check, she opens her arms to low diagonals with one wrist rising before the other and gathers weight onto the right foot; sits into a soft knee bend over right foot with left toe pointing out and brushing the floor, arms opening at different heights with palms up; presses off right foot into another compact half-turn with arms sweeping into a soft oval then opening to brake, head spotting before shoulders; lands on the ball of the left foot with right foot checking beside, then rises on left ball with right toe tapping once behind and left wrist rolling upward until just below shoulder height, palm up; right hand rests near opposite shoulder as left wrist turns up below it, chest lifts and she holds the short pose with weight on supporting leg.",
+     "role": "link",
+     "source": null,
+     "range": [
+      3.0,
+      10.66
+     ],
+     "custom": {
+      "name": "Release, reverse half-turn and lifted wrist hold",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG19",
+   "seconds": 11.521,
+   "section_role": "合流",
+   "entry": "reset",
+   "reset_reason": "腕线接合流，从黑子左腕上翻，美琴右臂缓慢伸开起舞。",
+   "motions": [
+    {
+     "id": "M25",
+     "chain": "B11",
+     "origin": "adapted",
+     "description": "Bright groove duet opening built on a continuous knee bounce: from Kuroko's left wrist turn-up and Misaka's slow right-arm opening, both knees dip and rise in a down-up pulse with hips swinging left-right and ribs counter-curving; Misaka stretches each dip over four slow counts while Kuroko doubles the pulse with two quick half-beat dips and small alternating shoulder lifts. Arms swing naturally beside the body and both pass through the low centre of the groove together, clearing the path for the turn.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 264,
+      "entry_quote": "分解:拍1 膝弹下-上、胯左顶,&右胯回顶▲;拍2 镜像;拍3-4 重复+双肩交替上提;拍5-8 循环、双臂随 bounce 体侧自然甩",
+      "reason": "美琴拉长四拍，黑子叠加半拍屈伸与反向提肩，末八拍同步制动。"
+     },
+     "range": [
+      0,
+      11.521
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "8拍（4.8s@100 BPM）",
+       "to": "4.80s（0–4.80s，完整8拍）",
+       "reason": "B11只按自身8拍长度落在开场0–4.80s；不再把底座链循环拉长到11.521s，后续行进平转另设原创。"
+      }
+     ]
+    },
+    {
+     "id": "M71",
+     "chain": null,
+     "origin": "original",
+     "description": "Both gather their arms across the chest and step onto the right ball, then drive into one full flat traveling spin toward screen right along a shallow diagonal—Misaka leading half a beat, Kuroko following on the same axis; elbows draw in mid-turn to accelerate, heads spot the camera, skirts opening into two separate circles; they complete the revolution facing front, open both arms wide to brake and land together in a soft knee dip. The rebound settles through two small soft knee pulses as both draw their hands toward the centre of the chest, fingers opening then folding gently to a soft point, eyes meeting; hold the closed hands chest-high, chests lifted, knees settling still.",
+     "role": "main",
+     "source": null,
+     "range": [
+      4.8,
+      11.521
+     ],
+     "custom": {
+      "name": "Gather, traveling flat spin and closed hands",
+      "reason": "为B11底座链之后的时段单独编写的原创收束舞句：合臂蓄力、沿浅斜线完整行进平转一圈、开臂制动、双掌收拢；不复用B11循环。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG20",
+   "seconds": 12.801,
+   "section_role": "等待 / 问",
+   "entry": "reset",
+   "reset_reason": "沿合拢的手切到独舞，从双手在胸前合拢起舞。",
+   "motions": [
+    {
+     "id": "M27",
+     "chain": "C16",
+     "origin": "adapted",
+     "description": "Backlit silhouette solo for Misaka based on a single-sided cloud-hand with half-circle footwork: from the extended right palm, the right hand arcs across the face toward screen left with soft elbow and torso winding; the left foot traces a slow half-circle on the floor in a cover step while the right palm rolls over and the elbow sinks; weight settles onto the left foot, heel stopping, right palm opens low to screen right and turns upward, body side-turning right, palm hovering in stillness.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 396,
+      "entry_quote": "分解:拍1-2 右手领云手经面前向左横磨;拍3-4 穿掌翻腕、左脚盖步;拍5-6 左轴转身上步背转前;拍7-8 双臂经脸前交叉下沉;拍9-10 开手落位",
+      "reason": "单侧云手跟随脚尖半圆，手掌翻覆替代行进。"
+     },
+     "range": [
+      7.14,
+      9.74
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "10拍 / 源片6–12s（6.0s）",
+       "to": "2.60s（7.14–9.74s，J02开头：云手+盖步+开掌局部）",
+       "reason": "只取C16云手、盖步、开掌前半段；后续低掌向右与悬留另设原创，时段与J02的7.14s起算对齐。"
+      }
+     ]
+    },
+    {
+     "id": "M26",
+     "chain": "B12",
+     "origin": "adapted",
+     "description": "Bright intimate wrist-isolation solo for Misaka built on B12 wrist circles: from folded hands at the sternum, right wrist circles inward with an index-finger pop, left wrist follows, both spiral outward only to shoulder width, right hand frames the cheek and left mirrors, arms ripple up and drop; then the elbow leads the right palm out to screen right in an upturned offer while the body turns right and the left hand leaves the sternum.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 270,
+      "entry_quote": "分解:拍1 右腕内绕一圈收至胸前,&指尖弹出▲;拍2 左腕内绕;拍3 双腕同时外绕;拍4 双手向两侧甩开五指张开;拍5 右手托腮瞬间;拍6 换左手;拍7 双手向上腕波浪;拍8 甩腕落下",
+      "reason": "把大幅绕腕缩小为掌间传递，桥段末尾用肘部逐节送出。"
+     },
+     "range": [
+      0,
+      4.8
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "8拍（4.8s@100 BPM）",
+       "to": "4.80s（0–4.80s）",
+       "reason": "完整8拍手腕链按100 BPM落完，不压缩成2.9s；其后右臂慢开另设原创"
+      }
+     ]
+    },
+    {
+     "id": "M63",
+     "chain": null,
+     "origin": "original",
+     "description": "Right arm sinks low then opens out toward screen right as weight settles onto the left foot, heel stopping and torso still spiraling; right palm turns upward as it extends right with soft elbow and body side-turning right, left hand rests near hip and a slim band of window light opens between right arm and waist; hold the offered palm toward screen right, weight on left leg, head following hand; one quiet breath lifts the chest with palm staying open.",
+     "role": "link",
+     "source": null,
+     "range": [
+      9.74,
+      12.801
+     ],
+     "custom": {
+      "name": "Low palm offers right and quiet hold",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    },
+    {
+     "id": "M62",
+     "chain": null,
+     "origin": "original",
+     "description": "After the wrist phrase settles, right elbow leads a slow outward circle with hand turning palm up as it rises to her side; torso turns right with elbow while left hand rests near sternum; right palm extends to screen right at chest height, fingers long and elbow soft while left shoulder stays back and weight rests on right leg, eyes following fingertips; she settles the turn with right palm turned up, left hand leaves chest and falls to her side, holding the offered palm toward screen right.",
+     "role": "link",
+     "source": null,
+     "range": [
+      4.8,
+      7.14
+     ],
+     "custom": {
+      "name": "Right elbow outward circle and offered palm",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG21",
+   "seconds": 12.901,
+   "section_role": "答 / 盛放",
+   "entry": "reset",
+   "reset_reason": "从单人留白切到双人回应，从左侧美琴向右伸手，黑子从右侧抬左掌起舞。",
+   "motions": [
+    {
+     "id": "M64",
+     "chain": null,
+     "origin": "original",
+     "description": "In backlit silhouette Misaka on screen left reaches her right hand toward centre while Kuroko on screen right lifts her left palm to the same height, elbows soft, feet apart, body contours continuous.",
+     "role": "link",
+     "source": null,
+     "range": [
+      0,
+      0.7
+     ],
+     "custom": {
+      "name": "Double reach toward centre",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    },
+    {
+     "id": "M28",
+     "chain": "D1",
+     "origin": "adapted",
+     "description": "Backlit silhouette duet answer phrase: Misaka on left reaches right while Kuroko on right lifts her left palm to the same height; hands fold at the breastbone as both knees dip in one small bounce, outer arms open sideways at the same height with palms up, hands return to chest with two light alternating head nods, then both draw elbows back to the waist and soft-pedal into a quiet knee load to load the first spin.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 607,
+      "entry_quote": "分解:拍1 双膝弹动+双手体前合拢;拍2 单臂侧平举打开;拍3 收回胸前;拍4 头部左右轻点",
+      "reason": "应答者从低位反掌，主动者屈肘让出同高掌位。"
+     },
+     "range": [
+      0.7,
+      2.95
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "4拍（2.4s@100 BPM）",
+       "to": "2.25s（0.70–2.95s）",
+       "reason": "去掉前伸引子后4拍完整落2.25s；0–0.7s与2.95–3.819s另设原创"
+      }
+     ]
+    },
+    {
+     "id": "M65",
+     "chain": null,
+     "origin": "original",
+     "description": "Both draw elbows back toward the waist as hands open into low soft fists and knees bend into a quiet soft-knee load, weight settling evenly; hold the loaded stance with a narrow wedge of window between each bent elbow and waist, faces front, ready to spring.",
+     "role": "link",
+     "source": null,
+     "range": [
+      2.95,
+      3.819
+     ],
+     "custom": {
+      "name": "Draw elbows back into loaded stance",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    },
+    {
+     "id": "M29",
+     "chain": "B16",
+     "origin": "adapted",
+     "description": "Bright duet double-spin climax: from the loaded stance both step onto the right foot and lift the left arm to lead into a clockwise 360-degree flat spin on the ball of the supporting foot, arms opening then drawing slightly closer mid-turn, skirts flaring into two separate circles; land facing front and sweep both arms open to brake, bounce knees once, then launch into a counterclockwise 360-degree turn and finish front with arms flung wide; feet close, a soft bounce settles, then they use the rebound to pivot back to camera with arms opening low and skirts floating outward.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 294,
+      "entry_quote": "分解:拍1 右脚踏步启动左臂上抬引领;拍2 顺时针全身转 360° 双臂展开,&转身中段加速▲;拍3 转完面向镜头双臂甩开;拍4 bounce 缓冲 1 拍;拍5 逆时针再转 360°;拍6 甩臂;拍7 并步;拍8 定点弹动",
+      "reason": "高潮第一圈松臂、收轴、开臂制动，再借反弹转背给摇臂。"
+     },
+     "range": [
+      3.819,
+      9.719
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "8拍 / 正反两圈（4.8s@100 BPM，源片2s+1s片段）",
+       "to": "5.90s（3.819–9.719s）",
+       "reason": "正反两圈与缓冲完整保留；5.9s后的回身半转另设原创，不再把整段9s归为B16"
+      }
+     ]
+    },
+    {
+     "id": "M66",
+     "chain": null,
+     "origin": "original",
+     "description": "A final soft knee bounce lands with both feet together; they open arms wide and use the rebound to pivot back to camera in a clean half-turn on the balls of the feet, skirts swinging outward with the change of direction; both settle with backs to camera, feet closing under them, arms opening low and wide as skirts float outward; hold the back-facing stance with relaxed shoulders, skirts settling, ready for the wide glide.",
+     "role": "link",
+     "source": null,
+     "range": [
+      9.719,
+      12.901
+     ],
+     "custom": {
+      "name": "Final bounce and pivot to back view",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG22",
+   "seconds": 12.561,
+   "section_role": "圣诞穹顶",
+   "entry": "reset",
+   "reset_reason": "接背身展开大厅，从背向镜头，裙摆向外飘起起舞。",
+   "motions": [
+    {
+     "id": "M30",
+     "chain": "K93",
+     "origin": "adapted",
+     "description": "Bright contemporary glide duet for Misaka and Kuroko: backs to camera, feet wide, arms open diagonally down with palms down; hips slide sideways with a low floor glide, arms pressing down along the sides to the hips as knees bend to the lowest point, then arms sweep behind like pushing water to turn direction and rise with skirts and hair lagging two beats. Misaka sends a four-beat long arm arc to screen right, Kuroko receives it with two foot accents and guides the line to her shoulder, and both settle half-profile with Misaka turning right and Kuroko's arm lowering.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 2933,
+      "entry_quote": "分解:拍1(慢重拍)双腿开立,双臂自体侧向斜下展开(掌心向下),身体下沉,发力源于髋部横移;拍2 重心向右横滑一步,双臂保持展开成\"滑翔位\",身体与地面夹角变小;拍3 双臂沿体侧下压至胯侧(掌推到底),深膝弯,重心最低点;拍4 技术峰值:双臂向后甩出(划水式换向),身体上浮站起,宽筒靴褶皱随腿摆;拍5 双臂收至胸前交叉;拍6 双手胸前收拢,抬头回正;服装物理:超长黑直发滞后重心两拍、滑步时发梢向移动反方向飘;镜头几何:机位随横移平行跟,速度均匀无抖",
+      "reason": "背影远景用裙摆反向滑开，让出月窗。美琴用四拍把长弧送到黑子身边，黑子以两次脚下重音接住，最后从近处回正。"
+     },
+     "range": [
+      0,
+      3.6
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "6拍 / 源片00:61.8–64.5（2.7s）",
+       "to": "3.60s（6拍@100 BPM）",
+       "reason": "K93六拍按100 BPM落3.6s，完成开立滑步—下压—后甩换向；3.6s后的双人长弧与接收另设原创"
+      }
+     ]
+    },
+    {
+     "id": "M67",
+     "chain": null,
+     "origin": "original",
+     "description": "From the last arm sweep behind the hips, both rise and slide the feet back under them as they turn toward centre; Misaka gathers weight over the left foot and starts a slow four-beat arc with the right arm, opening low to the side, rising across the front and reaching toward screen right with long fingers and soft wrist; torso follows in a long side curve while eyes track fingertips, left hand near waist; she folds the arm down in a soft spiral and brings left hand toward centre line with both hands open toward Kuroko, face turning right; Kuroko receives the line with left hand open palm up, one light foot accent right heel then left toe as wrist bends to meet the gesture; she draws the line toward her own shoulder with both hands, torso turning slightly inward and head dipping once; both bring the shared line back toward their left shoulders, Misaka's right arm lowering while Kuroko's left hand settles near collarbone; Misaka turns her head toward screen right as Kuroko's arm falls to her side; hold two half-figures in quiet profile, skirts settling and breath slowing.",
+     "role": "link",
+     "source": null,
+     "range": [
+      3.6,
+      12.561
+     ],
+     "custom": {
+      "name": "Duet long arm arc and shared-line answer",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG23",
+   "seconds": 9.102,
+   "section_role": "追光 / 接光",
+   "entry": "reset",
+   "reset_reason": "接回头动势，从向右回头起舞。",
+   "motions": [
+    {
+     "id": "M31",
+     "chain": "C7",
+     "origin": "adapted",
+     "description": "Bright solo half-turn for Misaka: from the rightward glance, she bends over her left supporting knee and crosses the right toe in front of the ankle; right shoulder initiates the turn before the head, she rises and pivots through one half-circle on the left ball, hips turning under a lifted ribcage, free foot checking behind; head stays on its original spot then whips right with the bob; she brakes with a soft knee and lets the right shoulder overshoot into a right-hand whip at shoulder height.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 349,
+      "entry_quote": "分解:拍1 留头起转;拍2 甩头收;可接连续 2-3 个平转行进,裙摆横扫",
+      "reason": "肩线旋转与甩腕形成同向短切。"
+     },
+     "range": [
+      0,
+      3.0
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "2–4拍 / 单次半转（2.4s@100 BPM）",
+       "to": "3.00s（起势至制动）",
+       "reason": "单次半转完整不重复；末1.000s静持另设原创"
+      }
+     ]
+    },
+    {
+     "id": "M68",
+     "chain": null,
+     "origin": "original",
+     "description": "Hold the half-turn finish with right arm extended to the side and left hand low, eyes on the right; weight settles on both feet and shoulders quiet.",
+     "role": "link",
+     "source": null,
+     "range": [
+      3.0,
+      4.0
+     ],
+     "custom": {
+      "name": "Hold half-turn finish",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    },
+    {
+     "id": "M32",
+     "chain": "K56",
+     "origin": "adapted",
+     "description": "Bright characterful jazz-pop solo for Misaka: from the caught wrist line, she pats opposite shoulders with alternating hands then pushes both palms forward-down; right index points to the left wrist as if checking the time, then flicks outward; side-point step with arms pressing down and a front-back depth shift; gather arms across the chest and push through one full flat turn in place on the left ball, landing with right hand on hip and torso leaning back fifteen degrees; finally bring the left palm out to screen left at chest height.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 2663,
+      "entry_quote": "分解:拍1-2 双手交替拍对侧肩后向前下方推掌(像拍灰-送出);拍3-4 右手指点左腕作\"看表\"状、随即向外一甩;拍5-6 侧点步双臂下压,前后排交错换位;拍7-8 原地平转一圈——黑裙完全展开、轴心稳定,落定瞬间单手叉腰、上体后仰 15° 回眸镜头,镜面地板倒影延长旋转残像",
+      "reason": "将对肩拍、压掌、翻腕缩进接甩镜后的两小节。"
+     },
+     "range": [
+      4.0,
+      8.8
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "8拍 / 源片02:00–02:06.5（6.5s）",
+       "to": "4.80s（4.000–8.800s）",
+       "reason": "8拍完整落4.8s，后接0.302s原创定格"
+      }
+     ]
+    },
+    {
+     "id": "M69",
+     "chain": null,
+     "origin": "original",
+     "description": "Hold the lean-back finish as the left palm comes out to screen left at chest height, fingers long, gaze left, right hand on hip and weight on the right leg.",
+     "role": "link",
+     "source": null,
+     "range": [
+      8.8,
+      9.102
+     ],
+     "custom": {
+      "name": "Hold extended left palm at chest height",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG24",
+   "seconds": 11.9,
+   "section_role": "记起 / 一拍之隔 / 同时起舞",
+   "entry": "reset",
+   "reset_reason": "接上一镜黑子停掌，从共同收踝开始最后一次追旋。",
+   "motions": [
+    {
+     "id": "M33",
+     "chain": null,
+     "origin": "original",
+     "description": "Backlit silhouette micro-duet: Misaka's right hand rises from screen left to meet Kuroko's left palm near centre; both face front with soft knees, Kuroko holds her palm open a fraction longer while both draw their inner toes behind the outer ankles and settle weight over the centre of the feet, palms remaining one palm-width apart.",
+     "role": "main",
+     "source": null,
+     "range": [
+      0,
+      1.175
+     ],
+     "custom": {
+      "name": "Double palm reach and ankle gather",
+      "reason": "双人剪影对掌与收脚是原创衔接，不是D1库链。"
+     }
+    },
+    {
+     "id": "M34",
+     "chain": null,
+     "origin": "original",
+     "description": "Backlit silhouette micro-duet: keeping palms facing with a narrow gap of window light, both dip through one synchronized knee pulse, sweep the inner feet outward in a short floor arc and close them under the ankles; then both rise onto the balls of the feet with chests lifting and palms held steady, ending tall and still on half-point.",
+     "role": "main",
+     "source": null,
+     "range": [
+      1.175,
+      3.575
+     ],
+     "custom": {
+      "name": "Silhouette knee pulse and toe sweep",
+      "reason": "剪影对掌、同步膝弹与贴地脚弧是原创衔接，不是D1库链。"
+     }
+    },
+    {
+     "id": "M35",
+     "chain": "C37",
+     "origin": "adapted",
+     "description": "Bright duet final synchronized turn and cancelled repetition: from lifted half-point with palms facing, both draw inside feet under and perform one full outward flat revolution each—Misaka to screen left, Kuroko to screen right—arms opening then drawing closer mid-turn, heads spotting, skirts flaring two circles; land outside heels together, absorb with soft knees. Then both gather feet and rise as if to spin again, suspend the rise half a beat, open elbows instead of turning, lower heels, slide hands down the skirt sides and settle front-facing.",
+     "role": "main",
+     "source": {
+      "read_status": "full_entry",
+      "heading_line": 525,
+      "entry_quote": "分解:拍1 蓄力下沉;拍2-3 连续平转 2-3 圈、裙摆大幅张开如花(俯角微仰拍最出效果);拍4 收裙定住",
+      "reason": "亮场承接已收踝的准备位，两人同时向外转一圈。第二次扫弧只收踝落跟，把开场追旋变成共同落点。"
+     },
+     "range": [
+      3.575,
+      7.775
+     ],
+     "adaptations": [
+      {
+       "field": "duration_mapping",
+       "from": "4拍 / 源片13.8–18.3（4.5s）",
+       "to": "4.20s（3.575–7.775s，单圈完整落定含落跟保持）",
+       "reason": "只取单圈完整旋转至落定并保持到J03的4.2s切点；取消复旋的脚部收束另设原创。"
+      }
+     ]
+    },
+    {
+     "id": "M70",
+     "chain": null,
+     "origin": "original",
+     "description": "Close on both pairs of shoes: Misaka's heels lift first, then Kuroko's, both gathering feet under and rising as if to repeat the spin while skirts begin to lift from hems; they suspend the rise for half a beat—elbows open slightly instead of turning, heads staying front, breath caught on the up—then lower back through the heels instead of spinning; hips drop gently into a soft knee bend, both hands slide down skirt sides to rest, shoulders soften and gazes level; they ease out of the bend with feet close and evenly planted, hands resting along skirt sides without gripping, chins coming level; hold the quiet front-facing stance, eyes front, chests lifted.",
+     "role": "link",
+     "source": null,
+     "range": [
+      7.775,
+      11.9
+     ],
+     "custom": {
+      "name": "Second foot gather, refused repeat, lowered finish",
+      "reason": "为动作库短链之后的时段单独编写的原创衔接/延续，不冒充库动作。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "SEG25",
+   "seconds": 11.64,
+   "section_role": "回礼",
+   "entry": "reset",
+   "reset_reason": "沿手落裙侧完成回礼，从两人手落向裙侧，视线回正起舞。",
+   "motions": [
+    {
+     "id": "M36",
+     "chain": null,
+     "origin": "original",
+     "description": "Bright couture portrait bow duet: from hands resting along the skirts and lowered eyes, both knees bend and torsos incline—Misaka on the beat, Kuroko half a beat late—hands trailing the skirt sides; rise, straighten and glide the hands out to low diagonals exactly together; lift eyes to each other after shoulders settle; draw a final small toe arc with one foot and close; lift palms to face each other with a palm-width of moonlight between, feet rooted and gazes held.",
+     "role": "main",
+     "source": null,
+     "range": [
+      0,
+      11.64
+     ],
+     "custom": {
+      "name": "Bow, rise and palm-gap farewell",
+      "reason": "回礼鞠躬、起身与隔掌对视是原创收束舞句，不冒充K137婚纱微动作链。"
+     }
+    }
+   ]
+  }
+ ]
+}

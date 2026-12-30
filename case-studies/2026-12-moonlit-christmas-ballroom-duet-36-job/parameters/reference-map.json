@@ -1,0 +1,478 @@
+{
+  "references": [
+    {
+      "id": "MISAKA_ROSE",
+      "asset_id": "IMG_ROSE",
+      "file": "assets/images/月光圣诞玫瑰礼服人像.png",
+      "role": "identity_costume",
+      "scopes": [
+        "SEG01-J01",
+        "SEG01-J02",
+        "SEG02-J01",
+        "SEG02-J02",
+        "SEG03",
+        "SEG06-J01",
+        "SEG06-J02",
+        "SEG07-J01",
+        "SEG07-J02",
+        "SEG08-J01",
+        "SEG08-J02",
+        "SEG10",
+        "SEG11",
+        "SEG12",
+        "SEG15-J01",
+        "SEG15-J02",
+        "SEG16",
+        "SEG17",
+        "SEG19",
+        "SEG20-J01",
+        "SEG20-J02",
+        "SEG21-J01",
+        "SEG21-J02",
+        "SEG22",
+        "SEG23-J01",
+        "SEG24-J01",
+        "SEG24-J02",
+        "SEG24-J03",
+        "SEG25"
+      ],
+      "notes": "美琴 screen-left 身份/服装权威：短棕波波头、金橙玫瑰束腰层叠礼服与金鞋全身照。"
+    },
+    {
+      "id": "KUROKO_BUNNY_A",
+      "asset_id": "IMG_BUNNY_A",
+      "file": "assets/images/月夜圣诞兔女郎肖像.png",
+      "role": "identity_costume",
+      "scopes": [
+        "SEG01-J01",
+        "SEG01-J02",
+        "SEG02-J01",
+        "SEG02-J02",
+        "SEG04",
+        "SEG05",
+        "SEG06-J02",
+        "SEG07-J01",
+        "SEG07-J02",
+        "SEG08-J01",
+        "SEG08-J02",
+        "SEG09",
+        "SEG10",
+        "SEG13",
+        "SEG14",
+        "SEG15-J02",
+        "SEG16",
+        "SEG18",
+        "SEG19",
+        "SEG21-J01",
+        "SEG21-J02",
+        "SEG22",
+        "SEG23-J02",
+        "SEG24-J01",
+        "SEG24-J02",
+        "SEG24-J03",
+        "SEG25"
+      ],
+      "notes": "黑子 screen-right 身份/服装权威：双马尾、红白金格兔耳蓬裙侧身全身照。"
+    }
+  ],
+  "assets": [
+    {
+      "label": "<Picture 1>",
+      "asset_id": "IMG_ROSE",
+      "source": "assets/images/月光圣诞玫瑰礼服人像.png",
+      "role": "identity_costume",
+      "authority_dimensions": [
+        "identity",
+        "face",
+        "hair",
+        "costume",
+        "footwear"
+      ],
+      "controls": [
+        "identity",
+        "face",
+        "hair",
+        "costume",
+        "footwear"
+      ],
+      "preserve": [
+        "same face",
+        "short brown bob",
+        "gold-orange rose layered gown",
+        "gold shoes"
+      ],
+      "forbid": [
+        "pose lock",
+        "framing lock",
+        "second dancer"
+      ],
+      "scope": "SEG01-J01, SEG01-J02, SEG02-J01, SEG02-J02, SEG03, SEG06-J01, SEG06-J02, SEG07-J01, SEG07-J02, SEG08-J01, SEG08-J02, SEG10, SEG11, SEG12, SEG15-J01, SEG15-J02, SEG16, SEG17, SEG19, SEG20-J01, SEG20-J02, SEG21-J01, SEG21-J02, SEG22, SEG23-J01, SEG24-J01, SEG24-J02, SEG24-J03, SEG25",
+      "effective_scope": [
+        "SEG01-J01",
+        "SEG01-J02",
+        "SEG02-J01",
+        "SEG02-J02",
+        "SEG03",
+        "SEG06-J01",
+        "SEG06-J02",
+        "SEG07-J01",
+        "SEG07-J02",
+        "SEG08-J01",
+        "SEG08-J02",
+        "SEG10",
+        "SEG11",
+        "SEG12",
+        "SEG15-J01",
+        "SEG15-J02",
+        "SEG16",
+        "SEG17",
+        "SEG19",
+        "SEG20-J01",
+        "SEG20-J02",
+        "SEG21-J01",
+        "SEG21-J02",
+        "SEG22",
+        "SEG23-J01",
+        "SEG24-J01",
+        "SEG24-J02",
+        "SEG24-J03",
+        "SEG25"
+      ]
+    },
+    {
+      "label": "<Picture 2>",
+      "asset_id": "IMG_BUNNY_A",
+      "source": "assets/images/月夜圣诞兔女郎肖像.png",
+      "role": "identity_costume",
+      "authority_dimensions": [
+        "identity",
+        "face",
+        "hair",
+        "costume",
+        "footwear"
+      ],
+      "controls": [
+        "identity",
+        "face",
+        "hair",
+        "costume",
+        "footwear"
+      ],
+      "preserve": [
+        "same face",
+        "twin-tails",
+        "red-white-gold checked bunny dress with bunny ears",
+        "matching footwear"
+      ],
+      "forbid": [
+        "pose lock",
+        "framing lock",
+        "first dancer"
+      ],
+      "scope": "SEG01-J01, SEG01-J02, SEG02-J01, SEG02-J02, SEG04, SEG05, SEG06-J02, SEG07-J01, SEG07-J02, SEG08-J01, SEG08-J02, SEG09, SEG10, SEG13, SEG14, SEG15-J02, SEG16, SEG18, SEG19, SEG21-J01, SEG21-J02, SEG22, SEG23-J02, SEG24-J01, SEG24-J02, SEG24-J03, SEG25",
+      "effective_scope": [
+        "SEG01-J01",
+        "SEG01-J02",
+        "SEG02-J01",
+        "SEG02-J02",
+        "SEG04",
+        "SEG05",
+        "SEG06-J02",
+        "SEG07-J01",
+        "SEG07-J02",
+        "SEG08-J01",
+        "SEG08-J02",
+        "SEG09",
+        "SEG10",
+        "SEG13",
+        "SEG14",
+        "SEG15-J02",
+        "SEG16",
+        "SEG18",
+        "SEG19",
+        "SEG21-J01",
+        "SEG21-J02",
+        "SEG22",
+        "SEG23-J02",
+        "SEG24-J01",
+        "SEG24-J02",
+        "SEG24-J03",
+        "SEG25"
+      ]
+    }
+  ],
+  "per_segment": {
+    "SEG01-J01": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG01-J02": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG02-J01": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG02-J02": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG03": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>"
+      ],
+      "remove": []
+    },
+    "SEG04": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG05": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG06-J01": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>"
+      ],
+      "remove": []
+    },
+    "SEG06-J02": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG07-J01": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG07-J02": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG08-J01": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG08-J02": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG09": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG10": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG11": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>"
+      ],
+      "remove": []
+    },
+    "SEG12": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>"
+      ],
+      "remove": []
+    },
+    "SEG13": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG14": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG15-J01": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>"
+      ],
+      "remove": []
+    },
+    "SEG15-J02": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG16": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG17": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>"
+      ],
+      "remove": []
+    },
+    "SEG18": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG19": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG20-J01": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>"
+      ],
+      "remove": []
+    },
+    "SEG20-J02": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>"
+      ],
+      "remove": []
+    },
+    "SEG21-J01": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG21-J02": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG22": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG23-J01": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>"
+      ],
+      "remove": []
+    },
+    "SEG23-J02": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG24-J01": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG24-J02": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG24-J03": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    },
+    "SEG25": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>",
+        "<Picture 2>"
+      ],
+      "remove": []
+    }
+  }
+}

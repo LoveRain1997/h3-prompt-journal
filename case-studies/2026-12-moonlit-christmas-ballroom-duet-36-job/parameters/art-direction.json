@@ -1,0 +1,295 @@
+{
+ "schema": "art-direction/v1",
+ "unit": "whole_music_work",
+ "director_intent": {
+  "schema": "director-intent/v1",
+  "creative_mode": "fusion",
+  "task_type": "full_music_mv",
+  "creative_goal": "美琴先画长弧，黑子用反拍回应。开场扫弧收踝后错半拍外旋，第一次副歌由黑子先转，终段两人同起同落，回礼后脚尖再轻画一次小弧。",
+  "style_brief": "全彩写实圣诞写真，左树灯、右烛墙、上方月窗、暖金地板反射。美琴短棕发侧玫瑰、金橙层叠礼服金鞋；黑子双马尾兔耳、红白金格裙红鞋。暗场仍为真人实拍。月窗处在演员身后，曝光锁定明亮窗格，树灯和烛焰仅照亮后景。镜头侧无正面补光，人物挡住光源，身体在逆光中压成深暗剪影，呈现无服装的裸素体写实人体轮廓。头发融入逆光剪影，只保留头饰和原有鞋型、鞋跟的可辨轮廓。剪影只沿真实头、颈、肩、躯干、手臂、腿和脚的自然线条走，内部保持自然深暗，无五官、材质纹理、描边或装饰性高光。保留鞋底接触阴影与地板反射，光线随动作遮挡自然变化，暗场全程保持同一曝光。美琴短发侧玫瑰，黑子双马尾兔耳。近身全身头顶含头饰留5%、脚底留3%；摇臂只在转背后展宽，正脸回到近景。大环绕以支撑脚为轴，双人同侧回位；明暗切点锁轴。 全彩段统一锁定与SEG08-J02一致的中性暖白高调曝光：窗光白平衡中性、肤色自然、红格裙与金裙颜色饱满，树灯和烛火只作背景层次，不做琥珀色滤镜或压暗。",
+  "creative_priorities": [
+   "邀舞从一个人先伸手到两人同时伸手。独舞以腕线和眼神隔镜对答，双人先错半拍后合拍。",
+   "近身全身头顶含头饰留5%、脚底留3%；摇臂只在转背后展宽，正脸回到近景。大环绕以支撑脚为轴，双人同侧回位；明暗切点锁轴。",
+   "按脚下触地、手臂制动、视线和织物遮挡切换景别。明暗只在独立 Job 之间零帧硬切，以同轴姿态和受力方向匹配。身份图不能保证姿态，交付前核对切点两侧相邻帧。"
+  ],
+  "reference_inputs": [
+   {
+    "reference_id": "REF01",
+    "authority_scope": [
+     "圣诞换装群像的材质特写与节日质感（只分析，不直传）"
+    ],
+    "applicable_targets": [
+     "SEG03",
+     "SEG05",
+     "SEG11",
+     "SEG12",
+     "SEG13",
+     "SEG17",
+     "SEG25"
+    ],
+    "adaptation_status": "adapted",
+    "adopted_reason": "取发饰到眼神移焦、花结形状匹配、侧脸回望及礼服全身揭示。",
+    "rejected_reason": "不继承源人物、服装、古风场景、水印。",
+    "source_type": "video",
+    "confidence": "medium"
+   },
+   {
+    "reference_id": "REF02",
+    "authority_scope": [
+     "夜景屋顶独舞的连续重心转移、单臂展开、转身与step-touch律动（只分析，不直传）"
+    ],
+    "adaptation_status": "rejected",
+    "rejected_reason": "动作采用动作链大全原文重编，参考片不承担步法、运镜或表演。",
+    "source_type": "video",
+    "confidence": "medium"
+   },
+   {
+    "reference_id": "REF03",
+    "authority_scope": [
+     "室内近景的俏皮抬眼、偏头与视线互动（只分析，不直传）"
+    ],
+    "adaptation_status": "rejected",
+    "rejected_reason": "动作采用动作链大全原文重编，参考片不承担步法、运镜或表演。",
+    "source_type": "video",
+    "confidence": "medium"
+   },
+   {
+    "reference_id": "REF04",
+    "authority_scope": [
+     "暖光舞蹈的轻快节奏、结尾举臂上扬与脚边星环机制（只分析，不直传）"
+    ],
+    "adaptation_status": "rejected",
+    "rejected_reason": "动作采用动作链大全原文重编，参考片不承担步法、运镜或表演。",
+    "source_type": "video",
+    "confidence": "medium"
+   },
+   {
+    "reference_id": "REF05",
+    "authority_scope": [
+     "只取明暗对位硬切"
+    ],
+    "applicable_targets": [
+     "SEG01-J02",
+     "SEG02-J02",
+     "SEG07-J02",
+     "SEG08-J02",
+     "SEG20-J02",
+     "SEG21-J02",
+     "SEG24-J02",
+     "SEG24-J03"
+    ],
+    "adaptation_status": "adapted",
+    "adopted_reason": "取轮廓和全彩在同一姿态切换的视觉关系，暖金大厅与头饰鞋型依本作。",
+    "rejected_reason": "不继承蓝白剪影、蓝色传送门、镜头切换和源人物。",
+    "source_type": "video",
+    "confidence": "medium"
+   },
+   {
+    "reference_id": "REF06",
+    "authority_scope": [
+     "换装序列的姿态匹配与亮相节奏（只分析，不直传）"
+    ],
+    "adaptation_status": "rejected",
+    "rejected_reason": "动作采用动作链大全原文重编，参考片不承担步法、运镜或表演。",
+    "source_type": "video",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "core_emotion": "邀舞从一个人先伸手到两人同时伸手。独舞以腕线和眼神隔镜对答，双人先错半拍后合拍。",
+ "remembered_image": "金裙和格裙先后旋开，再次旋转时红裙领先，最后两人同时落跟。月光从手掌之间透出。",
+ "development": "试探、独舞回答、间奏肖像、交换领舞、桥段屏息、共同回礼。",
+ "camera_language": {
+  "unifying_trait": "近身全身头顶含头饰留5%、脚底留3%；摇臂只在转背后展宽，正脸回到近景。大环绕以支撑脚为轴，双人同侧回位；明暗切点锁轴。",
+  "intentional_change": "开场鞋尖先于脸，首副歌沿折翼升降。间奏贴地循八字升到花饰，以金花接红结。第二副歌用高度和景深交换领舞，桥段让出窗格，终副歌由背面俯视降至掌间，再以同向甩镜隔镜接力。"
+ },
+ "boundary_intent": [
+  {
+   "from": "SEG01",
+   "to": "SEG02",
+   "audience_sees": "重心压在外脚，内脚轻点身后，双臂低圆，准备三步换重 → 外脚承重接三步换重 → 重心压在外脚，内脚轻点身后，双臂低圆，准备三步换重",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG02",
+   "to": "SEG03",
+   "audience_sees": "美琴右手掠过右脸，黑子目光停在她手上 → 沿手势切近 → 右手在脸侧下落",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG03",
+   "to": "SEG04",
+   "audience_sees": "右手掠过玫瑰，视线投向右方 → 视线反打 → 从画右向左回望",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG04",
+   "to": "SEG05",
+   "audience_sees": "右脚尖悬在地板反光上 → 脚尖落地接动作 → 右脚尖向下",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG05",
+   "to": "SEG06",
+   "audience_sees": "左手向画左扫出 → 沿手扫方向换人 → 右手沿画左接入",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG06",
+   "to": "SEG07",
+   "audience_sees": "内侧肘部折回胸前 → 肘部折叠接上 → 内侧肘部折回胸前",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG07",
+   "to": "SEG08",
+   "audience_sees": "外脚屈膝承重，内脚尖斜点向中线，双前臂低位交叉 → 低位压住再蹬地 → 外脚屈膝承重，内脚尖斜点向中线，双前臂低位交叉",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG08",
+   "to": "SEG09",
+   "audience_sees": "黑子右转甩出发梢，美琴停在左侧 → 发梢甩动接转身 → 顺着右转收回目光",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG09",
+   "to": "SEG10",
+   "audience_sees": "右跟悬起，准备落下 → 落跟声势扩大到双人 → 黑子落右跟，美琴从左脚启动",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG10",
+   "to": "SEG11",
+   "audience_sees": "两人背向镜头，美琴左鞋沿弧向前 → 沿鞋尖弧线进入特写 → 左鞋沿弧向前",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG11",
+   "to": "SEG12",
+   "audience_sees": "指尖将触玫瑰，视线仍垂下 → 玫瑰形状接特写 → 指尖将触玫瑰",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG12",
+   "to": "SEG13",
+   "audience_sees": "手指掠过肩头金色花结 → 花结同位置换人 → 指尖从红色蝴蝶结旁离开",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG13",
+   "to": "SEG14",
+   "audience_sees": "左腕翻开，右膝微屈 → 屈膝接弹步 → 左腕翻开，右膝微屈",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG14",
+   "to": "SEG15",
+   "audience_sees": "左掌伸向画左 → 左右掌隔镜相接 → 右手从画左伸向中线",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG15",
+   "to": "SEG16",
+   "audience_sees": "黑子先提右跟，美琴仍在左脚 → 提跟发起斜线 → 黑子右跟起，美琴左脚承重",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG16",
+   "to": "SEG17",
+   "audience_sees": "美琴抬右手至眼侧，黑子停右侧 → 在抬眼前切入肖像 → 右手在眼侧，视线微垂",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG17",
+   "to": "SEG18",
+   "audience_sees": "右肩向后旋转，金色裙摆向右扫过 → 以裙摆同向运动换人 → 右肩沿同一方向转入",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG18",
+   "to": "SEG19",
+   "audience_sees": "左腕上翻至肩下 → 腕线接合流 → 黑子左腕上翻，美琴右臂缓慢伸开",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG19",
+   "to": "SEG20",
+   "audience_sees": "双掌收在胸前，手指逐渐合拢 → 沿合拢的手切到独舞 → 双手在胸前合拢",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG20",
+   "to": "SEG21",
+   "audience_sees": "右手向画右悬停 → 从单人留白切到双人回应 → 左侧美琴向右伸手，黑子从右侧抬左掌",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG21",
+   "to": "SEG22",
+   "audience_sees": "两人背向镜头，裙摆向外飘起 → 接背身展开大厅 → 背向镜头，裙摆向外飘起",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG22",
+   "to": "SEG23",
+   "audience_sees": "美琴向右转头，黑子手臂落下 → 接回头动势 → 向右回头",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG23",
+   "to": "SEG24",
+   "audience_sees": "左掌朝画左停在胸高 → 沿左掌接收踝 → 黑子左掌朝左，美琴右手从左抬起",
+   "continuity_kind": "full_body"
+  },
+  {
+   "from": "SEG24",
+   "to": "SEG25",
+   "audience_sees": "两人手落向裙侧，视线回正 → 沿手落裙侧完成回礼 → 两人手落向裙侧，视线回正",
+   "continuity_kind": "full_body"
+  }
+ ],
+ "visual_motif": "掌间月光、腕线和裙摆圆弧",
+ "music_dramaturgy": "主歌留眼神，间奏脚下织八字，二副歌交换主动权，尾声低谷剪影后爆发。",
+ "choreographic_arc": "错拍起旋，落跟切逆光。第一副歌压低后展翼，黑子反客为主。间奏用鞋尖八字带到玫瑰与红结，第二副歌以两人交换远近和高度传递动作。桥段留空等回应，尾声同转，最后一笔只画弧。",
+ "editing_grammar": "按脚下触地、手臂制动、视线和织物遮挡切换景别。明暗只在独立 Job 之间零帧硬切，以同轴姿态和受力方向匹配。身份图不能保证姿态，交付前核对切点两侧相邻帧。",
+ "high_points": [
+  {
+   "segment": "SEG01",
+   "reason": "5.800s F139 落跟屈膝时逆光硬切，按前镜交付帧的支撑踝、肘高和下沉方向对位。"
+  },
+  {
+   "segment": "SEG02",
+   "reason": "20.195s F485 腕线对位硬切，零帧硬切"
+  },
+  {
+   "segment": "SEG07",
+   "reason": "78.395s F1881 肘尖相位切黑，零帧硬切"
+  },
+  {
+   "segment": "SEG08",
+   "reason": "85.595s F2054 升腕顶点显影，零帧硬切"
+  },
+  {
+   "segment": "SEG20",
+   "reason": "228.395s F5481 掌心位置切黑，零帧硬切"
+  },
+  {
+   "segment": "SEG21",
+   "reason": "237.875s F5709 膝盖最低点显影，零帧硬切"
+  },
+  {
+   "segment": "SEG24",
+   "reason": "269.795s F6475 借伴奏谷底切黑，零帧硬切"
+  },
+  {
+   "segment": "SEG24",
+   "reason": "272.195s F6533 提踵顶点显影，0.30秒后共同落跟，原轴同步旋转"
+  }
+ ],
+ "previsualization": {
+  "policy": "none",
+  "reason": "七镜逆光需按新舞句及相邻交付帧制作原生首帧，当前未绑定。四次全彩回归保留软姿态参考，待以实际剪辑点复核。",
+  "keyframe_shots": []
+ }
+}

@@ -1,0 +1,2372 @@
+{
+  "schema": "build-config/v1",
+  "name": "20261227_dance_moonlit_court_v02",
+  "mode": "dance",
+  "workflows": [
+    {
+      "file": "court_max_2.api.json",
+      "expect_output": "92"
+    },
+    {
+      "file": "court_max_2_beat.api.json",
+      "expect_output": "92"
+    },
+    {
+      "file": "court_fl2va_beat_mux.api.json",
+      "expect_output": "92"
+    },
+    {
+      "file": "court_max_3_beat.api.json",
+      "expect_output": "92"
+    },
+    {
+      "file": "court_max_3.api.json",
+      "expect_output": "92"
+    },
+    {
+      "file": "court_max_1_beat.api.json",
+      "expect_output": "92"
+    },
+    {
+      "file": "court_max_2_beat_ceil.api.json",
+      "expect_output": "92"
+    }
+  ],
+  "scenes": {
+    "from": "segment_plan",
+    "file": "task/segment-plan.json",
+    "prompt_file": "prompts/seg{nn}.md",
+    "overrides": {
+      "SEG01-J01": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg01_00m00p00s-00m12p32s_mix-seg01-j01.wav",
+        "audio_driver_file": "task/audio_cuts/seg01_00m00p00s-00m12p32s_instrumental-seg01-j01-driver.wav"
+      },
+      "SEG01-J02": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_driver_file": "task/audio_cuts/seg01_00m00p00s-00m12p32s_instrumental-seg01-j02-driver.wav",
+        "audio_file": "task/audio_cuts/seg01_00m00p00s-00m12p32s_mix-seg01-j02.wav",
+        "shot_id": "SEG01-SH03"
+      },
+      "SEG02-J01": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_driver_file": "task/audio_cuts/seg02_00m12p32s-00m23p72s_instrumental-seg02-j01-driver.wav",
+        "audio_file": "task/audio_cuts/seg02_00m12p32s-00m23p72s_mix-seg02-j01.wav"
+      },
+      "SEG02-J02": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg02_00m12p32s-00m23p72s_mix-seg02-j02.wav",
+        "audio_driver_file": "task/audio_cuts/seg02_00m12p32s-00m23p72s_instrumental-seg02-j02-driver.wav",
+        "shot_id": "SEG02-SH03"
+      },
+      "SEG03": {
+        "video_workflow": "court_max_1_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg03_00m23p72s-00m34p06s_mix.wav",
+        "audio_driver_file": "task/audio_cuts/seg03_00m23p72s-00m34p06s_instrumental.wav"
+      },
+      "SEG04": {
+        "video_workflow": "court_max_1_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg04_00m34p06s-00m45p32s_mix.wav",
+        "audio_driver_file": "task/audio_cuts/seg04_00m34p06s-00m45p32s_instrumental.wav"
+      },
+      "SEG05": {
+        "video_workflow": "court_max_1_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg05_00m45p32s-00m55p82s_mix.wav",
+        "audio_driver_file": "task/audio_cuts/seg05_00m45p32s-00m55p82s_instrumental.wav"
+      },
+      "SEG06-J01": {
+        "video_workflow": "court_max_1_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg06_00m55p82s-01m08p86s_mix-seg06-j01.wav",
+        "audio_driver_file": "task/audio_cuts/seg06_00m55p82s-01m08p86s_instrumental-seg06-j01-driver.wav"
+      },
+      "SEG06-J02": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg06_00m55p82s-01m08p86s_mix-seg06-j02.wav",
+        "audio_driver_file": "task/audio_cuts/seg06_00m55p82s-01m08p86s_instrumental-seg06-j02-driver.wav",
+        "shot_id": "SEG06-SH03"
+      },
+      "SEG07-J01": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg07_01m08p86s-01m22p87s_mix-seg07-j01.wav",
+        "audio_driver_file": "task/audio_cuts/seg07_01m08p86s-01m22p87s_instrumental-seg07-j01-driver.wav"
+      },
+      "SEG07-J02": {
+        "video_workflow": "court_max_2_beat_ceil.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_driver_file": "task/audio_cuts/seg07_01m08p86s-01m22p87s_instrumental-seg07-j02-driver.wav",
+        "audio_file": "task/audio_cuts/seg07_01m08p86s-01m22p87s_mix-seg07-j02.wav",
+        "shot_id": "SEG07-SH03"
+      },
+      "SEG08-J01": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_driver_file": "task/audio_cuts/seg08_01m22p87s-01m33p47s_instrumental-seg08-j01-driver.wav",
+        "audio_file": "task/audio_cuts/seg08_01m22p87s-01m33p47s_mix-seg08-j01.wav",
+        "shot_id": "SEG08-SH01"
+      },
+      "SEG08-J02": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg08_01m22p87s-01m33p47s_mix-seg08-j02.wav",
+        "audio_driver_file": "task/audio_cuts/seg08_01m22p87s-01m33p47s_instrumental-seg08-j02-driver.wav"
+      },
+      "SEG09": {
+        "video_workflow": "court_max_1_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg09_01m33p47s-01m44p19s_mix.wav",
+        "audio_driver_file": "task/audio_cuts/seg09_01m33p47s-01m44p19s_instrumental.wav"
+      },
+      "SEG10": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg10_01m44p19s-01m57p97s_mix.wav",
+        "audio_driver_file": "task/audio_cuts/seg10_01m44p19s-01m57p97s_instrumental.wav"
+      },
+      "SEG11": {
+        "video_workflow": "court_max_1_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg11_01m57p97s-02m11p73s_mix.wav",
+        "audio_driver_file": "task/audio_cuts/seg11_01m57p97s-02m11p73s_instrumental.wav"
+      },
+      "SEG13": {
+        "video_workflow": "court_max_1_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg13_02m23p27s-02m35p85s_mix.wav",
+        "audio_driver_file": "task/audio_cuts/seg13_02m23p27s-02m35p85s_instrumental.wav"
+      },
+      "SEG14": {
+        "video_workflow": "court_max_1_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg14_02m35p85s-02m47p27s_mix.wav",
+        "audio_driver_file": "task/audio_cuts/seg14_02m35p85s-02m47p27s_instrumental.wav"
+      },
+      "SEG15-J01": {
+        "video_workflow": "court_max_1_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg15_02m47p27s-02m59p13s_mix-seg15-j01.wav",
+        "audio_driver_file": "task/audio_cuts/seg15_02m47p27s-02m59p13s_instrumental-seg15-j01-driver.wav",
+        "shot_id": "SEG15-SH01"
+      },
+      "SEG15-J02": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg15_02m47p27s-02m59p13s_mix-seg15-j02.wav",
+        "audio_driver_file": "task/audio_cuts/seg15_02m47p27s-02m59p13s_instrumental-seg15-j02-driver.wav"
+      },
+      "SEG16": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg16_02m59p13s-03m09p33s_mix.wav",
+        "audio_driver_file": "task/audio_cuts/seg16_02m59p13s-03m09p33s_instrumental.wav"
+      },
+      "SEG18": {
+        "video_workflow": "court_max_1_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg18_03m19p07s-03m29p73s_mix.wav",
+        "audio_driver_file": "task/audio_cuts/seg18_03m19p07s-03m29p73s_instrumental.wav"
+      },
+      "SEG19": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg19_03m29p73s-03m41p25s_mix.wav",
+        "audio_driver_file": "task/audio_cuts/seg19_03m29p73s-03m41p25s_instrumental.wav"
+      },
+      "SEG20-J01": {
+        "video_workflow": "court_max_1_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg20_03m41p25s-03m54p06s_mix-seg20-j01.wav",
+        "audio_driver_file": "task/audio_cuts/seg20_03m41p25s-03m54p06s_instrumental-seg20-j01-driver.wav"
+      },
+      "SEG20-J02": {
+        "video_workflow": "court_max_1_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            }
+          ]
+        },
+        "audio_driver_file": "task/audio_cuts/seg20_03m41p25s-03m54p06s_instrumental-seg20-j02-driver.wav",
+        "audio_file": "task/audio_cuts/seg20_03m41p25s-03m54p06s_mix-seg20-j02.wav",
+        "shot_id": "SEG20-SH03"
+      },
+      "SEG21-J01": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_driver_file": "task/audio_cuts/seg21_03m54p06s-04m06p96s_instrumental-seg21-j01-driver.wav",
+        "audio_file": "task/audio_cuts/seg21_03m54p06s-04m06p96s_mix-seg21-j01.wav",
+        "shot_id": "SEG21-SH01"
+      },
+      "SEG21-J02": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg21_03m54p06s-04m06p96s_mix-seg21-j02.wav",
+        "audio_driver_file": "task/audio_cuts/seg21_03m54p06s-04m06p96s_instrumental-seg21-j02-driver.wav"
+      },
+      "SEG22": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg22_04m06p96s-04m19p52s_mix.wav",
+        "audio_driver_file": "task/audio_cuts/seg22_04m06p96s-04m19p52s_instrumental.wav"
+      },
+      "SEG23-J01": {
+        "video_workflow": "court_max_1_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg23_04m19p52s-04m28p62s_mix-seg23-j01.wav",
+        "audio_driver_file": "task/audio_cuts/seg23_04m19p52s-04m28p62s_instrumental-seg23-j01-driver.wav",
+        "shot_id": "SEG23-SH01"
+      },
+      "SEG23-J02": {
+        "video_workflow": "court_max_1_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg23_04m19p52s-04m28p62s_mix-seg23-j02.wav",
+        "audio_driver_file": "task/audio_cuts/seg23_04m19p52s-04m28p62s_instrumental-seg23-j02-driver.wav",
+        "shot_id": "SEG23-SH02"
+      },
+      "SEG24-J01": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg24_04m28p62s-04m40p52s_mix-seg24-j01.wav",
+        "audio_driver_file": "task/audio_cuts/seg24_04m28p62s-04m40p52s_instrumental-seg24-j01-driver.wav",
+        "shot_id": "SEG24-SH01"
+      },
+      "SEG24-J02": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_driver_file": "task/audio_cuts/seg24_04m28p62s-04m40p52s_instrumental-seg24-j02-driver.wav",
+        "audio_file": "task/audio_cuts/seg24_04m28p62s-04m40p52s_mix-seg24-j02.wav",
+        "shot_id": "SEG24-SH02"
+      },
+      "SEG24-J03": {
+        "video_workflow": "court_max_2_beat.api.json",
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "audio_file": "task/audio_cuts/seg24_04m28p62s-04m40p52s_mix-seg24-j03.wav",
+        "audio_driver_file": "task/audio_cuts/seg24_04m28p62s-04m40p52s_instrumental-seg24-j03-driver.wav"
+      },
+      "SEG12": {
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            }
+          ]
+        },
+        "video_workflow": "court_max_1_beat.api.json",
+        "audio_file": "task/audio_cuts/seg12_02m11p73s-02m23p27s_mix.wav",
+        "audio_driver_file": "task/audio_cuts/seg12_02m11p73s-02m23p27s_instrumental.wav"
+      },
+      "SEG17": {
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            }
+          ]
+        },
+        "video_workflow": "court_max_1_beat.api.json",
+        "audio_file": "task/audio_cuts/seg17_03m09p33s-03m19p07s_mix.wav",
+        "audio_driver_file": "task/audio_cuts/seg17_03m09p33s-03m19p07s_instrumental.wav"
+      },
+      "SEG25": {
+        "video_map": {
+          "prompt": {
+            "node": "138",
+            "field": "value"
+          },
+          "image_input": {
+            "node": "137",
+            "field": "image"
+          },
+          "audio_input": {
+            "node": "155",
+            "field": "audio"
+          },
+          "video_output": {
+            "node": "92"
+          },
+          "seed": {
+            "node": "129",
+            "field": "noise_seed"
+          },
+          "seconds": {
+            "node": "132",
+            "field": "value"
+          },
+          "aspect_ratio": {
+            "node": "115",
+            "field": "aspect_ratio"
+          },
+          "megapixels": {
+            "node": "115",
+            "field": "megapixels"
+          },
+          "audio_driver_input": {
+            "node": "204",
+            "field": "audio"
+          },
+          "image_input_slots": [
+            {
+              "node": "137",
+              "field": "image",
+              "match": "月光圣诞玫瑰礼服人像.png"
+            },
+            {
+              "node": "205",
+              "field": "image",
+              "match": "月夜圣诞兔女郎肖像.png"
+            }
+          ]
+        },
+        "video_workflow": "court_max_2_beat.api.json",
+        "audio_file": "task/audio_cuts/seg25_04m40p52s-04m52p16s_mix.wav",
+        "audio_driver_file": "task/audio_cuts/seg25_04m40p52s-04m52p16s_instrumental.wav"
+      }
+    }
+  },
+  "output": {
+    "aspect_ratio": "9:16 (Portrait Widescreen)",
+    "megapixels": 1.0,
+    "sources": {
+      "aspect_ratio": "package_default",
+      "megapixels": "user"
+    }
+  },
+  "engine": "comfyui",
+  "engine_selected_by": "explicit",
+  "engine_lock": {
+    "schema": "engine-lock/v2",
+    "policy_version": "engine-lock-policy/v2",
+    "engine": "comfyui",
+    "locked": true,
+    "selected_by": "explicit",
+    "selected_at": "2026-12-27T04:04:17+08:00",
+    "reason": "创建时显式指定 comfyui，不探测",
+    "capability_snapshot_sha256": "492bda46212a2ce3047b84210ceec5980059e410febedfa4d0b312047821ad4a",
+    "workflow_sha256": null,
+    "engine_version": "workflow-defined",
+    "status": "CONFIRMED",
+    "authority": "USER_EXPLICIT",
+    "protected": true,
+    "probe": {
+      "state": "NOT_RUN",
+      "checked_at": null,
+      "result": null,
+      "evidence": [],
+      "engine_version": "workflow-defined",
+      "capability_snapshot_sha256": "492bda46212a2ce3047b84210ceec5980059e410febedfa4d0b312047821ad4a"
+    },
+    "previous_engine": null,
+    "decision_reason": null,
+    "history": []
+  },
+  "engine_route": {
+    "schema": "engine-route/v1",
+    "engine": "comfyui",
+    "source": "explicit",
+    "reasons": [
+      "创建时显式指定 comfyui，不探测"
+    ],
+    "warnings": [],
+    "gates": {},
+    "tela_ready": null,
+    "ask_user": false
+  },
+  "video_workflow": "court_max_2.api.json",
+  "video_map": {
+    "prompt": {
+      "node": "138",
+      "field": "value"
+    },
+    "audio_input": {
+      "node": "155",
+      "field": "audio"
+    },
+    "video_output": {
+      "node": "92"
+    },
+    "seed": {
+      "node": "129",
+      "field": "noise_seed"
+    },
+    "seconds": {
+      "node": "132",
+      "field": "value"
+    },
+    "aspect_ratio": {
+      "node": "115",
+      "field": "aspect_ratio"
+    },
+    "megapixels": {
+      "node": "115",
+      "field": "megapixels"
+    },
+    "image_input": {
+      "node": "137",
+      "field": "image"
+    },
+    "audio_driver_input": {
+      "node": "204",
+      "field": "audio"
+    }
+  },
+  "postprocess": {
+    "trim_to_target": true,
+    "segments": {
+      "SEG01-J01": {
+        "target_seconds": 5.8,
+        "generation_frames": 141,
+        "generation_fps": 24,
+        "generation_seconds": 5.875,
+        "trim_to_target": true,
+        "trim_frames": 139,
+        "delivered_seconds": 5.791667,
+        "grid_headroom_seconds": 0.075
+      },
+      "SEG01-J02": {
+        "target_seconds": 6.52,
+        "generation_frames": 158,
+        "generation_fps": 24,
+        "generation_seconds": 6.583333,
+        "trim_to_target": true,
+        "trim_frames": 157,
+        "delivered_seconds": 6.541667,
+        "grid_headroom_seconds": 0.063333
+      },
+      "SEG02-J01": {
+        "target_seconds": 7.875,
+        "generation_frames": 192,
+        "generation_fps": 24,
+        "generation_seconds": 8.0,
+        "trim_to_target": true,
+        "trim_frames": 189,
+        "delivered_seconds": 7.875,
+        "grid_headroom_seconds": 0.125
+      },
+      "SEG02-J02": {
+        "target_seconds": 3.527,
+        "generation_frames": 90,
+        "generation_fps": 24,
+        "generation_seconds": 3.75,
+        "trim_to_target": true,
+        "trim_frames": 84,
+        "delivered_seconds": 3.5,
+        "grid_headroom_seconds": 0.223
+      },
+      "SEG03": {
+        "target_seconds": 10.34,
+        "generation_frames": 260,
+        "generation_fps": 24,
+        "generation_seconds": 10.833333,
+        "trim_to_target": true,
+        "trim_frames": 248,
+        "delivered_seconds": 10.333333,
+        "grid_headroom_seconds": 0.493333
+      },
+      "SEG04": {
+        "target_seconds": 11.261,
+        "generation_frames": 277,
+        "generation_fps": 24,
+        "generation_seconds": 11.541667,
+        "trim_to_target": true,
+        "trim_frames": 271,
+        "delivered_seconds": 11.291667,
+        "grid_headroom_seconds": 0.280667
+      },
+      "SEG05": {
+        "target_seconds": 10.501,
+        "generation_frames": 260,
+        "generation_fps": 24,
+        "generation_seconds": 10.833333,
+        "trim_to_target": true,
+        "trim_frames": 252,
+        "delivered_seconds": 10.5,
+        "grid_headroom_seconds": 0.332333
+      },
+      "SEG06-J01": {
+        "target_seconds": 8.771,
+        "generation_frames": 226,
+        "generation_fps": 24,
+        "generation_seconds": 9.416667,
+        "trim_to_target": true,
+        "trim_frames": 210,
+        "delivered_seconds": 8.75,
+        "grid_headroom_seconds": 0.645667
+      },
+      "SEG06-J02": {
+        "target_seconds": 4.27,
+        "generation_frames": 107,
+        "generation_fps": 24,
+        "generation_seconds": 4.458333,
+        "trim_to_target": true,
+        "trim_frames": 103,
+        "delivered_seconds": 4.291667,
+        "grid_headroom_seconds": 0.188333
+      },
+      "SEG07-J01": {
+        "target_seconds": 9.53,
+        "generation_frames": 243,
+        "generation_fps": 24,
+        "generation_seconds": 10.125,
+        "trim_to_target": true,
+        "trim_frames": 228,
+        "delivered_seconds": 9.5,
+        "grid_headroom_seconds": 0.595
+      },
+      "SEG07-J02": {
+        "target_seconds": 4.471,
+        "generation_frames": 124,
+        "generation_fps": 24,
+        "generation_seconds": 5.166667,
+        "trim_to_target": true,
+        "trim_frames": 108,
+        "delivered_seconds": 4.5,
+        "grid_headroom_seconds": 0.695667
+      },
+      "SEG08-J01": {
+        "target_seconds": 2.729,
+        "generation_frames": 73,
+        "generation_fps": 24,
+        "generation_seconds": 3.041667,
+        "trim_to_target": true,
+        "trim_frames": 65,
+        "delivered_seconds": 2.708333,
+        "grid_headroom_seconds": 0.312667
+      },
+      "SEG08-J02": {
+        "target_seconds": 7.871,
+        "generation_frames": 192,
+        "generation_fps": 24,
+        "generation_seconds": 8.0,
+        "trim_to_target": true,
+        "trim_frames": 189,
+        "delivered_seconds": 7.875,
+        "grid_headroom_seconds": 0.129
+      },
+      "SEG09": {
+        "target_seconds": 10.729,
+        "generation_frames": 260,
+        "generation_fps": 24,
+        "generation_seconds": 10.833333,
+        "trim_to_target": true,
+        "trim_frames": 258,
+        "delivered_seconds": 10.75,
+        "grid_headroom_seconds": 0.104333
+      },
+      "SEG10": {
+        "target_seconds": 13.773,
+        "generation_frames": 345,
+        "generation_fps": 24,
+        "generation_seconds": 14.375,
+        "trim_to_target": true,
+        "trim_frames": 330,
+        "delivered_seconds": 13.75,
+        "grid_headroom_seconds": 0.602
+      },
+      "SEG11": {
+        "target_seconds": 13.761,
+        "generation_frames": 345,
+        "generation_fps": 24,
+        "generation_seconds": 14.375,
+        "trim_to_target": true,
+        "trim_frames": 330,
+        "delivered_seconds": 13.75,
+        "grid_headroom_seconds": 0.614
+      },
+      "SEG12": {
+        "target_seconds": 11.541,
+        "generation_frames": 277,
+        "generation_fps": 24,
+        "generation_seconds": 11.541667,
+        "trim_to_target": false,
+        "trim_frames": 277,
+        "delivered_seconds": 11.541667,
+        "grid_headroom_seconds": 0.000667
+      },
+      "SEG13": {
+        "target_seconds": 12.581,
+        "generation_frames": 311,
+        "generation_fps": 24,
+        "generation_seconds": 12.958333,
+        "trim_to_target": true,
+        "trim_frames": 302,
+        "delivered_seconds": 12.583333,
+        "grid_headroom_seconds": 0.377333
+      },
+      "SEG14": {
+        "target_seconds": 11.42,
+        "generation_frames": 277,
+        "generation_fps": 24,
+        "generation_seconds": 11.541667,
+        "trim_to_target": true,
+        "trim_frames": 275,
+        "delivered_seconds": 11.458333,
+        "grid_headroom_seconds": 0.121667
+      },
+      "SEG15-J01": {
+        "target_seconds": 2.824,
+        "generation_frames": 73,
+        "generation_fps": 24,
+        "generation_seconds": 3.041667,
+        "trim_to_target": true,
+        "trim_frames": 67,
+        "delivered_seconds": 2.791667,
+        "grid_headroom_seconds": 0.217667
+      },
+      "SEG15-J02": {
+        "target_seconds": 9.037,
+        "generation_frames": 226,
+        "generation_fps": 24,
+        "generation_seconds": 9.416667,
+        "trim_to_target": true,
+        "trim_frames": 217,
+        "delivered_seconds": 9.041667,
+        "grid_headroom_seconds": 0.379667
+      },
+      "SEG16": {
+        "target_seconds": 10.201,
+        "generation_frames": 260,
+        "generation_fps": 24,
+        "generation_seconds": 10.833333,
+        "trim_to_target": true,
+        "trim_frames": 245,
+        "delivered_seconds": 10.208333,
+        "grid_headroom_seconds": 0.632333
+      },
+      "SEG17": {
+        "target_seconds": 9.741,
+        "generation_frames": 243,
+        "generation_fps": 24,
+        "generation_seconds": 10.125,
+        "trim_to_target": true,
+        "trim_frames": 234,
+        "delivered_seconds": 9.75,
+        "grid_headroom_seconds": 0.384
+      },
+      "SEG18": {
+        "target_seconds": 10.66,
+        "generation_frames": 260,
+        "generation_fps": 24,
+        "generation_seconds": 10.833333,
+        "trim_to_target": true,
+        "trim_frames": 256,
+        "delivered_seconds": 10.666667,
+        "grid_headroom_seconds": 0.173333
+      },
+      "SEG19": {
+        "target_seconds": 11.521,
+        "generation_frames": 277,
+        "generation_fps": 24,
+        "generation_seconds": 11.541667,
+        "trim_to_target": true,
+        "trim_frames": 276,
+        "delivered_seconds": 11.5,
+        "grid_headroom_seconds": 0.020667
+      },
+      "SEG20-J01": {
+        "target_seconds": 7.14,
+        "generation_frames": 175,
+        "generation_fps": 24,
+        "generation_seconds": 7.291667,
+        "trim_to_target": true,
+        "trim_frames": 171,
+        "delivered_seconds": 7.125,
+        "grid_headroom_seconds": 0.151667
+      },
+      "SEG20-J02": {
+        "target_seconds": 5.661,
+        "generation_frames": 141,
+        "generation_fps": 24,
+        "generation_seconds": 5.875,
+        "trim_to_target": true,
+        "trim_frames": 136,
+        "delivered_seconds": 5.666667,
+        "grid_headroom_seconds": 0.214
+      },
+      "SEG21-J01": {
+        "target_seconds": 3.75,
+        "generation_frames": 90,
+        "generation_fps": 24,
+        "generation_seconds": 3.75,
+        "trim_to_target": false,
+        "trim_frames": 90,
+        "delivered_seconds": 3.75,
+        "grid_headroom_seconds": 0.0
+      },
+      "SEG21-J02": {
+        "target_seconds": 9.151,
+        "generation_frames": 226,
+        "generation_fps": 24,
+        "generation_seconds": 9.416667,
+        "trim_to_target": true,
+        "trim_frames": 220,
+        "delivered_seconds": 9.166667,
+        "grid_headroom_seconds": 0.265667
+      },
+      "SEG22": {
+        "target_seconds": 12.561,
+        "generation_frames": 311,
+        "generation_fps": 24,
+        "generation_seconds": 12.958333,
+        "trim_to_target": true,
+        "trim_frames": 301,
+        "delivered_seconds": 12.541667,
+        "grid_headroom_seconds": 0.397333
+      },
+      "SEG23-J01": {
+        "target_seconds": 4.0,
+        "generation_frames": 107,
+        "generation_fps": 24,
+        "generation_seconds": 4.458333,
+        "trim_to_target": true,
+        "trim_frames": 96,
+        "delivered_seconds": 4.0,
+        "grid_headroom_seconds": 0.458333
+      },
+      "SEG23-J02": {
+        "target_seconds": 5.102,
+        "generation_frames": 124,
+        "generation_fps": 24,
+        "generation_seconds": 5.166667,
+        "trim_to_target": true,
+        "trim_frames": 123,
+        "delivered_seconds": 5.125,
+        "grid_headroom_seconds": 0.064667
+      },
+      "SEG24-J01": {
+        "target_seconds": 0.917,
+        "generation_frames": 39,
+        "generation_fps": 24,
+        "generation_seconds": 1.625,
+        "trim_to_target": true,
+        "trim_frames": 22,
+        "delivered_seconds": 0.916667,
+        "grid_headroom_seconds": 0.708
+      },
+      "SEG24-J02": {
+        "target_seconds": 2.658,
+        "generation_frames": 73,
+        "generation_fps": 24,
+        "generation_seconds": 3.041667,
+        "trim_to_target": true,
+        "trim_frames": 64,
+        "delivered_seconds": 2.666667,
+        "grid_headroom_seconds": 0.383667
+      },
+      "SEG24-J03": {
+        "target_seconds": 8.325,
+        "generation_frames": 209,
+        "generation_fps": 24,
+        "generation_seconds": 8.708333,
+        "trim_to_target": true,
+        "trim_frames": 199,
+        "delivered_seconds": 8.291667,
+        "grid_headroom_seconds": 0.383333
+      },
+      "SEG25": {
+        "target_seconds": 11.64,
+        "generation_frames": 294,
+        "generation_fps": 24,
+        "generation_seconds": 12.25,
+        "trim_to_target": true,
+        "trim_frames": 280,
+        "delivered_seconds": 11.666667,
+        "grid_headroom_seconds": 0.61
+      }
+    }
+  },
+  "execution_policy": {
+    "comfy_input_dir": "E:/comfycache/ComfyUI/ComfyUI/input"
+  }
+}

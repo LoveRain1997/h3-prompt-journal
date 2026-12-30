@@ -1,0 +1,1227 @@
+{
+  "schema_version": 1,
+  "mode": "dance",
+  "boundaries": [
+    {
+      "from": "SEG01",
+      "to": "SEG02",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "左边右掌与右边左掌相对，脚底压稳 → 接掌收肘 → 两内掌相对，脚底压稳"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG02",
+      "to": "SEG03",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "美琴右手掠过右脸，黑子目光停在她手上 → 沿手势切近 → 右手在脸侧下落"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG03",
+      "to": "SEG04",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "右手掠过玫瑰，视线投向右方 → 视线反打 → 从画右向左回望"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG04",
+      "to": "SEG05",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "右脚尖悬在地板反光上 → 脚尖落地接动作 → 右脚尖向下"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG05",
+      "to": "SEG06",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "左手向画左扫出 → 沿手扫方向换人 → 右手沿画左接入"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG06",
+      "to": "SEG07",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "内侧肘部折回胸前 → 肘部折叠接上 → 内侧肘部折回胸前"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG07",
+      "to": "SEG08",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "外臂伸向斜上，内臂低垂 → 同一姿态延续 → 外臂伸向斜上，内臂低垂"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG08",
+      "to": "SEG09",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "黑子右转甩出发梢，美琴停在左侧 → 发梢甩动接转身 → 顺着右转收回目光"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG09",
+      "to": "SEG10",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "右跟悬起，准备落下 → 落跟声势扩大到双人 → 黑子落右跟，美琴从左脚启动"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG10",
+      "to": "SEG11",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "两人背向镜头，美琴左鞋沿弧向前 → 沿鞋尖弧线进入特写 → 左鞋沿弧向前"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG11",
+      "to": "SEG12",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "指尖将触玫瑰，视线仍垂下 → 玫瑰形状接特写 → 指尖将触玫瑰"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG12",
+      "to": "SEG13",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "手指掠过肩头金色花结 → 花结同位置换人 → 指尖从红色蝴蝶结旁离开"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG13",
+      "to": "SEG14",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "左腕翻开，右膝微屈 → 屈膝接弹步 → 左腕翻开，右膝微屈"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG14",
+      "to": "SEG15",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "左掌伸向画左 → 左右掌隔镜相接 → 右手从画左伸向中线"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG15",
+      "to": "SEG16",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "黑子先提右跟，美琴仍在左脚 → 右跟领转 → 黑子右跟起，美琴左脚承重"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG16",
+      "to": "SEG17",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "美琴抬右手至眼侧，黑子停右侧 → 在抬眼前切入肖像 → 右手在眼侧，视线微垂"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG17",
+      "to": "SEG18",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "右肩向后旋转，金色裙摆向右扫过 → 以裙摆同向运动换人 → 右肩沿同一方向转入"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG18",
+      "to": "SEG19",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "左腕上翻至肩下 → 腕线接合流 → 黑子左腕上翻，美琴右臂缓慢伸开"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG19",
+      "to": "SEG20",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "双掌收在胸前，手指逐渐合拢 → 沿合拢的手切到独舞 → 双手在胸前合拢"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG20",
+      "to": "SEG21",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "右手向画右悬停 → 从单人留白切到双人回应 → 左侧美琴向右伸手，黑子从右侧抬左掌"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG21",
+      "to": "SEG22",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "两人背向镜头，裙摆向外飘起 → 接背身展开大厅 → 背向镜头，裙摆向外飘起"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG22",
+      "to": "SEG23",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "美琴向右转头，黑子手臂落下 → 接回头动势 → 向右回头"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG23",
+      "to": "SEG24",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "左掌朝画左停在胸高 → 左掌定位接回开场 → 黑子左掌朝左，美琴右手从左抬起"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG24",
+      "to": "SEG25",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "两人手落向裙侧，视线回正 → 沿手落裙侧完成回礼 → 两人手落向裙侧，视线回正"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位剪切，机位和起势由本镜建立。"
+      }
+    },
+    {
+      "from": "SEG01-J01",
+      "to": "SEG01-J02",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "continue",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "同一落跟相位切入月窗逆光 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG01-J02",
+      "to": "SEG02-J01",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "左边右掌与右边左掌相对，脚底压稳 → 接掌收肘 → 两内掌相对，脚底压稳 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG02-J01",
+      "to": "SEG02-J02",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "continue",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "腕线对位硬切，两内腕各斜指月窗，头向内倾；原高度恢复全彩，随视线滑向左侧双人中景 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG02-J02",
+      "to": "SEG03",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "美琴右手掠过右脸，黑子目光停在她手上 → 沿手势切近 → 右手在脸侧下落 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG05",
+      "to": "SEG06-J01",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "左手向画左扫出 → 沿手扫方向换人 → 右手沿画左接入 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG06-J01",
+      "to": "SEG06-J02",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "continue",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "双人近身全景，固定到共同落跟，保留细小反弹 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG06-J02",
+      "to": "SEG07-J01",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "内侧肘部折回胸前 → 肘部折叠接上 → 内侧肘部折回胸前 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG07-J01",
+      "to": "SEG07-J02",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "continue",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "肘尖相位切黑，各自外脚承重，双臂折在胸前；静止全身，两侧指尖留边 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG07-J02",
+      "to": "SEG08-J01",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "外臂伸向斜上，内臂低垂 → 同一姿态延续 → 外臂伸向斜上，内臂低垂 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG08-J01",
+      "to": "SEG08-J02",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "continue",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "胸高全身锁住两圈落点，黑子小跳落地后再向右收至膝上 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG08-J02",
+      "to": "SEG09",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "黑子右转甩出发梢，美琴停在左侧 → 发梢甩动接转身 → 顺着右转收回目光 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG14",
+      "to": "SEG15-J01",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "左掌伸向画左 → 左右掌隔镜相接 → 右手从画左伸向中线 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG15-J01",
+      "to": "SEG15-J02",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "continue",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "揭示接掌者，美琴右掌停在中线左侧，黑子左掌迎上；切近身双人，等速倒轨随前进，头顶留足兔耳 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG15-J02",
+      "to": "SEG16",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "黑子先提右跟，美琴仍在左脚 → 右跟领转 → 黑子右跟起，美琴左脚承重 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG19",
+      "to": "SEG20-J01",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "双掌收在胸前，手指逐渐合拢 → 沿合拢的手切到独舞 → 双手在胸前合拢 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG20-J01",
+      "to": "SEG20-J02",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "continue",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "掌心位置切黑，右掌朝上向右伸，身体侧向右；胸高锁定侧身全形，掌心与躯干分开 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG20-J02",
+      "to": "SEG21-J01",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "右手向画右悬停 → 从单人留白切到双人回应 → 左侧美琴向右伸手，黑子从右侧抬左掌 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG21-J01",
+      "to": "SEG21-J02",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "continue",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "膝盖最低点显影，双肘蓄在腰侧，双膝微屈；原位显影，随手臂上升摇臂抬高，转背后拉开 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG21-J02",
+      "to": "SEG22",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "两人背向镜头，裙摆向外飘起 → 接背身展开大厅 → 背向镜头，裙摆向外飘起 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG22",
+      "to": "SEG23-J01",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "美琴向右转头，黑子手臂落下 → 接回头动势 → 向右回头 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG23-J01",
+      "to": "SEG23-J02",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "continue",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "甩动最快时换人，从右侧接住横向腕线；同向甩入，停在眼神，再随退步回到近身全身 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG23-J02",
+      "to": "SEG24-J01",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_angle",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "左掌朝画左停在胸高 → 左掌定位接回开场 → 黑子左掌朝左，美琴右手从左抬起 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG24-J01",
+      "to": "SEG24-J02",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "continue",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "逆光接掌距与屈膝位，内脚同时扫弧 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG24-J02",
+      "to": "SEG24-J03",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "continue",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "在提踵顶点恢复全彩，0.30秒后落跟，同轴锁定同转同落 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    },
+    {
+      "from": "SEG24-J03",
+      "to": "SEG25",
+      "transition": {
+        "type": "hard_cut",
+        "decision": "use",
+        "camera_relation": "new_distance",
+        "continuity_reference": [
+          "none"
+        ],
+        "reason": "两人手落向裙侧，视线回正 → 沿手落裙侧完成回礼 → 两人手落向裙侧，视线回正 本任务只使用原始单人头像与文字舞句，不输入上一任务的画面或派生图。"
+      },
+      "addguide": {
+        "decision": "not_use",
+        "reason": "按动作相位硬切，机位和起势由本镜依据单人头像与文字舞句重新建立。"
+      }
+    }
+  ],
+  "reference_frames": [
+    {
+      "segment": "SEG01",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。掌间空隙定位"
+    },
+    {
+      "segment": "SEG02",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。接掌收肘"
+    },
+    {
+      "segment": "SEG03",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。沿手势切近"
+    },
+    {
+      "segment": "SEG04",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。视线反打"
+    },
+    {
+      "segment": "SEG05",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。脚尖落地接动作"
+    },
+    {
+      "segment": "SEG06",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。沿手扫方向换人"
+    },
+    {
+      "segment": "SEG07",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。肘部折叠接上"
+    },
+    {
+      "segment": "SEG08",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。同一姿态延续"
+    },
+    {
+      "segment": "SEG09",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。发梢甩动接转身"
+    },
+    {
+      "segment": "SEG10",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。落跟声势扩大到双人"
+    },
+    {
+      "segment": "SEG11",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。沿鞋尖弧线进入特写"
+    },
+    {
+      "segment": "SEG12",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。玫瑰形状接特写"
+    },
+    {
+      "segment": "SEG13",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。花结同位置换人"
+    },
+    {
+      "segment": "SEG14",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。屈膝接弹步"
+    },
+    {
+      "segment": "SEG15",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。左右掌隔镜相接"
+    },
+    {
+      "segment": "SEG16",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。右跟领转"
+    },
+    {
+      "segment": "SEG17",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。在抬眼前切入肖像"
+    },
+    {
+      "segment": "SEG18",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。以裙摆同向运动换人"
+    },
+    {
+      "segment": "SEG19",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。腕线接合流"
+    },
+    {
+      "segment": "SEG20",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。沿合拢的手切到独舞"
+    },
+    {
+      "segment": "SEG21",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。从单人留白切到双人回应"
+    },
+    {
+      "segment": "SEG22",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。接背身展开大厅"
+    },
+    {
+      "segment": "SEG23",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。接回头动势"
+    },
+    {
+      "segment": "SEG24",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。左掌定位接回开场"
+    },
+    {
+      "segment": "SEG25",
+      "purpose": "visual_consistency",
+      "source": "reference_map_image",
+      "decision": "use",
+      "reason": "按各镜身份与造型绑定。沿手落裙侧完成回礼"
+    }
+  ],
+  "visual_effects": [
+    {
+      "segment": "SEG01",
+      "effect": "transition_fx",
+      "decision": "use",
+      "reason": "掌间空隙定位、原姿态切成黑影"
+    },
+    {
+      "segment": "SEG02",
+      "effect": "transition_fx",
+      "decision": "use",
+      "reason": "接掌收肘、腕线对位硬切"
+    },
+    {
+      "segment": "SEG03",
+      "effect": "none",
+      "decision": "not_use",
+      "reason": "沿手势切近"
+    },
+    {
+      "segment": "SEG04",
+      "effect": "none",
+      "decision": "not_use",
+      "reason": "视线反打"
+    },
+    {
+      "segment": "SEG05",
+      "effect": "none",
+      "decision": "not_use",
+      "reason": "脚尖落地接动作"
+    },
+    {
+      "segment": "SEG06",
+      "effect": "transition_fx",
+      "decision": "use",
+      "reason": "沿手扫方向换人、手指指向的人入画"
+    },
+    {
+      "segment": "SEG07",
+      "effect": "transition_fx",
+      "decision": "use",
+      "reason": "肘部折叠接上、肘尖相位切黑"
+    },
+    {
+      "segment": "SEG08",
+      "effect": "transition_fx",
+      "decision": "use",
+      "reason": "同一姿态延续、升腕顶点显影"
+    },
+    {
+      "segment": "SEG09",
+      "effect": "none",
+      "decision": "not_use",
+      "reason": "发梢甩动接转身"
+    },
+    {
+      "segment": "SEG10",
+      "effect": "none",
+      "decision": "not_use",
+      "reason": "落跟声势扩大到双人"
+    },
+    {
+      "segment": "SEG11",
+      "effect": "none",
+      "decision": "not_use",
+      "reason": "沿鞋尖弧线进入特写"
+    },
+    {
+      "segment": "SEG12",
+      "effect": "none",
+      "decision": "not_use",
+      "reason": "玫瑰形状接特写"
+    },
+    {
+      "segment": "SEG13",
+      "effect": "none",
+      "decision": "not_use",
+      "reason": "花结同位置换人"
+    },
+    {
+      "segment": "SEG14",
+      "effect": "none",
+      "decision": "not_use",
+      "reason": "屈膝接弹步"
+    },
+    {
+      "segment": "SEG15",
+      "effect": "transition_fx",
+      "decision": "use",
+      "reason": "左右掌隔镜相接、揭示接掌者"
+    },
+    {
+      "segment": "SEG16",
+      "effect": "none",
+      "decision": "not_use",
+      "reason": "右跟领转"
+    },
+    {
+      "segment": "SEG17",
+      "effect": "none",
+      "decision": "not_use",
+      "reason": "在抬眼前切入肖像"
+    },
+    {
+      "segment": "SEG18",
+      "effect": "none",
+      "decision": "not_use",
+      "reason": "以裙摆同向运动换人"
+    },
+    {
+      "segment": "SEG19",
+      "effect": "none",
+      "decision": "not_use",
+      "reason": "腕线接合流"
+    },
+    {
+      "segment": "SEG20",
+      "effect": "transition_fx",
+      "decision": "use",
+      "reason": "沿合拢的手切到独舞、掌心位置切黑"
+    },
+    {
+      "segment": "SEG21",
+      "effect": "transition_fx",
+      "decision": "use",
+      "reason": "从单人留白切到双人回应、膝盖最低点显影"
+    },
+    {
+      "segment": "SEG22",
+      "effect": "none",
+      "decision": "not_use",
+      "reason": "接背身展开大厅"
+    },
+    {
+      "segment": "SEG23",
+      "effect": "transition_fx",
+      "decision": "use",
+      "reason": "接回头动势、甩动最快时换人"
+    },
+    {
+      "segment": "SEG24",
+      "effect": "transition_fx",
+      "decision": "use",
+      "reason": "左掌定位接回开场、借伴奏谷底切黑、提跟落地恢复全彩"
+    },
+    {
+      "segment": "SEG25",
+      "effect": "other",
+      "decision": "use",
+      "reason": "沿手落裙侧完成回礼"
+    }
+  ],
+  "lora": [
+    {
+      "decision": "use",
+      "reason": "舞蹈卡点滑块 1.5 用于舞蹈任务，SEG12、SEG17、SEG25保留原生肖像与回礼。"
+    }
+  ],
+  "workflow_capability": [
+    {
+      "feature": "other",
+      "available": true,
+      "evidence": {
+        "engine": "comfyui",
+        "workflow": "court_max_3.api.json",
+        "sha256": "de479576c194aa1ddede7a18ec9616dcea6a08db9726f894e8735267de6ee3ee",
+        "node_id": "204",
+        "class_type": "LoadAudio",
+        "active": true,
+        "reachable": true,
+        "consumer_path": [
+          "204",
+          "136",
+          "125",
+          "122",
+          "130",
+          "92"
+        ]
+      },
+      "note": "独立伴奏驱动，原始混音接封装"
+    },
+    {
+      "feature": "other",
+      "available": true,
+      "evidence": {
+        "engine": "comfyui",
+        "workflow": "court_max_4.api.json",
+        "sha256": "1bf09c13d754694dcc363db2dcaf512f97af85859e566bb712c8721cfefac756",
+        "node_id": "204",
+        "class_type": "LoadAudio",
+        "active": true,
+        "reachable": true,
+        "consumer_path": [
+          "204",
+          "136",
+          "125",
+          "122",
+          "130",
+          "92"
+        ]
+      },
+      "note": "独立伴奏驱动，原始混音接封装"
+    }
+  ],
+  "summary": {
+    "use": 86,
+    "not_use": 63,
+    "unsupported": 0,
+    "needs_user_confirmation": 0
+  }
+}
+

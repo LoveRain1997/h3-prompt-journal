@@ -1,0 +1,594 @@
+{
+  "schema_version": "music-analysis/v2",
+  "audio_source_id": "MASTER",
+  "analysis_scope": "full",
+  "analysis_status": "complete",
+  "summary": "100 BPM，四拍重心。两个副歌落在相似旋律，第二遍提前发动脚跟，身体带着镜头走。尾奏留给完整回礼。蒲公英、独行与陪伴。第一遍想有人应答，第二遍主动伸手，桥段发现温暖一直在身边。",
+  "full_analysis": {
+    "tempo": {
+      "bpm": 100,
+      "confidence": 0.93
+    },
+    "meter": "4/4",
+    "rhythmic_character": "0.6秒一拍，反拍提脚，落地让膝头继续呼吸。",
+    "section_readings": [
+      {
+        "id": "PART01",
+        "label": "序曲",
+        "interpretation": "月窗像舞池另一边的观众。先见脚下重量，再看邀舞的手。",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG01",
+            "local_start": 0,
+            "local_end": 12.32
+          },
+          {
+            "segment_id": "SEG02",
+            "local_start": 0.0,
+            "local_end": 6.961
+          }
+        ]
+      },
+      {
+        "id": "PART02",
+        "label": "Verse 1",
+        "interpretation": "腕从胸前解开到指尖，错拍展开如蒲公英，脚向光走。",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG02",
+            "local_start": 6.961,
+            "local_end": 11.402
+          },
+          {
+            "segment_id": "SEG03",
+            "local_start": 0.0,
+            "local_end": 10.34
+          },
+          {
+            "segment_id": "SEG04",
+            "local_start": 0.0,
+            "local_end": 6.841
+          }
+        ]
+      },
+      {
+        "id": "PART03",
+        "label": "Verse 2",
+        "interpretation": "斜线追逐风的方向，跨门槛才敢伸手。",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG04",
+            "local_start": 6.841,
+            "local_end": 11.261
+          },
+          {
+            "segment_id": "SEG05",
+            "local_start": 0.0,
+            "local_end": 10.501
+          },
+          {
+            "segment_id": "SEG06",
+            "local_start": 0.0,
+            "local_end": 8.76
+          }
+        ]
+      },
+      {
+        "id": "PART04",
+        "label": "Chorus I",
+        "interpretation": "第一次副歌只走半圈，伸向观众的手给摄影机留出回应的空位。",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG06",
+            "local_start": 8.76,
+            "local_end": 13.041
+          },
+          {
+            "segment_id": "SEG07",
+            "local_start": 0.0,
+            "local_end": 14.001
+          },
+          {
+            "segment_id": "SEG08",
+            "local_start": 0.0,
+            "local_end": 10.6
+          },
+          {
+            "segment_id": "SEG09",
+            "local_start": 0.0,
+            "local_end": 10.729
+          },
+          {
+            "segment_id": "SEG10",
+            "local_start": 0.0,
+            "local_end": 6.605
+          }
+        ]
+      },
+      {
+        "id": "PART05",
+        "label": "间奏",
+        "interpretation": "音头交给脚跟，独舞的轨迹织出八字，空间代替舞伴。",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG10",
+            "local_start": 6.605,
+            "local_end": 13.773
+          },
+          {
+            "segment_id": "SEG11",
+            "local_start": 0.0,
+            "local_end": 9.341
+          }
+        ]
+      },
+      {
+        "id": "PART06",
+        "label": "Verse 3",
+        "interpretation": "相同的种子手势换成逆行交叉步，从柔软变成有主见。",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG11",
+            "local_start": 9.341,
+            "local_end": 13.761
+          },
+          {
+            "segment_id": "SEG12",
+            "local_start": 0.0,
+            "local_end": 11.541
+          },
+          {
+            "segment_id": "SEG13",
+            "local_start": 0.0,
+            "local_end": 3.46
+          }
+        ]
+      },
+      {
+        "id": "PART07",
+        "label": "Verse 4",
+        "interpretation": "借失衡蹬地回弹，已能逆风行进。",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG13",
+            "local_start": 3.46,
+            "local_end": 12.581
+          },
+          {
+            "segment_id": "SEG14",
+            "local_start": 0.0,
+            "local_end": 11.42
+          },
+          {
+            "segment_id": "SEG15",
+            "local_start": 0.0,
+            "local_end": 2.819
+          }
+        ]
+      },
+      {
+        "id": "PART08",
+        "label": "Chorus II",
+        "interpretation": "第二遍换她牵着镜头，脚底重音上行到肩胛，逆向追拍打开整个圆。",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG15",
+            "local_start": 2.819,
+            "local_end": 11.861
+          },
+          {
+            "segment_id": "SEG16",
+            "local_start": 0.0,
+            "local_end": 10.201
+          },
+          {
+            "segment_id": "SEG17",
+            "local_start": 0.0,
+            "local_end": 9.741
+          },
+          {
+            "segment_id": "SEG18",
+            "local_start": 0.0,
+            "local_end": 10.66
+          },
+          {
+            "segment_id": "SEG19",
+            "local_start": 0.0,
+            "local_end": 11.521
+          },
+          {
+            "segment_id": "SEG20",
+            "local_start": 0.0,
+            "local_end": 2.14
+          }
+        ]
+      },
+      {
+        "id": "PART09",
+        "label": "Bridge",
+        "interpretation": "把舞圈收至脚尖那么小，目光避开后再抬起，先憋住欲飞的力量。",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG20",
+            "local_start": 2.14,
+            "local_end": 12.801
+          },
+          {
+            "segment_id": "SEG21",
+            "local_start": 0.0,
+            "local_end": 3.814
+          }
+        ]
+      },
+      {
+        "id": "PART10",
+        "label": "Final Chorus",
+        "interpretation": "回到最初的轴线，先走大圆再让手掌靠近月亮，最后一转把裙摆铺成月轮。",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG21",
+            "local_start": 3.814,
+            "local_end": 12.901
+          },
+          {
+            "segment_id": "SEG22",
+            "local_start": 0.0,
+            "local_end": 12.561
+          },
+          {
+            "segment_id": "SEG23",
+            "local_start": 0.0,
+            "local_end": 9.102
+          },
+          {
+            "segment_id": "SEG24",
+            "local_start": 0.0,
+            "local_end": 7.5
+          }
+        ]
+      },
+      {
+        "id": "PART11",
+        "label": "回礼",
+        "interpretation": "把邀舞的手收回裙边，向观众行完整回礼。",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG24",
+            "local_start": 7.5,
+            "local_end": 11.9
+          },
+          {
+            "segment_id": "SEG25",
+            "local_start": 0.0,
+            "local_end": 11.64
+          }
+        ]
+      }
+    ],
+    "phrase_readings": [
+      {
+        "id": "PSEG01",
+        "label": "窗上的月亮",
+        "interpretation": "She rolls up through the spine, brushes the left toe out and slips sideways through three gliding cross steps",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG01",
+            "local_start": 0,
+            "local_end": 12.32
+          }
+        ]
+      },
+      {
+        "id": "PSEG02",
+        "label": "种子醒来",
+        "interpretation": "A lifted heel initiates two buoyant side closes; her forearms uncurl at different speeds like drifting seeds",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG02",
+            "local_start": 0,
+            "local_end": 11.402
+          }
+        ]
+      },
+      {
+        "id": "PSEG03",
+        "label": "小小烟花",
+        "interpretation": "Her feet weave a grapevine across the floor; a second small kick pops the opposite hand open",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG03",
+            "local_start": 0,
+            "local_end": 10.34
+          }
+        ]
+      },
+      {
+        "id": "PSEG04",
+        "label": "过门槛",
+        "interpretation": "The front foot pushes her back through a skipping change of support and a low half turn",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG04",
+            "local_start": 0,
+            "local_end": 11.261
+          }
+        ]
+      },
+      {
+        "id": "PSEG05",
+        "label": "风往哪吹",
+        "interpretation": "She cuts a curving path on quick step hops, feet landing quietly under her hips",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG05",
+            "local_start": 0,
+            "local_end": 10.501
+          }
+        ]
+      },
+      {
+        "id": "PSEG06",
+        "label": "远路有回声",
+        "interpretation": "A push from the outside foot turns the reach into three circling polka steps with buoyant knee lifts",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG06",
+            "local_start": 0,
+            "local_end": 13.041
+          }
+        ]
+      },
+      {
+        "id": "PSEG07",
+        "label": "你会来吗",
+        "interpretation": "She springs out of the closed position into a traveling balance step, changing feet twice while her elbows swing free",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG07",
+            "local_start": 0,
+            "local_end": 14.001
+          }
+        ]
+      },
+      {
+        "id": "PSEG08",
+        "label": "第一次邀舞",
+        "interpretation": "Two lively chasses swing her around the inside of an imagined ring, skirt lagging behind",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG08",
+            "local_start": 0,
+            "local_end": 10.6
+          }
+        ]
+      },
+      {
+        "id": "PSEG09",
+        "label": "夜风变暖",
+        "interpretation": "She crosses behind and uncrosses into a low sweeping turn with one arm trailing",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG09",
+            "local_start": 0,
+            "local_end": 10.729
+          }
+        ]
+      },
+      {
+        "id": "PSEG10",
+        "label": "月光穿过门廊",
+        "interpretation": "A quick triple step carries her downstage and a grounded stamp starts a chain of alternating heel taps",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG10",
+            "local_start": 0,
+            "local_end": 13.773
+          }
+        ]
+      },
+      {
+        "id": "PSEG11",
+        "label": "花园里的轮舞",
+        "interpretation": "At the crossing she coils and releases a single fast turn, eyes spotting the lens",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG11",
+            "local_start": 0,
+            "local_end": 13.761
+          }
+        ]
+      },
+      {
+        "id": "PSEG12",
+        "label": "重走那条路",
+        "interpretation": "She repeats the first grapevine backwards, interrupting it with a sharp shoulder accent and a foot change",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG12",
+            "local_start": 0,
+            "local_end": 11.541
+          }
+        ]
+      },
+      {
+        "id": "PSEG13",
+        "label": "逆风",
+        "interpretation": "A left foot plant redirects her into a scooping side jump with the arms rounded below",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG13",
+            "local_start": 0,
+            "local_end": 12.581
+          }
+        ]
+      },
+      {
+        "id": "PSEG14",
+        "label": "不再迟疑",
+        "interpretation": "A skipping turn winds both arms close and releases them in opposition",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG14",
+            "local_start": 0,
+            "local_end": 11.42
+          }
+        ]
+      },
+      {
+        "id": "PSEG15",
+        "label": "反过来邀请你",
+        "interpretation": "She sweeps past the camera on two skipping chasses with a half pivot between them",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG15",
+            "local_start": 0,
+            "local_end": 11.861
+          }
+        ]
+      },
+      {
+        "id": "PSEG16",
+        "label": "不怕失步",
+        "interpretation": "A strong push through the right foot catches the fall and drives three bouncing side steps",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG16",
+            "local_start": 0,
+            "local_end": 10.201
+          }
+        ]
+      },
+      {
+        "id": "PSEG17",
+        "label": "翅膀",
+        "interpretation": "The last toe push unfolds the elbows like wings and sends her into a turning skip",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG17",
+            "local_start": 0,
+            "local_end": 9.741
+          }
+        ]
+      },
+      {
+        "id": "PSEG18",
+        "label": "相距一臂",
+        "interpretation": "She turns under her own arm with a quick cross unwind, taking two long steps toward us",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG18",
+            "local_start": 0,
+            "local_end": 10.66
+          }
+        ]
+      },
+      {
+        "id": "PSEG19",
+        "label": "全场转起来",
+        "interpretation": "She gathers her arms and spots the lens through one full traveling spin",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG19",
+            "local_start": 0,
+            "local_end": 11.521
+          }
+        ]
+      },
+      {
+        "id": "PSEG20",
+        "label": "桥段的秘密",
+        "interpretation": "Her left toe traces a small circle while one palm opens at her collarbone",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG20",
+            "local_start": 0,
+            "local_end": 12.801
+          }
+        ]
+      },
+      {
+        "id": "PSEG21",
+        "label": "愿望落地",
+        "interpretation": "Her back foot sends her forward on an accelerating pas de basque, arms alternating high and low",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG21",
+            "local_start": 0,
+            "local_end": 12.901
+          }
+        ]
+      },
+      {
+        "id": "PSEG22",
+        "label": "最后的回旋",
+        "interpretation": "Two fast side closes drive a large wheel across the floor as her arms spread",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG22",
+            "local_start": 0,
+            "local_end": 12.561
+          }
+        ]
+      },
+      {
+        "id": "PSEG23",
+        "label": "把月亮捧近",
+        "interpretation": "Her feet rise and lower in a gentle rocking pattern while her head inclines toward the empty hand",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG23",
+            "local_start": 0,
+            "local_end": 9.102
+          }
+        ]
+      },
+      {
+        "id": "PSEG24",
+        "label": "我的月光",
+        "interpretation": "One complete pivot blooms into an open armed balance beneath the moon, her free foot skimming the floor",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG24",
+            "local_start": 0,
+            "local_end": 11.9
+          }
+        ]
+      },
+      {
+        "id": "PSEG25",
+        "label": "回礼",
+        "interpretation": "With both hands at the skirt edges she bows to the now familiar viewer, head lifting just before the torso",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG25",
+            "local_start": 0,
+            "local_end": 11.64
+          }
+        ]
+      }
+    ],
+    "instrumentation": [
+      "Pitched accompaniment and steady pulse under English lead vocals"
+    ],
+    "vocal_character": "English sung lead, offscreen",
+    "dynamic_arc": [
+      "月窗像舞池另一边的观众。先见脚下重量，再看邀舞的手。",
+      "腕从胸前解开到指尖，错拍展开如蒲公英，脚向光走。",
+      "斜线追逐风的方向，跨门槛才敢伸手。",
+      "第一次副歌只走半圈，伸向观众的手给摄影机留出回应的空位。",
+      "音头交给脚跟，独舞的轨迹织出八字，空间代替舞伴。",
+      "相同的种子手势换成逆行交叉步，从柔软变成有主见。",
+      "借失衡蹬地回弹，已能逆风行进。",
+      "第二遍换她牵着镜头，脚底重音上行到肩胛，逆向追拍打开整个圆。",
+      "把舞圈收至脚尖那么小，目光避开后再抬起，先憋住欲飞的力量。",
+      "回到最初的轴线，先走大圆再让手掌靠近月亮，最后一转把裙摆铺成月轮。",
+      "把邀舞的手收回裙边，向观众行完整回礼。"
+    ],
+    "creative_consequences": [
+      "腕交叠后打开，先是种子，继而成邀舞，终成挥别。",
+      "以观众为看不见的舞伴。主歌在圈外隔物观察，副歌退接她的邀手，第二遍逆向绕行，桥段安静近观，尾奏沿开场轨迹退场。"
+    ],
+    "cuts_manifest_path": "task/cuts_manifest.json",
+    "cuts_manifest_sha256": "6eff21cd4f7eb5f0c7e89f949fa3604095e1f986e2021092efd60a369dbe238c"
+  }
+}
