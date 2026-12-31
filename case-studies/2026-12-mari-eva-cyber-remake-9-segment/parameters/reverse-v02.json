@@ -1,0 +1,317 @@
+{
+  "schema_version": "source-evidence/v1",
+  "source_id": "V02",
+  "archive": {
+    "file": "assets/videos/V02_source.mp4",
+    "duration_seconds": 17.485,
+    "fps": 30,
+    "width": 720,
+    "height": 1280,
+    "audio_present": true,
+    "audio_relevant": true,
+    "capability_status": "COMPLETE",
+    "scope": "完整 V02（黑棚单镜全身舞）逐拍取证；离线证据，不绑定为 <Video>",
+    "film_type": "A_long_take",
+    "notes": "主视频流 30fps、524 帧（17.467s），容器 17.485s；黑幕影棚、白色镜面反光地面、固定机位；右上角 bilibili 水印；BGM 实测约 125 BPM，一拍 0.48s，一小节 1.92s。"
+  },
+  "ambiguities": [
+    {
+      "visible_event": "2.6–2.85s 前屈甩发瞬间画面整体发白、长发糊成一片高光。",
+      "interpretation": "是头发高速甩动叠加快门/后期高光漂白造成的“闪切感”，还是真正的帧级白闪，无法确定。",
+      "retain": [
+        "2.6–2.85s 前屈后的高速甩发与运动模糊爆发"
+      ],
+      "replace": [
+        "在 EVA 赛博机库里表现为甩发瞬间被舞台追光打亮、发丝在高光里拉成丝，不写帧级白闪"
+      ],
+      "questions": []
+    }
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "source_start": 0.0,
+      "source_end": 2.0,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "黑幕影棚、白色反光地面，正面站定。",
+        "initiation": "0.00s 右腿抬起、单臂向上举，同时跳起。",
+        "expansion": "0.25–1.25s 双脚落地接连续弹跳，双臂在身体两侧与头顶交替摆动。",
+        "accent": "1.5s 抬膝同时双手向上举；1.75s 双手高举到头两侧。",
+        "recovery": "2.0s 双膝微屈、上身前倾，准备前屈。"
+      },
+      "formation_or_facing": "女主居中，正面对镜头，全身入画；双脚位于白色地面反光区。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "sheet1.jpg",
+        "sheet2.jpg"
+      ],
+      "notes": "0.00s 起跳与音乐开场同拍。"
+    },
+    {
+      "id": "E02",
+      "source_start": 2.0,
+      "source_end": 3.25,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "前屈前的双腿微屈。",
+        "initiation": "2.0–2.5s 上身前屈，双手扶在膝盖/大腿前，长发全部垂落遮住头脸。",
+        "expansion": "2.6–2.85s 用力向前甩头，长发横向甩成一片运动模糊，高光把发丝打亮（画面泛白）。",
+        "accent": "2.85s 猛地起身，头向后甩发，长发甩到肩后。",
+        "recovery": "3.0–3.25s 正面站定，双脚与肩同宽，双手自然落到身侧，发丝回落。"
+      },
+      "formation_or_facing": "女主居中正面，前屈时头顶朝镜头；起身后回到正面站定。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "flash_2.6.jpg",
+        "flash_2.75.jpg",
+        "flash_2.95.jpg"
+      ],
+      "notes": "全片最强动作峰值之一，落在音乐第 5–6 拍附近。"
+    },
+    {
+      "id": "E03",
+      "source_start": 3.25,
+      "source_end": 5.75,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "站定后重心移动到右腿。",
+        "initiation": "3.25–3.6s 向画面左侧迈一步、跨步侧移。",
+        "expansion": "3.6–4.8s 单臂举过头顶指天/打响指，胯部左右摆动，交替抬腿踢腿。",
+        "accent": "4.8–5.5s 反向侧步，重心回到中间，另一只手臂跟上举过头顶。",
+        "recovery": "5.5–5.75s 双手下落、双脚站稳，准备打开双臂。"
+      },
+      "formation_or_facing": "女主在画面中轴左右小范围侧步，正面朝镜头，全身入画。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "sheet1.jpg",
+        "sheet2.jpg"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "E04",
+      "source_start": 5.75,
+      "source_end": 9.0,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "双手下落至腰侧。",
+        "initiation": "5.75–6.1s 双臂向两侧平举打开。",
+        "expansion": "6.1–7.25s 双臂侧平展开左右摇摆，同时左右交替踢腿，胯部随之左右摆。",
+        "accent": "7.25–7.75s 双臂放下，重心居中。",
+        "recovery": "7.75–9.0s 一手抬起扶到头侧/拨头发，胯部左右摆动。"
+      },
+      "formation_or_facing": "女主居中正面，双臂展开时手到画面左右边缘；全身入画。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "sheet2.jpg",
+        "sheet3.jpg"
+      ],
+      "notes": "5.75s 与 11.50s 为 125 BPM 的第 12 / 24 拍附近，重拍点适合卡点切机位。"
+    },
+    {
+      "id": "E05",
+      "source_start": 9.0,
+      "source_end": 12.25,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "手扶头发摆胯的余势。",
+        "initiation": "9.25–9.75s 双手抬到头两侧，左右摇摆。",
+        "expansion": "10.0–11.0s 单手举过头顶，头与发向一侧甩动。",
+        "accent": "11.25–11.5s 双手落到腰侧叉腰。",
+        "recovery": "11.5–12.25s 叉腰左右摆胯。"
+      },
+      "formation_or_facing": "女主居中正面，全身入画。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "sheet3.jpg"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "E06",
+      "source_start": 12.25,
+      "source_end": 15.0,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "叉腰摆胯。",
+        "initiation": "12.5–13.0s 一只手向斜前方伸出。",
+        "expansion": "13.0–13.75s 摆臂配合踢腿。",
+        "accent": "14.0–14.4s 双臂向前伸出。",
+        "recovery": "14.4–15.0s 双臂向上抬起。"
+      },
+      "formation_or_facing": "女主居中正面，全身入画；步幅略大。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "sheet3.jpg",
+        "sheet4.jpg"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "E07",
+      "source_start": 15.0,
+      "source_end": 17.485,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "双臂上抬的余势。",
+        "initiation": "15.25–16.0s 甩发并把双臂向两侧张开。",
+        "expansion": "16.25s 背对镜头甩发。",
+        "accent": "16.5–16.75s 转身回到正面同时甩发。",
+        "recovery": "17.0–17.25s 高踢腿/跳跃，17.4s 硬切黑，17.485s 音轨结束。"
+      },
+      "formation_or_facing": "女主居中，先正面、再背对、再转回正面，最后高踢腿正对镜头。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip",
+        "audio"
+      ],
+      "evidence_frames": [
+        "sheet4.jpg"
+      ],
+      "notes": "17.4s 画面硬切黑；容器音轨到 17.485s。"
+    }
+  ],
+  "camera": [
+    {
+      "time": 0.0,
+      "shot_size": "正面全身中全景",
+      "height_distance": "机位固定在影棚正前方、约腰部到胸口高度，距人物约 4m，平视；人物从头顶到脚底完整入画，脚下留白与白色反光",
+      "movement": "全程固定机位，无推拉摇移、无切镜（仅 17.4s 硬切黑）",
+      "motivation": "纯黑背景与镜面地面构成极简舞台，让全身动作与发丝成为唯一视觉主体",
+      "evidence_frame": "sheet1.jpg",
+      "fact_state": "observed"
+    }
+  ],
+  "editing_effects": [
+    {
+      "in": 2.6,
+      "type": "other",
+      "duration": 0.25,
+      "overlay": "甩发瞬间运动模糊 + 高光漂白式闪切观感（更像高速甩发/追光过曝，不是帧级白闪）",
+      "return_to_live": "2.85s 起身时恢复正常曝光",
+      "onset": 2.6,
+      "fact_state": "uncertain"
+    },
+    {
+      "in": 17.4,
+      "type": "other",
+      "duration": 0.085,
+      "overlay": "硬切黑（末帧后画面全黑）",
+      "return_to_live": "不返回",
+      "onset": 17.4,
+      "fact_state": "observed"
+    },
+    {
+      "in": 0.0,
+      "type": "other",
+      "duration": 17.485,
+      "overlay": "右上角 bilibili 水印与账号名（源画面噪声，不继承）",
+      "return_to_live": "全程覆盖，重拍不复制",
+      "onset": 0.0,
+      "fact_state": "observed"
+    }
+  ],
+  "facts": [
+    {
+      "fact": "单镜长舞，无实拍切镜；17.4s 硬切黑，视频 17.467s / 容器 17.485s。",
+      "state": "observed",
+      "channels": [
+        "frame",
+        "metadata"
+      ],
+      "enters_prompt": true
+    },
+    {
+      "fact": "黑幕影棚 + 白色镜面反光地面 + 固定正面全身机位；右上角 bilibili 水印不继承。",
+      "state": "observed",
+      "channels": [
+        "frame"
+      ],
+      "enters_prompt": true
+    },
+    {
+      "fact": "源 BGM 约 125 BPM（一拍 0.48s）；源音频逐段预切作 <Audio 1> fully_copy。",
+      "state": "observed",
+      "channels": [
+        "audio"
+      ],
+      "enters_prompt": true
+    },
+    {
+      "fact": "重拍在 5.750s 与 11.500s 两个重拍点重切为三个机位段落，用卡点换机位替代不切镜；动作链完整保留。",
+      "state": "user_requested",
+      "channels": [
+        "frame"
+      ],
+      "enters_prompt": true
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "2.6–2.85s 高光漂白是否有后期叠层无法从源文件区分。",
+      "impact": "重拍只写甩发运动与追光高光观感，不承诺逐帧闪白。",
+      "decision_needed": false,
+      "resolution": "按“甩发 + 高光过曝”写进提示词，后期不额外叠白闪。"
+    }
+  ],
+  "speculation": [
+    {
+      "event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "claim": "动作按 125 BPM 拍点编排，每 2 拍或 4 拍换一个动作单元。",
+      "basis": "动作峰值与音乐重拍基本对齐，片段长 17.485s 约 36.4 拍。",
+      "candidate_explanations": [
+        "按源曲 125 BPM 编排",
+        "按 120–128 BPM 区间即兴跳",
+        "剪辑时把动作对齐到重拍"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "schema_version": "source-evidence/v1",
+  "source_id": "V01",
+  "archive": {
+    "file": "assets/videos/V01_source.mp4",
+    "duration_seconds": 18.158,
+    "fps": 30,
+    "width": 720,
+    "height": 1280,
+    "audio_present": true,
+    "audio_relevant": true,
+    "capability_status": "COMPLETE",
+    "scope": "完整 V01（6 镜硬切写真 vlog）逐镜取证；离线证据，不绑定为 <Video>",
+    "film_type": "B_editorial_snapshot",
+    "notes": "主视频流 30fps、544 帧（18.133s），容器/音频 18.158s；带 bilibili 水印与烧录字幕；音频前 2.66s 为中文口播，2.66s 起为中文歌曲人声。"
+  },
+  "ambiguities": [
+    {
+      "visible_event": "0.0–4.5s 画面左侧入画一名穿黄裙白袜白鞋的人（只露躯干以下与手，无正脸），俯拍视角下与跪坐女主互动。",
+      "interpretation": "第二人可能是同行朋友/持机者，也可能是路人；无正脸，身份不可考。",
+      "retain": [
+        "俯拍 POV 视角与左侧边缘的黄色局部入画构图",
+        "女主抬头看向镜头的互动关系"
+      ],
+      "replace": [
+        "第二人改为 EVA 赛博风黄色 NERV 勤务机械臂/小型勤务机（仅黄色外壳与白色夹爪从画面左缘入画，不出现第二个人类）"
+      ],
+      "questions": []
+    },
+    {
+      "visible_event": "0.6–2.8s 烧录字幕“老师你在干嘛 / 拍照啊”。",
+      "interpretation": "原口播为对话式调侃；用户要求台词改为适合真希波。",
+      "retain": [
+        "两句台词的时位与口语节奏（约 0.6–1.5s 与 1.9–2.6s）"
+      ],
+      "replace": [
+        "台词改为真希波语气中文：“前辈，你在干嘛？”与“拍我呀～”"
+      ],
+      "questions": []
+    }
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "source_start": 0.0,
+      "source_end": 4.5,
+      "performers": [
+        "女主（唯一主体）",
+        "左侧入画的第二人（仅黄裙/白袜/手局部）"
+      ],
+      "causal_chain": {
+        "trigger": "手持机位从女主上方俯拍，女主跪坐在毯面/球场地面，左侧有另一人站立。",
+        "initiation": "首帧即双膝并拢跪坐、坐回脚跟、躯干直立、双手垂在身侧，头转向画面左看画外、闭唇平静；0.4–0.8s 她抬起左手（画面右、戴表）把左耳侧碎发别到耳后，1.0–1.2s 手指落到左颈侧；右手留在右腿侧。",
+        "expansion": "1.5–2.5s 她保持头略朝画面左、左手轻贴左颈侧，身体重心基本不动；左侧入画者的手向前伸到她脸侧。",
+        "accent": "2.65s 第二句画外音结束后她收下巴、眼睑缓慢垂下近乎闭眼；3.25–3.70s 才在完全静默中突然吐舌约 0.45s，3.45s 睁眼看镜头且舌头仍伸出，全程没有说话口型。",
+        "recovery": "3.78s 收回舌头、闭唇抿嘴微笑并保持看镜头，左手停在颈侧，等待 4.5s 硬切。"
+      },
+      "formation_or_facing": "女主在画面中央偏右双膝并拢跪坐、坐回脚跟，躯干直立，双手垂在身侧，头转向画面左看画外；左侧有第二人站立局部入画；镜头从她上方高位俯拍。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip",
+        "audio"
+      ],
+      "evidence_frames": [
+        "shot1.jpg",
+        "f_0.2.jpg",
+        "f_2.5.jpg",
+        "f_4.jpg",
+        "audio.srt"
+      ],
+      "notes": "音频：0.6–1.4s 画外音第一句（画面闭唇）；1.9–2.65s 画外音第二句（画面闭唇）；2.66s 起歌曲人声进入。3.25–3.70s 为两句台词结束后的静默吐舌约 0.45s，不是开口说话。"
+    },
+    {
+      "id": "E02",
+      "source_start": 4.5,
+      "source_end": 8.833333,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "硬切到低机位逆光中景，女主站在网球场中央，背景为绿网与蓝天。",
+        "initiation": "4.6–5.2s 她仰头把透明水瓶举到嘴边。",
+        "expansion": "5.2–6.9s 仰头喝水，喉部起伏，瓶身倾斜，另一手垂在身侧。",
+        "accent": "7.0–7.4s 放下水瓶，瓶口离嘴，手臂下落。",
+        "recovery": "7.4–8.83s 双眼正面看向镜头，嘴角带笑，发丝与裙摆被风轻吹，身体轻微晃动。"
+      },
+      "formation_or_facing": "女主全身居中偏右站立，身体正对镜头、头略后仰；机位在腰以下高度向上仰拍。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "shot2.jpg",
+        "f_5.jpg",
+        "f_7.jpg"
+      ],
+      "notes": "风感明显：长发向画面左侧飘。"
+    },
+    {
+      "id": "E03",
+      "source_start": 8.833333,
+      "source_end": 11.366667,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "硬切到中近景，女主双手持白球拍横在腰前。",
+        "initiation": "8.83–9.2s 双手握住球拍两端，把拍面横在腰前。",
+        "expansion": "9.2–10.2s 身体微侧、重心移到一条腿，头略歪看向镜头。",
+        "accent": "10.2–10.9s 嘴角上扬，球拍轻轻上提半寸。",
+        "recovery": "10.9–11.37s 保持持拍挡在腰前的正面姿态，硬切出。"
+      },
+      "formation_or_facing": "女主居中，膝上/腰上中近景，双手持拍横于腹前，正面对镜头。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "shot3.jpg",
+        "f_9.jpg",
+        "f_10.5.jpg"
+      ],
+      "notes": "背景可辨绿网与白墙彩条。"
+    },
+    {
+      "id": "E04",
+      "source_start": 11.366667,
+      "source_end": 13.966667,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "硬切到半身偏侧机位，背景白墙带“ACE/Wilson”字样。",
+        "initiation": "11.37–11.9s 她侧身站立，把球拍扛到肩后/肩上并转身。",
+        "expansion": "11.9–12.9s 头肩随转身从侧向镜头回转，发丝甩动。",
+        "accent": "12.9–13.5s 回头对镜头笑起来、眼睛闭起，身体略后仰。",
+        "recovery": "13.5–13.97s 维持回头笑的姿态，硬切出。"
+      },
+      "formation_or_facing": "女主位于画面中央偏左，先侧身朝画面右，再回头转向镜头；半身景别。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "shot4.jpg",
+        "f_12.jpg"
+      ],
+      "notes": "白墙“ACE/Wilson”为源场景品牌字样，不继承。"
+    },
+    {
+      "id": "E05",
+      "source_start": 13.966667,
+      "source_end": 16.333333,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "硬切到中近景，球拍搭在右肩，背景为城市楼群。",
+        "initiation": "13.97–14.3s 右手把球拍杆搭在右肩上，左手自然垂下。",
+        "expansion": "14.3–15.3s 正面看镜头，头略歪，风把长发吹向一侧。",
+        "accent": "15.3–15.9s 身体轻晃半步，肩线随持拍动作略倾。",
+        "recovery": "15.9–16.33s 保持搭拍站姿，硬切出。"
+      },
+      "formation_or_facing": "女主居中略偏右，腰上中近景，右肩扛拍，正面对镜头。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "shot5.jpg",
+        "f_14.5.jpg",
+        "f_15.5.jpg"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "E06",
+      "source_start": 16.333333,
+      "source_end": 18.158,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "硬切到近景，女主双手横持球拍于胸前。",
+        "initiation": "16.33–16.8s 双手握住拍柄与拍框，把球拍横在胸前。",
+        "expansion": "16.8–17.4s 头向一侧歪、看向镜头微笑，发丝垂落肩前。",
+        "accent": "17.4–17.8s 肩膀微耸、身体前倾半步。",
+        "recovery": "17.8–18.133s 保持歪头持拍姿态到视频末帧。"
+      },
+      "formation_or_facing": "女主居中近景，胸口以上到腰线，双手横抱球拍，正面对镜头。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "shot6.jpg",
+        "f_17.jpg"
+      ],
+      "notes": "视频流 18.133s 结束，容器/音频 18.158s。"
+    }
+  ],
+  "camera": [
+    {
+      "time": 0.0,
+      "shot_size": "俯拍中近景/半身",
+      "height_distance": "机位在站立者眼/胸高度从上向下俯拍，距女主约 1–1.5m",
+      "movement": "手持轻微晃动，机位随拍摄者重心略前后浮动，无推拉摇移",
+      "motivation": "POV 记录式视角，模拟同行者举机俯拍互动",
+      "evidence_frame": "shot1.jpg",
+      "fact_state": "observed"
+    },
+    {
+      "time": 4.5,
+      "shot_size": "低机位中景/近全身",
+      "height_distance": "机位低于腰部（约 0.7–0.9m），距人物约 2.5m，仰角约 10–15°",
+      "movement": "手持轻晃，随呼吸微幅起伏",
+      "motivation": "逆光蓝天与绿网的仰拍写真视角",
+      "evidence_frame": "shot2.jpg",
+      "fact_state": "observed"
+    },
+    {
+      "time": 8.833333,
+      "shot_size": "中近景（腰上）",
+      "height_distance": "机位约胸/眼高，距人物约 1.5–2m，平视略仰",
+      "movement": "固定为主，带轻微手持呼吸感",
+      "motivation": "展示持拍正面姿态",
+      "evidence_frame": "shot3.jpg",
+      "fact_state": "observed"
+    },
+    {
+      "time": 11.366667,
+      "shot_size": "半身中近景（偏侧）",
+      "height_distance": "机位约胸高，距人物约 1.5–2m，平视",
+      "movement": "固定，人物转身制造画面动势",
+      "motivation": "抓拍回头瞬间",
+      "evidence_frame": "shot4.jpg",
+      "fact_state": "observed"
+    },
+    {
+      "time": 13.966667,
+      "shot_size": "中近景（腰上）",
+      "height_distance": "机位约胸/眼高，距人物约 1.8m，平视略仰",
+      "movement": "固定带轻微手持晃动",
+      "motivation": "展示搭拍站姿与城市背景",
+      "evidence_frame": "shot5.jpg",
+      "fact_state": "observed"
+    },
+    {
+      "time": 16.333333,
+      "shot_size": "近景（胸口以上）",
+      "height_distance": "机位约眼高，距人物约 1–1.2m，平视",
+      "movement": "固定带轻微手持晃动",
+      "motivation": "亲昵收尾的特写",
+      "evidence_frame": "shot6.jpg",
+      "fact_state": "observed"
+    }
+  ],
+  "editing_effects": [
+    {
+      "in": 0.0,
+      "type": "other",
+      "duration": 18.158,
+      "overlay": "右上角 bilibili 水印与账号名（源画面噪声，不继承）",
+      "return_to_live": "全程覆盖，重拍不复制",
+      "onset": 0.0,
+      "fact_state": "observed"
+    },
+    {
+      "in": 0.6,
+      "type": "other",
+      "duration": 2.1,
+      "overlay": "烧录中文字幕“老师你在干嘛 / 拍照啊”（不继承；成片不烧字幕）",
+      "return_to_live": "2.7s 后消失",
+      "onset": 0.6,
+      "fact_state": "observed"
+    }
+  ],
+  "facts": [
+    {
+      "fact": "6 个源镜头的硬切点：4.500 / 8.833 / 11.367 / 13.967 / 16.333s，末帧 18.133s（容器 18.158s）。",
+      "state": "observed",
+      "channels": [
+        "frame",
+        "metadata"
+      ],
+      "enters_prompt": true
+    },
+    {
+      "fact": "全片为明亮蓝天/阳光/风感/高饱和户外写真气质，6 镜均为单人（镜头 1 左缘有第二人局部）。",
+      "state": "observed",
+      "channels": [
+        "frame",
+        "clip"
+      ],
+      "enters_prompt": true
+    },
+    {
+      "fact": "0.6–1.4s 与 1.9–2.65s 为两句中文口播，2.66s 起为中文歌曲人声（歌词未完全确认，“糟糕糟糕…”）。",
+      "state": "observed",
+      "channels": [
+        "audio"
+      ],
+      "enters_prompt": true
+    },
+    {
+      "fact": "镜头 1 左侧入画者为黄裙白袜白鞋、仅局部无正脸；重拍改为黄色 NERV 勤务机械臂，不出现第二人。",
+      "state": "user_requested",
+      "channels": [
+        "frame"
+      ],
+      "enters_prompt": true
+    },
+    {
+      "fact": "源场景品牌字样“ACE/Wilson”、球拍品牌与 bilibili 水印、字幕均不继承。",
+      "state": "user_requested",
+      "channels": [
+        "frame"
+      ],
+      "enters_prompt": true
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "2.66s 后歌曲的中文歌词未能可靠完全识别。",
+      "impact": "V01 不再沿用源音轨，本项不影响重拍；仅作源证据记录。",
+      "decision_needed": false,
+      "resolution": "V01 改用 H3 原生新音频（台词 + 环境声 + 新配乐）。"
+    },
+    {
+      "gap": "镜头 1 左缘第二人的正脸与身份不可见。",
+      "impact": "无法确认是朋友或工作人员；重拍不需要。",
+      "decision_needed": false,
+      "resolution": "改为黄色 NERV 勤务机械臂局部入画。"
+    }
+  ],
+  "speculation": [
+    {
+      "event_ids": [
+        "E01"
+      ],
+      "claim": "第一镜是同行者举机俯拍的互动 POV，口播两句是问答式调侃。",
+      "basis": "俯拍视角、镜头随持机者晃动、左侧人物入画、字幕两句一问一答。",
+      "candidate_explanations": [
+        "同行朋友举机俯拍并问答",
+        "自拍杆俯拍、口播为独白两句",
+        "第三人路过入画"
+      ]
+    },
+    {
+      "event_ids": [
+        "E04"
+      ],
+      "claim": "第四镜的笑是回头时被逗笑的自然反应。",
+      "basis": "转身后视线落到镜头、闭眼笑、身体后仰。",
+      "candidate_explanations": [
+        "被拍摄者逗笑",
+        "摆拍的笑脸定格",
+        "转身时风吹发丝引发笑场"
+      ]
+    }
+  ]
+}

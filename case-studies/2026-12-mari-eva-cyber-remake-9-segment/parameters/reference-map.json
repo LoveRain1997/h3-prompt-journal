@@ -1,0 +1,285 @@
+{
+  "schema_version": "reference-map/v2",
+  "motion_reference_policy": {
+    "transfer_motion": true,
+    "transfer_camera": false,
+    "transfer_identity": false,
+    "transfer_outfit": false,
+    "transfer_background": false,
+    "transfer_lighting": false,
+    "background_risk": "low",
+    "mitigation": "direct_guide",
+    "mitigation_note": "仅 V02 舞蹈两段（SEG04 0–8.64s / SEG05 8.64–17.485s）绑定工程内 24fps 源片切片作为动作引导 <Video 1>，只迁移编舞动作、动作顺序与节拍；源人物身份、服装、纯黑影棚背景与灯光均不继承，画面身份与服装由 <Picture 1> 唯一锚定，舞台与灯光由提示词重写为 EVA 机库同步舞台。V01/V03 七段仍为纯提示词驱动；SEG04→SEG05 是独立 Job 的物理段界，只做干净硬切到 SEG05 自足新镜头，不跨段承接手位、发丝或姿态。"
+  },
+  "video_ref": {
+    "id": "VID-01",
+    "label": "<Video 1>",
+    "role": "motion_reference",
+    "fps": 24,
+    "scope": "SEG04,SEG05",
+    "per_segment": {
+      "SEG04": {
+        "file": "assets/videos/guides/seg04_guide.mp4",
+        "source_start": 0.0,
+        "source_end": 8.64,
+        "duration_seconds": 8.64
+      },
+      "SEG05": {
+        "file": "assets/videos/guides/seg05_guide.mp4",
+        "source_start": 8.64,
+        "source_end": 17.485,
+        "duration_seconds": 8.845
+      }
+    },
+    "controls": [
+      "all body motion, gesture paths, footwork, kicks, hair whips, turns, weight shifts, internal camera-cut timings and screen direction inside each bound V02 slice",
+      "action order, beat timing and the exact ending pose of each bound slice"
+    ],
+    "preserve": [
+      "V02 0.00–17.485s 连续舞蹈动作链、节拍与动作顺序（两段分别对应 0–8.64 / 8.64–17.485s）",
+      "每段切片内 1:1 对应的动作与节奏，不新增、不删减、不提前、不延后动作"
+    ],
+    "forbid": [
+      "源舞者的身份、长直黑发、棕色长袖上衣、牛仔短裤、白色堆堆袜与鞋款",
+      "源片纯黑影棚背景、原片灯光与右上角平台水印",
+      "源片范围之外未绑定片段里的动作"
+    ]
+  },
+  "audio_ref": null,
+  "references": [
+    {
+      "id": "REF01",
+      "slot": "<Picture 1>",
+      "picture": 1,
+      "file": "assets/images/ref01_mari_pink02.png",
+      "role": [
+        "identity_costume",
+        "world_master"
+      ],
+      "scopes": [
+        "SEG01",
+        "SEG02",
+        "SEG03",
+        "SEG04",
+        "SEG05",
+        "SEG06",
+        "SEG07",
+        "SEG08",
+        "SEG09"
+      ],
+      "notes": "唯一参考图（用户原图《阳光下的战损明日香Cosplay.png》）：真希波全身站立图。全片唯一的身份脸、身材、发型发色、蓝发箍/头部装置、红框眼镜、战损粉色“02”插入服整套（橙胸甲、蓝颈环、白肩臂甲、露腰、黑长手套、蓝黑腿纹、粉红装甲靴）权威。脸部只允许以 the face shown in <Picture 1> 引用，提示词零五官描写。背景（蓝天、蓝色网球场、绿围网与楼群）仅作原图环境，不继承；站姿与右手叉腰不是构图权威，各段动作取源视频反推。 本图同时是色彩母源：橙（NERV/02 胸甲）、粉（插入服）、紫（初号机）、荧光绿（MAGI）与白可作为三幕场景光的取色依据，但场景结构（屋顶训练场/机库同步舞台/赛博快剪棚/驾驶舱）按 EVA 赛博世界另写。"
+    },
+    {
+      "id": "REF02",
+      "slot": "<Picture 2>",
+      "picture": 2,
+      "file": "assets/images/seg01_entry_mari_kneel.png",
+      "role": [
+        "pose_structure",
+        "camera_composition"
+      ],
+      "scopes": [
+        "SEG01"
+      ],
+      "notes": "SEG01 开场姿势与机位软参考（本地 ComfyUI Qwen2.1 图生图派生，非硬首帧）：只控制高位俯拍视角、双膝并拢跪坐并坐回脚跟、躯干直立、双臂垂在身侧、头转向画面左看画外、右下角球拍构图。身份/脸/头发/服装/配色/材质/场景一律由 <Picture 1> 与提示词定义；不得把本图的构图或姿势传播到 SEG02–SEG09，也不作为原生 first_frame。"
+    }
+  ],
+  "assets": [
+    {
+      "label": "REF01 真希波战损粉色02插入服全身（唯一身份与服装权威）",
+      "role": "identity_costume",
+      "roles": [
+        "identity_costume",
+        "world_master"
+      ],
+      "source": "assets/images/ref01_mari_pink02.png",
+      "asset_id": "ref01_mari_pink02",
+      "character_id": "<Subject 1>",
+      "authority_dimensions": [
+        "identity",
+        "hair",
+        "headwear",
+        "eyewear",
+        "body_proportions",
+        "complete_outfit",
+        "footwear",
+        "world_master"
+      ],
+      "appearance_coverage": {
+        "neckline": "blue glossy ring collar around the neck, exactly as <Picture 1>, with a small blue chest emblem plate below it",
+        "silhouette": "glossy pink form-fitting plugsuit with orange bust armor, white shoulder and arm plates, fitted waist with a bare midriff cutout, white hip and thigh armor with black-and-blue panels",
+        "sleeves": "long sleeves: white upper-arm and forearm armor plating over black under-sleeve; black full-finger gloves reaching the wrist",
+        "slit": "no skirt and no slit; one-piece plugsuit",
+        "sheerness": "opaque glossy suit; no sheer stockings or sheer mesh",
+        "tightness": "form-fitting",
+        "hem": "no skirt hem; sculpted white-and-pink leg armor narrowing to pink ankle-armored boots",
+        "footwear": "pink-and-white armored ankle boots with black soles, strap details and red gemstone-like accents, exactly as <Picture 1>; never replaced by sneakers, dance flats, high heels or bare feet",
+        "skin_exposure": "bare midriff cutout above the hips and upper thighs visible through the suit's cutouts; face and neck visible; no other added bare skin"
+      },
+      "appearance_note": "脸部只作人工核对；H3 提示词只写 the face shown in <Picture 1>，零五官、零肤色、零表情肌描写。非五官锚点：long windswept chestnut-brown wavy hair with sun highlights; blue padded headband/headset with an angular blue crest at the top; red-framed rectangular glasses; blue ring collar; orange bust armor; glossy pink-and-white plugsuit; black gloves; pink armored ankle boots.",
+      "effective_scope": [
+        "SEG01",
+        "SEG02",
+        "SEG03",
+        "SEG04",
+        "SEG05",
+        "SEG06",
+        "SEG07",
+        "SEG08",
+        "SEG09"
+      ],
+      "controls": [
+        "identity and face reference",
+        "long windswept chestnut-brown wavy hair and blue headband/headset with crest",
+        "red-framed rectangular glasses",
+        "body proportions",
+        "complete battle-damaged pink 02 plugsuit outfit with orange bust armor, blue ring collar, white armor plates, bare midriff cutout, black gloves, black-and-blue leg stripes",
+        "pink armored ankle boots with red gem accents",
+        "EVA cyber world color anchors (NERV orange, Unit-02 pink, purple, fluorescent green)"
+      ],
+      "preserve": [
+        "the exact identity and face shown in <Picture 1>",
+        "long windswept chestnut-brown wavy hair with loose strands and sun highlights",
+        "blue padded headband/headset with the angular blue crest",
+        "red-framed rectangular glasses",
+        "ballistic/battle-scarred glossy pink-and-white plugsuit: orange bust armor, blue ring collar, white shoulder and arm plates, bare midriff cutout, black full-finger gloves, black-and-blue leg panels",
+        "pink armored ankle boots with strap details and red gem accents",
+        "scuffed, torn, scuffed-shine battle-damage marks on the suit as printed in <Picture 1>"
+      ],
+      "forbid": [
+        "source V01 woman's white tennis dress, white visor, white sneakers or bare legs in a miniskirt",
+        "source V02 dancer's long straight black hair, brown long-sleeve top, denim shorts, white loose socks or bare feet",
+        "source V03 woman's light-brown long curly hair, white headband, white lace bralette, white open shirt",
+        "Asuka's red plugsuit, orange twin tails or red A10 hair clips",
+        "adding skirts, dresses, hoodies, jackets, stockings, sneakers or changing the plugsuit color scheme",
+        "any readable text, logo, watermark, subtitle or UI label anywhere in frame",
+        "the blue sky / blue tennis court / green fence backdrop of <Picture 1> being copied as the scene"
+      ],
+      "scope": "全片"
+    },
+    {
+      "label": "REF02 SEG01 开场跪坐机位姿势（软参考，仅 SEG01）",
+      "role": "pose_structure",
+      "roles": [
+        "pose_structure",
+        "camera_composition"
+      ],
+      "source": "assets/images/seg01_entry_mari_kneel.png",
+      "asset_id": "seg01_entry_mari_kneel",
+      "character_id": "<Subject 1>",
+      "authority_dimensions": [
+        "pose_structure",
+        "camera_composition"
+      ],
+      "effective_scope": [
+        "SEG01"
+      ],
+      "controls": [
+        "SEG01 opening high-angle top-down camera geometry (about 45–55 degrees down)",
+        "upright kneeling on both knees, sitting back on heels, torso straight, arms hanging down beside thighs",
+        "head turned three-quarter toward screen-left looking off-frame left",
+        "opening framing with both knees and the racket at lower right"
+      ],
+      "preserve": [
+        "the opening kneeling posture and high-angle composition only as a soft reference",
+        "identity, face, hair, headset, glasses, plugsuit, colors and materials are overridden by <Picture 1>"
+      ],
+      "forbid": [
+        "claiming identity, face, hair, costume, color or material authority from <Picture 2>",
+        "being used outside SEG01 or as a hard first frame/native keyframe",
+        "the soft reference overriding the on-screen action timeline after the opening pose",
+        "copying any candidate watermark, text or extra person"
+      ],
+      "scope": "SEG01"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "<Subject 1>",
+      "name": "真希波·玛丽·伊兰崔亚斯",
+      "picture": "<Picture 1>",
+      "initial_position": "画面中央全身站立（参考图站姿不作为构图权威）",
+      "identity_source": "user_confirmed",
+      "identity_anchors": {
+        "face": "the face shown in <Picture 1>; reference-only, never described",
+        "hair": "long windswept chestnut-brown wavy hair with sun-lit highlights and loose wisps over forehead and shoulders",
+        "outfit": "battle-damaged glossy pink 02 plugsuit with orange bust armor, blue ring collar, white shoulder/arm/hip armor plates, bare midriff cutout, black full-finger gloves, black-and-blue leg panels, pink armored ankle boots with red gem accents",
+        "body": "tall, slim-waisted adult female proportions with the same build as <Picture 1>",
+        "headwear_eyewear": "blue padded headband/headset with an angular blue crest at the top; red-framed rectangular glasses"
+      }
+    }
+  ],
+  "spatial_relations": [
+    "全片：Subject 1 是画面唯一人类；任何其他入画元素均为无生命道具（SEG01 的黄色 NERV 勤务机械臂局部、各段背景全息光纹与终端图形），不构成第二人。",
+    "SEG01：Subject 1 在屋顶球场地面中央偏右双膝并拢跪坐、坐回脚跟，躯干直立，双手垂在身侧，头转向画面左看画外；黄色机械臂连同白色夹爪从画面左缘伸入停在她头左侧约 10cm，右下角斜放白框红边球拍。",
+    "SEG02：Subject 1 站在屋顶球场中央，低机位仰拍，右手持透明水瓶在胸前，全息围栏在身后远处。",
+    "SEG03：Subject 1 站在 NERV 白墙前（墙面有橙黑警示斜纹），球拍在她手中/肩上/胸前；背景全息围栏在身后。",
+    "SEG04：Subject 1 站在机库同步舞台白色反光地面中央，面向正前方镜头。",
+    "SEG05：Subject 1 在白色反光地面中央略偏右，面向镜头。",
+    "SEG06：Subject 1 先在高角度自拍近景中俯身贴近镜头（紫粉六边形光纹背景），随后在银色全息膜前做贴脸鬼脸，最后全身立于薄荷绿 MAGI 代码雨墙前回眸。",
+    "SEG07：Subject 1 先在薄荷绿代码雨背景近景回眸，后全身在粉蓝 A.T. 力场网格墙前向镜头走并带多重拖影；纯色背景原地转圈；亮粉箔片近景手贴头巾；紫色双曝光近景。",
+    "SEG08：Subject 1 先中景在银蓝 A.T. 力场翼形全息光纹中做表情手势连拍，后切红框眼镜极近特写与腰腹/双手局部配故障色块。",
+    "SEG09：Subject 1 坐在紫色驾驶舱弧形控制台后居中，绿色代码屏在她身前下方，右手从画面左侧握拳伸向镜头后张掌遮镜压黑。"
+  ],
+  "picture_subject_map": {
+    "<Picture 1>": "<Subject 1>",
+    "<Picture 2>": "<Subject 1>"
+  },
+  "per_segment": {
+    "SEG01": {
+      "inherit_from": null,
+      "add": [
+        "REF01 真希波战损粉色02插入服全身（唯一身份与服装权威）",
+        "REF02 SEG01 开场跪坐机位姿势（软参考，仅 SEG01）"
+      ]
+    },
+    "SEG02": {
+      "inherit_from": null,
+      "add": [
+        "REF01 真希波战损粉色02插入服全身（唯一身份与服装权威）"
+      ]
+    },
+    "SEG03": {
+      "inherit_from": null,
+      "add": [
+        "REF01 真希波战损粉色02插入服全身（唯一身份与服装权威）"
+      ]
+    },
+    "SEG04": {
+      "inherit_from": null,
+      "add": [
+        "REF01 真希波战损粉色02插入服全身（唯一身份与服装权威）"
+      ]
+    },
+    "SEG05": {
+      "inherit_from": null,
+      "add": [
+        "REF01 真希波战损粉色02插入服全身（唯一身份与服装权威）"
+      ]
+    },
+    "SEG06": {
+      "inherit_from": null,
+      "add": [
+        "REF01 真希波战损粉色02插入服全身（唯一身份与服装权威）"
+      ]
+    },
+    "SEG07": {
+      "inherit_from": null,
+      "add": [
+        "REF01 真希波战损粉色02插入服全身（唯一身份与服装权威）"
+      ]
+    },
+    "SEG08": {
+      "inherit_from": null,
+      "add": [
+        "REF01 真希波战损粉色02插入服全身（唯一身份与服装权威）"
+      ]
+    },
+    "SEG09": {
+      "inherit_from": null,
+      "add": [
+        "REF01 真希波战损粉色02插入服全身（唯一身份与服装权威）"
+      ]
+    }
+  }
+}

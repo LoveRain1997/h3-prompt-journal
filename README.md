@@ -4,9 +4,9 @@
 
 # 🎬 H3 Prompt Journal
 
-**MiniMax H3 视频/舞蹈提示词案例日记 —— 40 篇真实反推与实测，每篇附可直接粘贴的完整提示词。核心资产是[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)。**
+**MiniMax H3 视频/舞蹈提示词案例日记 —— 41 篇真实反推与实测，每篇附可直接粘贴的完整提示词。核心资产是[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)。**
 
-[![Cases](https://img.shields.io/badge/case_studies-40-blue)](./case-studies)
+[![Cases](https://img.shields.io/badge/case_studies-41-blue)](./case-studies)
 [![Upgraded](https://img.shields.io/badge/⬆️_已升级-H3_AutoVideo_Skillpack-2ea44f)](https://github.com/LoveRain1997/H3-AutoVideo-Skillpack)
 [![Library](https://img.shields.io/badge/🎯_首选入口-舞蹈动链_H3_库_518+_链-orange)](./case-studies/2026-10-dance-motion-chain-library/)
 [![Platform](https://img.shields.io/badge/model-MiniMax_H3-red)](https://github.com/MiniMax-AI/MiniMax-H3)
@@ -21,7 +21,7 @@
 本仓库的内容已并入并升级为 **[H3 AutoVideo Skillpack](https://github.com/LoveRain1997/H3-AutoVideo-Skillpack)** —— 一个面向 MiniMax H3 的完整创作编译工具链，从 Skill 总入口一直打通到执行记录与验收。
 
 - **新仓库负责执行链路**：Skill 总入口 → 意图识别与任务分流 → 导演与专业知识 Skill → 创作设计与能力需求 → 执行能力判定（缺失 → 寻找替代实现 / 需要授权 → 用户裁决 / 满足 → 生成执行方案）→ 统一能力解析 → 展示配置与可修改参数 → 统一执行前检查 → 执行引擎（ComfyUI / Tela）→ 执行记录与验收。
-- **本仓库保留为案例档案**：40 篇反推与实测、舞蹈动链 H3 库、拉片研究继续可读可检索；新的提示词工程、Skill 与执行链维护全部在新仓库进行。
+- **本仓库保留为案例档案**：41 篇反推与实测、舞蹈动链 H3 库、拉片研究继续可读可检索；新的提示词工程、Skill 与执行链维护全部在新仓库进行。
 
 <p align="center">
   <img src="docs/images/architecture-overview.png" width="880" alt="H3 AutoVideo Skillpack 业务链路：用户需求 → Skill 总入口 → 意图识别与任务分流 → 导演与专业知识 Skill → 创作设计与能力需求 → 统一能力解析 → 生成执行方案 → 统一执行前检查 → ComfyUI / Tela → 执行记录与验收">
@@ -51,7 +51,7 @@ H3 提示词工程的难点不在调参数，而在**教会模型一种关于"�
   </a>
 </p>
 
-案例是**结果**，这座库是**原料**。40 篇案例里的每一次编舞，几乎都从这座库里取链、拼舞、再回写；它不是某一支视频的提示词，而是把动作拆成了**可以像积木一样首尾相接的标准件**——每条链一个 2–8 拍的完整编舞单元，带明确的**入态 / 出态**，英文描述可直接粘进 H3，拍位用**相对拍**因此能挂到任何 BPM 网格上。
+案例是**结果**，这座库是**原料**。41 篇案例里的每一次编舞，几乎都从这座库里取链、拼舞、再回写；它不是某一支视频的提示词，而是把动作拆成了**可以像积木一样首尾相接的标准件**——每条链一个 2–8 拍的完整编舞单元，带明确的**入态 / 出态**，英文描述可直接粘进 H3，拍位用**相对拍**因此能挂到任何 BPM 网格上。
 
 | 库里有什么 | 规模 |
 |---|---|
@@ -102,7 +102,7 @@ case-studies/YYYY-MM-short-name/
 
 ## 🧭 案例导航
 
-> 先看核心资产 → **[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)**（518+ 条标准动作链，案例编舞的原料）；下面是按月份与主题展开的 40 篇案例。
+> 先看核心资产 → **[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)**（518+ 条标准动作链，案例编舞的原料）；下面是按月份与主题展开的 41 篇案例。
 
 ### 2026-08 · 基础篇：运镜、结构与多主体
 
@@ -154,7 +154,7 @@ case-studies/YYYY-MM-short-name/
 | — | [031 · Fan Furen Indoor Guofeng Solo Dance (Nine Segments, Hero Director's Cut)](./case-studies/2026-11-fan-furen-indoor-guofeng-solo-dance-9-segment/) | 九段室内古风独舞 MV（86.592s · 105 BPM · 9:16 · 动作链与 Hero 导演版 Rev.1.1）：图 1 **人物与整个室内空间一起锁死**（明令禁止反打空间/墙面背后/画外结构，不重打光不改色温）；道具清零、空手舞蹈、歌词只做情绪不做道具清单、无歌词口型；每条动作按「预载支撑→发起→动力传递→峰值→惯性→制动→入口」七段式写；**四 Hero 技术族互不替代**——SEG03 点步翻身接探海 / SEG05 紫金冠式腾空腿弧 / SEG07 跪姿螺旋扫腿起身 / SEG09 斜向大跳落地终章延展；反旋转填充（禁无意义 360°、禁摄影机绕人代转）；SEG02–09 全部**局部特写开场**——前段末 0.3–0.5s 落一个身体局部、后段首帧该局部近景、0.9–1.25s 真实后退横移升降揭示，只做视觉匹配不做动作续接，Hero 前必恢复全身。🎬 [成片 360p](./case-studies/2026-11-fan-furen-indoor-guofeng-solo-dance-9-segment/result-video.mp4) |
 | <img src="case-studies/2026-11-action-motion-transfer-tutorial/picture-1-travelers-prayer-ribbons.png" width="160"> | [教程 · Action Motion Transfer（反推→切片→ComfyUI 出片）](./case-studies/2026-11-action-motion-transfer-tutorial/) | **双人动作迁移完整教程**：反推 skill 拆解白模舞参考 → 按乐句边界切 4 段（5.0/5.0/5.0/6.32s）→ ComfyUI 工作流传人物参考图与段片、设时长分辨率逐段生成 → 校验拼接。含参考分权规则、节点地图、上传/时间/分辨率逐项参数表、八项成片校验清单与翻车点；附可直接拖入的 `comfyui-workflow.json`、反推 skill 全文与本案例四段成品提示词。 |
 
-### 2026-12 · 时尚写真、叙事 MV 与动作迁移翻拍篇：单图双职务 / 微距流光 / 动作写真 / 克苏鲁叙事 / 卧室偶像舞蹈 / 泳池换装翻拍 / 蓝天草地抖动翻拍 / 厚涂明日香 27 段翻拍 / 月夜圣诞舞厅 36-Job 双人舞
+### 2026-12 · 时尚写真、叙事 MV 与动作迁移翻拍篇：单图双职务 / 微距流光 / 动作写真 / 克苏鲁叙事 / 卧室偶像舞蹈 / 泳池换装翻拍 / 蓝天草地抖动翻拍 / 厚涂明日香 27 段翻拍 / 月夜圣诞舞厅 36-Job 双人舞 / 真希波 EVA 赛博三幕 9 段翻拍
 
 | 预览 | 案例 | 简介 |
 |:---:|---|---|
@@ -167,6 +167,7 @@ case-studies/YYYY-MM-short-name/
 | <img src="case-studies/2026-12-asuka-remake-27-segment/images/picture-1-asuka-hangar-fullbody.png" width="160"> | [038 · 明日香 · 厚涂降世 × V02 逐镜翻拍 (Twenty-Seven Segments)](./case-studies/2026-12-asuka-remake-27-segment/) | 明日香 56.458s（1355 帧）双源结构翻拍（9:16 · CF 1.0MP 768×1376 · 24fps · 27 段独立 Ref2VA）：V01 前 20.167s 湿厚涂红颜料从红靴向上塑出人物的 3 段连续长镜 + V02 后 36.309s 霓虹机库/红墙鱼眼/白青网格/红礼盒/漫画对半插帧/故障图形的 24 段逐镜快切；`<Picture 1>` 全片唯一身份/橙色双马尾/完整红色插入服/红色高跟踝靴/霓虹机库权威，`<Picture 2>`（无脸机甲半侧）与 `<Picture 3>`（红黑白橙墨线纹理）仅用于 SEG20；不绑定 `<Video>`，源时间窗只作离线证据，每段预切 `<Audio 1>` 器乐 cover fully_copy、段内从 0 计时、不共享首帧；最终版剔除参考服不存在的腰带/腰缝/颈部丝带，SEG12/23/25 写实负片闪帧、VHS 撕裂、datamosh、RGB 色散与红黑半调；附 27 段完整提示词、3 张参考图与 11 个输入参数文件。 |
 | <img src="case-studies/2026-12-bluehair-maid-cyber-guofeng-remake-12-segment/images/picture-1-bluehair-maid-cyber-guofeng.png" width="160"> | [039 · 蓝发女仆 · 赛博古风 × V02 侧身自拍 + V03 打底裤翻拍 (Twelve Segments)](./case-studies/2026-12-bluehair-maid-cyber-guofeng-remake-12-segment/) | 蓝发女仆 · 赛博古风 26.25s（630 帧）12 段整合翻拍（9:16 · CF 1.0MP 768×1376 · 24fps · 独立 Ref2VA）：Part A 为 V02 新版 3 段（11.25s / 270f）——侧身单手自拍、右手持机驱动镜头上下弹动、左手上举扫额按顶、极近贴脸整舌前伸展示舌体正中的银色弯杆舌钉，无吐舌段清除全部舌钉词防唇部银点；Part B 为 V03/K5 旧版打底裤 9 段（15.00s / 360f）——白瓷粉蓝棚/墨黑流光屏/月洞青花窗/白瓷庭院/青金宫灯霓虹廊/青花数据墙/白瓷墨屏/青花穹室/赤金符纹控室，裙下不透明白色全包覆棉质打底裤；全片共用同一张 `<Picture 1>` 身份服装权威、逐镜前景隔离 `<Video 1>` 迁移动作与机位、每段预切 `<Audio 1>` fully_copy、不共享首帧。🎬 [整合成片（26.25s）](./case-studies/2026-12-bluehair-maid-cyber-guofeng-remake-12-segment/result-video-combined-26s.mp4) · [Part A 三段合并](./case-studies/2026-12-bluehair-maid-cyber-guofeng-remake-12-segment/result-video-v02-3seg.mp4) |
 | <img src="case-studies/2026-12-moonlit-christmas-ballroom-duet-36-job/images/picture-1-misaka-rose-gown.png" width="160"> | [040 · 月夜圣诞舞厅 · 双人舞 (25 Segments / 36 Jobs)](./case-studies/2026-12-moonlit-christmas-ballroom-duet-36-job/) | 月夜圣诞舞厅 292.16s（7012 帧）全曲双人舞（100 BPM · 9:16 · ComfyUI Ref2VA 768×1376 · 24fps · 25 段 / 36 Job）：美琴金橙玫瑰礼服 × 黑子红白金格兔耳裙，两张 `<Picture 1>/<Picture 2>` 身份服装权威；开灯全彩盛装、关灯暖金逆光黑胴体轮廓（8 个暗场 Job 硬切同轴）；胸高 50mm 近身全身 90% 画面；每 Job 独立自包含、预切 `<Audio 1>` fully_copy、不共享首帧；Job 级 DTW 36/36 aligned、速度 0.9936–1.0116×、原始母带连续合成 292.167s；SEG23-J02 删去“看表”手势并以 bare wrists + 格纹腕套正向锚定，密帧复核无腕表；附 36 份完整提示词、2 张参考图、9 个输入参数文件与低清成片。🎬 [成片（低清晰度）](./case-studies/2026-12-moonlit-christmas-ballroom-duet-36-job/result-video-lowres.mp4) |
+| <img src="case-studies/2026-12-mari-eva-cyber-remake-9-segment/images/picture-1-mari-pink02-plugsuit.png" width="160"> | [041 · 真希波 · EVA 赛博三幕翻拍 × V01 屋顶写真 + V02 机库长舞 + V03 超快剪 (Nine Segments)](./case-studies/2026-12-mari-eva-cyber-remake-9-segment/) | 真希波 50.667s（1216 帧）三幕 EVA 赛博翻拍（9:16 · Tela Ref2VA 1.2MP 832×1472 · 24fps · 9 段独立生成）：`<Picture 1>` 全片唯一身份/棕红长卷发/蓝发箍/红框眼镜/战损粉色 02 插入服权威，`<Picture 2>` 仅 SEG01 由本地图生图派生的高位俯拍跪坐软参考；SEG01 本人开口说“前辈你在干嘛？”→ 镜头外前辈画外音“拍照啊。”她闭唇不动 → 静默停拍 → 静默吐舌约 0.65s → 收舌微笑（无音乐）；SEG02/03 NERV 屋顶逆光喝水与白墙四连拍 H3 原生配乐；SEG04/05 V02 两段长舞沿 8.640s 拍点独立分段，各绑预切 `<Video 1>` 动作与 `<Audio 1>` 源曲 fully_copy，段内三机位硬切；SEG06–09 V03 23 个微镜收成 4 个快剪 Job，A.T. 光纹/全息膜/MAGI 代码雨/力场翼/亮粉箔/RGB/故障色块/紫色驾驶舱，末段握拳逼近张掌遮镜压黑；各 Job 段界硬切、不共享首帧。附 9 段完整提示词、2 张参考图、14 个输入参数文件与低清成片。🎬 [成片（低清晰度）](./case-studies/2026-12-mari-eva-cyber-remake-9-segment/result-video-lowres.mp4) |
 
 ### 摄影机语言工具箱 · 双系统标准 ＋ 舞蹈动链 H3 库（★ 第一顺位）
 

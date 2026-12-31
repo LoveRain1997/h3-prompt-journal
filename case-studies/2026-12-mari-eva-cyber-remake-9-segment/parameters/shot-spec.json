@@ -1,0 +1,351 @@
+{
+  "schema_version": "shot-spec/v1",
+  "mode": "creative_adaptation",
+  "authority_policy": {
+    "timeline": "source_with_authorized_changes",
+    "cuts": "may_replan",
+    "camera": "may_redesign",
+    "action": "core_preserve",
+    "allow_shorten": false,
+    "allow_add_cuts": true,
+    "allow_drop_actions": false,
+    "authorized_changes": [
+      "三段源视频按 V01→V02→V03 顺序排成一条 50.685s 三幕成片，总时长不变；每幕源时间结构、画面切点与剪辑气质保留为骨架。",
+      "唯一人物、发型发饰、眼镜、服装与配色替换为 <Picture 1>（真希波 cosplay 战损粉色 02 插入服）；源人物、源服装、源场景、源水印、源字幕全部不继承。",
+      "三幕场景全部重绘为 EVA 赛博风（第三新东京市 / NERV 设施 / EVA 机库 / MAGI 终端 / A.T. 力场图形语言）；V01 的网球实景改为 NERV 屋顶训练场，V02 的黑棚改为 EVA 机库同步舞台，V03 的 Y2K 亮片/报纸背景改为 EVA 赛博色块与全息界面的快切棚。",
+      "V01 镜头 1 的两句原口播改为真希波语气的中文台词（前辈，你在干嘛？ / 拍我呀～）；V02、V03 源曲保留不变，只作 fully_copy 音轨。",
+      "V02 的单镜长舞沿 125 BPM 每 6 拍切碎为两段（SEG04–SEG05：0–2.88 / 2.88–5.76 / 5.76–8.64 / 8.64–11.52 / 11.52–14.40 / 14.40–17.485s），两段各绑定 24fps 源片切片 <Video 1> 逐拍完整还原动作；段间用甩发软切、手臂下扫→平展、扶发→抱头、叉腰定点、双臂前伸→上扫一处扶发接力与同拍换机位替代硬切。",
+      "V03 的 23 个源微镜按背景主题合并为 4 个执行 Job（SEG06–SEG09），Job 内保留源硬切点与微切时序；精确两帧色闪、RGB 扫光、故障色块与末端压黑在提示词中写为可见快切观感，不宣称逐帧复现。"
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "V01",
+      "file": "assets/videos/V01_source.mp4",
+      "sha256": "f64920d7b92f6f3cd42765c3a0df675d8583a105c9eaaac9eacac95c1091fa6d",
+      "duration": 18.158,
+      "fps": 30,
+      "audio_duration": 18.158,
+      "shots": [
+        {
+          "shot_id": "V01-SH01",
+          "start": 0.0,
+          "end": 4.5,
+          "kind": "normal",
+          "evidence": "俯拍 POV：蓝色网球场跪坐，蓝白网球背心短裙、白球拍在右下；左侧入画黄裙白袜者（仅躯干/手局部，无正脸）；0.6–1.4s 抬头抬手理耳发并开口，约 1.0s 字幕“老师你在干嘛”，约 2.4s 字幕“拍照啊”；1.4–4.5s 她手抚颈侧、仰头看向镜头互动。",
+          "confidence": 0.95
+        },
+        {
+          "shot_id": "V01-SH02",
+          "start": 4.5,
+          "end": 8.833333,
+          "kind": "normal",
+          "evidence": "低机位中景、逆光蓝天+绿网围栏；全身站立，仰头用透明水瓶喝水，然后放下瓶、正面看镜头，发丝被风吹动。",
+          "confidence": 0.95
+        },
+        {
+          "shot_id": "V01-SH03",
+          "start": 8.833333,
+          "end": 11.366667,
+          "kind": "normal",
+          "evidence": "中近景：双手持白球拍横于腰前，直视镜头，身体微侧，背景为户外绿网与白墙。",
+          "confidence": 0.95
+        },
+        {
+          "shot_id": "V01-SH04",
+          "start": 11.366667,
+          "end": 13.966667,
+          "kind": "normal",
+          "evidence": "半身偏侧：球拍扛在肩/持拍转身，回头对镜头闭眼笑，背景白墙有“ACE/Wilson”字样与彩条。",
+          "confidence": 0.95
+        },
+        {
+          "shot_id": "V01-SH05",
+          "start": 13.966667,
+          "end": 16.333333,
+          "kind": "normal",
+          "evidence": "中近景：球拍搭在右肩，正面看镜头，风吹发丝，背景为城市楼群与网球场围栏。",
+          "confidence": 0.95
+        },
+        {
+          "shot_id": "V01-SH06",
+          "start": 16.333333,
+          "end": 18.158,
+          "kind": "normal",
+          "evidence": "近景：双手横持球拍于胸前，歪头微笑收尾，绿色围栏与蓝天背景；18.133s 视频末帧，容器 18.158s。",
+          "confidence": 0.95
+        }
+      ]
+    },
+    {
+      "source_id": "V02",
+      "file": "assets/videos/V02_source.mp4",
+      "sha256": "56a4002319ff177bc0c79185b2e44ff2963105e1d7ac5d298d9cacc3762cffa4",
+      "duration": 17.485,
+      "fps": 30,
+      "audio_duration": 17.485,
+      "shots": [
+        {
+          "shot_id": "V02-SH01",
+          "start": 0.0,
+          "end": 17.485,
+          "kind": "continuous_take",
+          "evidence": "黑幕影棚、镜面白色反光地面、固定正面全身机位，无实拍切镜；17.4s 硬切黑。0.00 抬腿跳起单臂上举→0.25–1.25 弹跳摆臂→1.5 抬膝双手举→1.75 双手高举头侧→2.0–2.5 前屈双手扶膝、长发垂落→2.6–2.85 甩发运动模糊+高光漂白闪切感→2.85 起身正面站定甩发→3.25–5.5 侧步/单臂举过头顶指天、摆胯踢腿；5.75–7.25 双臂侧平展开左右摇摆；7.5–8.0 手放下；8.0–9.0 手扶头/发摆胯；9.25–9.75 双手举到头两侧摇摆；10.0–11.0 单手举过头甩发；11.25–12.25 叉腰摆胯；12.5–13.75 伸手/摆臂踢腿；14.0–15.0 双臂前伸/上抬；15.25–16.0 甩发张臂；16.25 背对镜头甩发；16.5–16.75 转身甩发；17.0–17.25 高踢腿/跳跃；17.4 硬切黑。",
+          "confidence": 0.92,
+          "motion_phrases": [
+            {
+              "phrase_id": "V02-P01",
+              "kind": "body_motion",
+              "start": 0.0,
+              "end": 1.95,
+              "description": "开场跳起单臂上举→弹跳摆臂→抬膝双手举→双手高举头侧",
+              "confidence": 0.9
+            },
+            {
+              "phrase_id": "V02-P02",
+              "kind": "body_motion",
+              "start": 1.95,
+              "end": 3.25,
+              "description": "前屈扶膝长发垂落→2.6–2.85 高速甩发→起身甩发站定",
+              "confidence": 0.9
+            },
+            {
+              "phrase_id": "V02-P03",
+              "kind": "body_motion",
+              "start": 3.25,
+              "end": 5.75,
+              "description": "侧步、单臂举过头顶指天、摆胯踢腿，重心左右切换",
+              "confidence": 0.88
+            },
+            {
+              "phrase_id": "V02-P04",
+              "kind": "body_motion",
+              "start": 5.75,
+              "end": 9.0,
+              "description": "双臂侧平展开左右摇摆并交替踢腿→手放下→手扶头发摆胯",
+              "confidence": 0.88
+            },
+            {
+              "phrase_id": "V02-P05",
+              "kind": "body_motion",
+              "start": 9.0,
+              "end": 12.25,
+              "description": "双手举到头两侧摇摆→单手举过头甩发→叉腰摆胯",
+              "confidence": 0.88
+            },
+            {
+              "phrase_id": "V02-P06",
+              "kind": "body_motion",
+              "start": 12.25,
+              "end": 15.0,
+              "description": "伸手摆臂踢腿→双臂前伸上抬",
+              "confidence": 0.85
+            },
+            {
+              "phrase_id": "V02-P07",
+              "kind": "body_motion",
+              "start": 15.0,
+              "end": 17.485,
+              "description": "甩发张臂→背对镜头甩发→转身甩发→高踢腿/跳跃→硬切黑",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "V03",
+      "file": "assets/videos/V03_source.mp4",
+      "sha256": "4dfd8ad110ee2204116bb04236d79a7fa7d29e4a2b96d00a5a14d9cbfc89e979",
+      "duration": 15.042,
+      "fps": 24,
+      "audio_duration": 15.042,
+      "shots": [
+        {
+          "shot_id": "V03-SH01",
+          "start": 0.0,
+          "end": 0.166667,
+          "kind": "micro_cut",
+          "evidence": "紫/粉亮片背景，躺/坐姿近景，脸旁 V 字手势。",
+          "confidence": 0.9
+        },
+        {
+          "shot_id": "V03-SH02",
+          "start": 0.166667,
+          "end": 0.333333,
+          "kind": "micro_cut",
+          "evidence": "紫/粉亮片背景，手指指向镜头。",
+          "confidence": 0.9
+        },
+        {
+          "shot_id": "V03-SH03",
+          "start": 0.333333,
+          "end": 0.5,
+          "kind": "micro_cut",
+          "evidence": "坐姿，白色外套从肩头滑落。",
+          "confidence": 0.85
+        },
+        {
+          "shot_id": "V03-SH04",
+          "start": 0.5,
+          "end": 0.666667,
+          "kind": "micro_cut",
+          "evidence": "身体前倾凑近镜头，脸旁 V 字。",
+          "confidence": 0.85
+        },
+        {
+          "shot_id": "V03-SH05",
+          "start": 0.666667,
+          "end": 0.833333,
+          "kind": "micro_cut",
+          "evidence": "V 字手势 + 吐舌。",
+          "confidence": 0.85
+        },
+        {
+          "shot_id": "V03-SH06",
+          "start": 0.833333,
+          "end": 1.916667,
+          "kind": "normal",
+          "evidence": "银色锡纸/全息反光背景贴脸大特写：翻白眼吐舌，随后手指伸向镜头戳镜（约 1.6–1.9s）。",
+          "confidence": 0.93
+        },
+        {
+          "shot_id": "V03-SH07",
+          "start": 1.916667,
+          "end": 3.0,
+          "kind": "normal",
+          "evidence": "薄荷绿英文报纸印花背景全身侧身站立，回眸看镜头、手扶腰。",
+          "confidence": 0.93
+        },
+        {
+          "shot_id": "V03-SH08",
+          "start": 3.0,
+          "end": 3.333333,
+          "kind": "normal",
+          "evidence": "失焦甩镜：薄荷绿报纸背景被快速横甩成运动模糊，人物化为拖影。",
+          "confidence": 0.9
+        },
+        {
+          "shot_id": "V03-SH09",
+          "start": 3.333333,
+          "end": 3.916667,
+          "kind": "normal",
+          "evidence": "黑白/薄荷绿报纸印花背景近景回眸。",
+          "confidence": 0.9
+        },
+        {
+          "shot_id": "V03-SH10",
+          "start": 3.916667,
+          "end": 4.583333,
+          "kind": "normal",
+          "evidence": "粉紫→蓝网格背景，全身迈步向前，左右出现 4 个克隆并排拖影。",
+          "confidence": 0.93
+        },
+        {
+          "shot_id": "V03-SH11",
+          "start": 4.583333,
+          "end": 5.5,
+          "kind": "normal",
+          "evidence": "粉紫/青绿纯色背景切换，全身原地转圈。",
+          "confidence": 0.9
+        },
+        {
+          "shot_id": "V03-SH12",
+          "start": 5.5,
+          "end": 5.666667,
+          "kind": "micro_cut",
+          "evidence": "银色全息旋涡转场（1–2 帧过渡）。",
+          "confidence": 0.85
+        },
+        {
+          "shot_id": "V03-SH13",
+          "start": 5.666667,
+          "end": 6.5,
+          "kind": "normal",
+          "evidence": "亮粉箔片背景近景：微笑、手贴脸、wink 吐舌。",
+          "confidence": 0.93
+        },
+        {
+          "shot_id": "V03-SH14",
+          "start": 6.5,
+          "end": 7.0,
+          "kind": "normal",
+          "evidence": "紫色双曝光/故障重影。",
+          "confidence": 0.88
+        },
+        {
+          "shot_id": "V03-SH15",
+          "start": 7.0,
+          "end": 9.375,
+          "kind": "normal",
+          "evidence": "银蓝全息蝴蝶翼背景中景：比耶、眨眼、吐舌、双手指镜头等手势连拍。",
+          "confidence": 0.93
+        },
+        {
+          "shot_id": "V03-SH16",
+          "start": 9.375,
+          "end": 9.583333,
+          "kind": "micro_cut",
+          "evidence": "旋转变焦甩模糊（转场）。",
+          "confidence": 0.85
+        },
+        {
+          "shot_id": "V03-SH17",
+          "start": 9.583333,
+          "end": 9.916667,
+          "kind": "normal",
+          "evidence": "眼部大特写，RGB 色散扫光。",
+          "confidence": 0.88
+        },
+        {
+          "shot_id": "V03-SH18",
+          "start": 9.916667,
+          "end": 10.0,
+          "kind": "micro_cut",
+          "evidence": "水晶碎片转场（约 2 帧）。",
+          "confidence": 0.82
+        },
+        {
+          "shot_id": "V03-SH19",
+          "start": 10.0,
+          "end": 11.333333,
+          "kind": "normal",
+          "evidence": "腰腹/手扶腰胯/大腿局部特写，荧光绿/粉/黑故障色块逐段扫过。",
+          "confidence": 0.9
+        },
+        {
+          "shot_id": "V03-SH20",
+          "start": 11.333333,
+          "end": 11.416667,
+          "kind": "micro_cut",
+          "evidence": "绿黑激光故障转场（约 2 帧）。",
+          "confidence": 0.82
+        },
+        {
+          "shot_id": "V03-SH21",
+          "start": 11.416667,
+          "end": 13.333333,
+          "kind": "normal",
+          "evidence": "紫色科幻控制舱：居中坐于弧形控制台后，前景绿色代码/矩阵屏，白紫机械舱背景，歪头眨眼。",
+          "confidence": 0.93
+        },
+        {
+          "shot_id": "V03-SH22",
+          "start": 13.333333,
+          "end": 14.666667,
+          "kind": "normal",
+          "evidence": "抬手握拳、指节朝镜头逼近（手近大远小），拳头略偏画面左侧。",
+          "confidence": 0.92
+        },
+        {
+          "shot_id": "V03-SH23",
+          "start": 14.666667,
+          "end": 15.042,
+          "kind": "normal",
+          "evidence": "张开手掌遮满镜头→末帧压黑。",
+          "confidence": 0.92
+        }
+      ]
+    }
+  ]
+}

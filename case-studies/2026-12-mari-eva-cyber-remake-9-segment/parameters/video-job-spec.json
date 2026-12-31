@@ -1,0 +1,264 @@
+{
+  "schema": "video-job-spec/1",
+  "mode": "motion_transfer",
+  "engine": {
+    "preference": "tela",
+    "fallback": "none",
+    "hybrid": false
+  },
+  "output": {
+    "aspect_ratio": "9:16 (Portrait Widescreen)",
+    "megapixels": 1.2,
+    "fps": null,
+    "align": 32
+  },
+  "requires": [
+    "audio",
+    "ref_image",
+    "ref_video"
+  ],
+  "jobs": [
+    {
+      "id": "SEG01",
+      "seconds": 4.5,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 124,
+        "frames": 124,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 5.167
+      },
+      "prompt_chars": 11785,
+      "ref_images": [
+        "assets/images/ref01_mari_pink02.png",
+        "assets/images/seg01_entry_mari_kneel.png"
+      ],
+      "ref_video": "",
+      "audio": [],
+      "seed": 338,
+      "output": "segments/SEG01.mp4"
+    },
+    {
+      "id": "SEG02",
+      "seconds": 4.333333,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 107,
+        "frames": 107,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 4.458
+      },
+      "prompt_chars": 6269,
+      "ref_images": [
+        "assets/images/ref01_mari_pink02.png"
+      ],
+      "ref_video": "",
+      "audio": [],
+      "seed": null,
+      "output": "segments/SEG02.mp4"
+    },
+    {
+      "id": "SEG03",
+      "seconds": 9.324667,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 226,
+        "frames": 226,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 9.417
+      },
+      "prompt_chars": 8922,
+      "ref_images": [
+        "assets/images/ref01_mari_pink02.png"
+      ],
+      "ref_video": "",
+      "audio": [],
+      "seed": null,
+      "output": "segments/SEG03.mp4"
+    },
+    {
+      "id": "SEG04",
+      "seconds": 8.64,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 209,
+        "frames": 209,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.708
+      },
+      "prompt_chars": 12497,
+      "ref_images": [
+        "assets/images/ref01_mari_pink02.png"
+      ],
+      "ref_video": "assets/videos/guides/seg04_guide.mp4",
+      "audio": [
+        "task/audio_cuts/seg04_ref.wav"
+      ],
+      "seed": null,
+      "output": "segments/SEG04.mp4"
+    },
+    {
+      "id": "SEG05",
+      "seconds": 8.845,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 226,
+        "frames": 226,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 9.417
+      },
+      "prompt_chars": 12363,
+      "ref_images": [
+        "assets/images/ref01_mari_pink02.png"
+      ],
+      "ref_video": "assets/videos/guides/seg05_guide.mp4",
+      "audio": [
+        "task/audio_cuts/seg05_ref.wav"
+      ],
+      "seed": null,
+      "output": "segments/SEG05.mp4"
+    },
+    {
+      "id": "SEG06",
+      "seconds": 3.333333,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 90,
+        "frames": 90,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 3.75
+      },
+      "prompt_chars": 11148,
+      "ref_images": [
+        "assets/images/ref01_mari_pink02.png"
+      ],
+      "ref_video": "",
+      "audio": [
+        "task/audio_cuts/seg06_ref.wav"
+      ],
+      "seed": null,
+      "output": "segments/SEG06.mp4"
+    },
+    {
+      "id": "SEG07",
+      "seconds": 3.666667,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 90,
+        "frames": 90,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 3.75
+      },
+      "prompt_chars": 10427,
+      "ref_images": [
+        "assets/images/ref01_mari_pink02.png"
+      ],
+      "ref_video": "",
+      "audio": [
+        "task/audio_cuts/seg07_ref.wav"
+      ],
+      "seed": null,
+      "output": "segments/SEG07.mp4"
+    },
+    {
+      "id": "SEG08",
+      "seconds": 4.333333,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 107,
+        "frames": 107,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 4.458
+      },
+      "prompt_chars": 10204,
+      "ref_images": [
+        "assets/images/ref01_mari_pink02.png"
+      ],
+      "ref_video": "",
+      "audio": [
+        "task/audio_cuts/seg08_ref.wav"
+      ],
+      "seed": null,
+      "output": "segments/SEG08.mp4"
+    },
+    {
+      "id": "SEG09",
+      "seconds": 3.708667,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 90,
+        "frames": 90,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 3.75
+      },
+      "prompt_chars": 8325,
+      "ref_images": [
+        "assets/images/ref01_mari_pink02.png"
+      ],
+      "ref_video": "",
+      "audio": [
+        "task/audio_cuts/seg09_ref.wav"
+      ],
+      "seed": null,
+      "output": "segments/SEG09.mp4"
+    }
+  ],
+  "engines": {
+    "comfyui": {
+      "config": "project.json",
+      "workflow": "workflow.api.json"
+    },
+    "tela": {
+      "config": "project.json",
+      "workflow": "workflow.api.json",
+      "checkpoint": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "quant": "dit=int8,vae-video-dec=int8",
+      "vram_budget": null
+    }
+  }
+}

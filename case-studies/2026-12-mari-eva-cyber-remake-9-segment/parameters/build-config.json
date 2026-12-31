@@ -1,0 +1,396 @@
+{
+  "schema": "build-config/v1",
+  "name": "20261231_motion_transfer_mari_eva_cyber_remake_v01",
+  "mode": "motion_transfer",
+  "workflows": [
+    {
+      "file": "workflow.api.json",
+      "source": "skillpack://templates/tela/tela-video-ref2va.json",
+      "aliases": [
+        "workflow_first.api.json"
+      ],
+      "expect_output": "1"
+    }
+  ],
+  "scenes": {
+    "from": "segment_plan",
+    "file": "task/segment-plan.json",
+    "prompt_file": "prompts/seg{nn}.md",
+    "overrides": {
+      "SEG01": {
+        "ref_files": [
+          "assets/images/ref01_mari_pink02.png"
+        ],
+        "source_start": 0.0,
+        "seed": 338
+      },
+      "SEG02": {
+        "ref_files": [
+          "assets/images/ref01_mari_pink02.png"
+        ],
+        "source_start": 4.5
+      },
+      "SEG03": {
+        "ref_files": [
+          "assets/images/ref01_mari_pink02.png"
+        ],
+        "source_start": 8.833333
+      },
+      "SEG04": {
+        "ref_files": [
+          "assets/images/ref01_mari_pink02.png"
+        ],
+        "source_start": 0.0,
+        "audio_file": "task/audio_cuts/seg04_ref.wav",
+        "video_ref": "assets/videos/guides/seg04_guide.mp4"
+      },
+      "SEG05": {
+        "ref_files": [
+          "assets/images/ref01_mari_pink02.png"
+        ],
+        "source_start": 8.64,
+        "audio_file": "task/audio_cuts/seg05_ref.wav",
+        "video_ref": "assets/videos/guides/seg05_guide.mp4"
+      },
+      "SEG06": {
+        "ref_files": [
+          "assets/images/ref01_mari_pink02.png"
+        ],
+        "source_start": 0.0,
+        "audio_file": "task/audio_cuts/seg06_ref.wav"
+      },
+      "SEG07": {
+        "ref_files": [
+          "assets/images/ref01_mari_pink02.png"
+        ],
+        "source_start": 3.333333,
+        "audio_file": "task/audio_cuts/seg07_ref.wav"
+      },
+      "SEG08": {
+        "ref_files": [
+          "assets/images/ref01_mari_pink02.png"
+        ],
+        "source_start": 7.0,
+        "audio_file": "task/audio_cuts/seg08_ref.wav"
+      },
+      "SEG09": {
+        "ref_files": [
+          "assets/images/ref01_mari_pink02.png"
+        ],
+        "source_start": 11.333333,
+        "audio_file": "task/audio_cuts/seg09_ref.wav"
+      }
+    }
+  },
+  "output": {
+    "aspect_ratio": "9:16 (Portrait Widescreen)",
+    "megapixels": 1.2,
+    "sources": {
+      "aspect_ratio": "package_default",
+      "megapixels": "package_default"
+    },
+    "dir": "segments",
+    "align": 32
+  },
+  "engine": "tela",
+  "engine_selected_by": "explicit",
+  "engine_lock": {
+    "schema": "engine-lock/v2",
+    "policy_version": "engine-lock-policy/v2",
+    "engine": "tela",
+    "locked": true,
+    "selected_by": "explicit",
+    "selected_at": "2026-12-31T01:05:11+08:00",
+    "reason": "用户显式指定 tela",
+    "capability_snapshot_sha256": "35db5b82f89257c4ee7fcfbe1ba83cd2e72242d0d508137851b4e82221531d44",
+    "workflow_sha256": null,
+    "engine_version": "documented-only",
+    "status": "CONFIRMED",
+    "authority": "USER_EXPLICIT",
+    "protected": true,
+    "probe": {
+      "state": "NOT_RUN",
+      "checked_at": null,
+      "result": null,
+      "evidence": [],
+      "engine_version": "documented-only",
+      "capability_snapshot_sha256": "35db5b82f89257c4ee7fcfbe1ba83cd2e72242d0d508137851b4e82221531d44"
+    },
+    "previous_engine": null,
+    "decision_reason": null,
+    "history": []
+  },
+  "engine_route": {
+    "schema": "engine-route/v1",
+    "engine": "tela",
+    "source": "explicit",
+    "reasons": [
+      "用户显式指定 tela"
+    ],
+    "warnings": [],
+    "gates": {
+      "runtime": {
+        "ok": true,
+        "reason": "",
+        "detail": "0.6.1"
+      },
+      "hardware": {
+        "ok": true,
+        "reason": "",
+        "detail": "NVIDIA GeForce RTX 5080 sm_120"
+      },
+      "weights": {
+        "ok": true,
+        "reason": "",
+        "detail": "minimax-h3-ref2va-nvfp4.safetensors"
+      },
+      "templates": {
+        "ok": true,
+        "reason": "",
+        "detail": "tela-video-ref2va.json"
+      }
+    },
+    "tela_ready": true,
+    "ask_user": false
+  },
+  "video_workflow": "workflow.api.json",
+  "video_map": {
+    "prompt": {
+      "node": "1",
+      "field": "prompt"
+    },
+    "seed": {
+      "node": "1",
+      "field": "seed"
+    },
+    "seconds": {
+      "node": "1",
+      "field": "frames",
+      "source": "seconds",
+      "transform": "seconds_to_frames_17k5"
+    },
+    "video_output": {
+      "node": "1"
+    },
+    "width": {
+      "node": "1",
+      "field": "width"
+    },
+    "height": {
+      "node": "1",
+      "field": "height"
+    },
+    "image_input": {
+      "node": "1",
+      "field": "ref_image_{i}",
+      "placeholder_field": "ref_image_{i}",
+      "slots": 8
+    },
+    "audio_input": {
+      "node": "1",
+      "field": "ref_audio_0"
+    },
+    "video_input": {
+      "node": "1",
+      "field": "ref_video_0"
+    },
+    "pins": {
+      "node": "1",
+      "field": "pins",
+      "source": "pins"
+    }
+  },
+  "capabilities": {
+    "image_slots": 8,
+    "audio_input": "supported",
+    "video_input": "supported",
+    "aspect_ratio": {
+      "status": "adjustable",
+      "values": [
+        "9:16 (Portrait Widescreen)",
+        "16:9 (Landscape Widescreen)",
+        "1:1 (Square)"
+      ]
+    },
+    "megapixels": {
+      "status": "adjustable",
+      "range": {
+        "min": 0.1,
+        "step": 0.01
+      },
+      "recommended_max": 1.0,
+      "recommended_basis": "16GB RTX 5080 / 1.0MP / 736x1344 / 328 帧实测峰值 14.99GB"
+    },
+    "fps": {
+      "status": "fixed",
+      "values": [
+        24
+      ]
+    },
+    "duration": {
+      "status": "adjustable",
+      "max_seconds": 27.125,
+      "single_pass_frames": 651,
+      "windowed_long_video": true
+    },
+    "subtitles": "supported",
+    "dialogue_audio": "supported"
+  },
+  "max_segment_seconds": 600.0,
+  "defaults": {
+    "fps": 24
+  },
+  "execution_policy": {
+    "tela_transport": "cli",
+    "tela_bin": "",
+    "tela_models": "",
+    "tela_workdir": ""
+  },
+  "postprocess": {
+    "trim_to_target": true,
+    "segments": {
+      "SEG01": {
+        "target_seconds": 4.5,
+        "generation_frames": 124,
+        "generation_fps": 24,
+        "generation_seconds": 5.166667,
+        "trim_to_target": true,
+        "trim_frames": 108,
+        "delivered_seconds": 4.5,
+        "grid_headroom_seconds": 0.666667
+      },
+      "SEG02": {
+        "target_seconds": 4.333333,
+        "generation_frames": 107,
+        "generation_fps": 24,
+        "generation_seconds": 4.458333,
+        "trim_to_target": true,
+        "trim_frames": 104,
+        "delivered_seconds": 4.333333,
+        "grid_headroom_seconds": 0.125
+      },
+      "SEG03": {
+        "target_seconds": 9.324667,
+        "generation_frames": 226,
+        "generation_fps": 24,
+        "generation_seconds": 9.416667,
+        "trim_to_target": true,
+        "trim_frames": 224,
+        "delivered_seconds": 9.333333,
+        "grid_headroom_seconds": 0.092
+      },
+      "SEG04": {
+        "target_seconds": 8.64,
+        "generation_frames": 209,
+        "generation_fps": 24,
+        "generation_seconds": 8.708333,
+        "trim_to_target": true,
+        "trim_frames": 207,
+        "delivered_seconds": 8.625,
+        "grid_headroom_seconds": 0.068333
+      },
+      "SEG05": {
+        "target_seconds": 8.845,
+        "generation_frames": 226,
+        "generation_fps": 24,
+        "generation_seconds": 9.416667,
+        "trim_to_target": true,
+        "trim_frames": 212,
+        "delivered_seconds": 8.833333,
+        "grid_headroom_seconds": 0.571667
+      },
+      "SEG06": {
+        "target_seconds": 3.333333,
+        "generation_frames": 90,
+        "generation_fps": 24,
+        "generation_seconds": 3.75,
+        "trim_to_target": true,
+        "trim_frames": 80,
+        "delivered_seconds": 3.333333,
+        "grid_headroom_seconds": 0.416667
+      },
+      "SEG07": {
+        "target_seconds": 3.666667,
+        "generation_frames": 90,
+        "generation_fps": 24,
+        "generation_seconds": 3.75,
+        "trim_to_target": true,
+        "trim_frames": 88,
+        "delivered_seconds": 3.666667,
+        "grid_headroom_seconds": 0.083333
+      },
+      "SEG08": {
+        "target_seconds": 4.333333,
+        "generation_frames": 107,
+        "generation_fps": 24,
+        "generation_seconds": 4.458333,
+        "trim_to_target": true,
+        "trim_frames": 104,
+        "delivered_seconds": 4.333333,
+        "grid_headroom_seconds": 0.125
+      },
+      "SEG09": {
+        "target_seconds": 3.708667,
+        "generation_frames": 90,
+        "generation_fps": 24,
+        "generation_seconds": 3.75,
+        "trim_to_target": true,
+        "trim_frames": 89,
+        "delivered_seconds": 3.708333,
+        "grid_headroom_seconds": 0.041333
+      }
+    }
+  },
+  "parameters": {
+    "schema_version": "parameter-ledger/v1",
+    "project": {
+      "loras": [
+        {
+          "file": "pika_h3_flex_ref2va_v1_bf16.safetensors",
+          "strength": 1.0,
+          "mode": "fold"
+        }
+      ]
+    },
+    "jobs": {
+      "SEG04": {
+        "loras": [
+          {
+            "file": "pika_h3_flex_ref2va_v1_bf16.safetensors",
+            "strength": 1.0,
+            "mode": "fold"
+          },
+          {
+            "file": "DANCE-minimax-h3.safetensors",
+            "strength": 0.85,
+            "mode": "branch"
+          },
+          {
+            "file": "舞蹈卡点滑块.safetensors",
+            "strength": 1.5,
+            "mode": "branch"
+          }
+        ]
+      },
+      "SEG05": {
+        "loras": [
+          {
+            "file": "pika_h3_flex_ref2va_v1_bf16.safetensors",
+            "strength": 1.0,
+            "mode": "fold"
+          },
+          {
+            "file": "DANCE-minimax-h3.safetensors",
+            "strength": 0.85,
+            "mode": "branch"
+          },
+          {
+            "file": "舞蹈卡点滑块.safetensors",
+            "strength": 1.5,
+            "mode": "branch"
+          }
+        ]
+      }
+    }
+  }
+}

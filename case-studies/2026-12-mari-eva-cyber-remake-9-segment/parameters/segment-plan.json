@@ -1,0 +1,283 @@
+{
+  "schema_version": "segment-plan/v1",
+  "generated_from": {
+    "file": "master/transfer-plan.json",
+    "sha256": "59b19700c55623d27ca251a7eab59052046bbc3f6f1bb3d4425f26f8f968693c",
+    "unit": "真希波 EVA 赛博三幕翻拍：9 段 Tela Ref2VA 成片（V02 两段长舞 + 源视频动作引导）",
+    "sequence": "master/motion-sequence.json",
+    "source_video": null,
+    "source_asset_id": null
+  },
+  "segments": [
+    {
+      "id": "SEG01",
+      "seconds": 4.5,
+      "source": "V01",
+      "source_start": 0.0,
+      "source_end": 4.5,
+      "prompt_file": "prompts/seg01.md",
+      "sequence_ids": [
+        "MS01"
+      ],
+      "handoff_in": "高位俯拍 POV：真希波双膝并拢跪坐、坐回脚跟，躯干直立，双臂自然垂在身侧，头转向画面左看画外、闭唇平静；右下角斜放白框红边球拍，画面左缘尚无机械臂入画。",
+      "handoff_out": "真希波保持原跪坐，左手（画面右）停在左颈侧、眼睛看镜头、闭唇微微一笑，发梢被风吹起；4.500s 硬切。",
+      "continuity_anchor": "全片开场：高位俯拍 POV 下真希波在 NERV 屋顶蓝色球场中央偏右双膝并拢跪坐、坐回脚跟，躯干直立，双手垂在身侧、头转向画面左看画外，右下角斜放白框红边球拍。",
+      "claim": "reconstructed",
+      "status": "planned",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "none",
+        "rationale": {
+          "visual_problem": "把 V01 镜头 1 的高位俯拍 POV 网球写真改写成 NERV 屋顶训练场，同时保留两句画外音（她本人与镜头外前辈）、闭唇不开口的表演，以及两句结束后约 0.45s 的静默吐舌反差。",
+          "why_this_mode": "Tela Ref2VA 以 <Picture 1> 锁身份与服装、以本地图生图派生的 <Picture 2> 软参考锁开场高位俯拍、双膝跪坐姿势与构图；单镜 4.5s 的动作、画外音与静默吐舌由文字写清，台词由 H3 原生音频生成。",
+          "why_keyframes": "单镜单景，开场姿势用本地图生图派生的 <Picture 2> 软参考引导，不需要首尾帧硬关键帧。",
+          "why_not_others": "不绑 <Video 1>：要改身份、服装、场景、道具与台词，源视频仅作离线证据；V01 源口播无法只改台词，故不绑源音轨。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "reason": "单镜俯拍互动，动作只有左手抬到耳后别发、滑到颈侧、两句画外音与静默吐舌；开场姿势已由本地图生图派生 <Picture 2> 软参考补齐，不需要额外预演序列。"
+      }
+    },
+    {
+      "id": "SEG02",
+      "seconds": 4.333333,
+      "source": "V01",
+      "source_start": 4.5,
+      "source_end": 8.833333,
+      "prompt_file": "prompts/seg02.md",
+      "sequence_ids": [
+        "MS02"
+      ],
+      "handoff_in": "低机位逆光全身：真希波站在蓝色球场中央，右手持一支透明水瓶垂在胸前，看向前方，蓝天与全息围栏在身后。",
+      "handoff_out": "水瓶已放到腰侧，真希波正面看镜头，长发被风吹向画面左侧；8.833s 硬切。",
+      "continuity_anchor": "同一 NERV 屋顶蓝色球场与全息围栏，换成低机位逆光全身。",
+      "claim": "reconstructed",
+      "status": "planned",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "none",
+        "rationale": {
+          "visual_problem": "把 V01 镜头 2 的低机位逆光仰拍喝水改写成 NERV 屋顶逆光蓝天与全息围栏，动作是仰头喝水→放下→看镜头微晃。",
+          "why_this_mode": "单镜 4.333s，Ref2VA 文字可完整描述；无需视频或关键帧。",
+          "why_keyframes": "单镜单景，无首尾帧需求。",
+          "why_not_others": "无源音轨需求（H3 原生音频续接第一幕 HUD 环境声与新配乐）；源人物/白裙/网球场不继承。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "reason": "单镜连贯动作（举瓶—喝水—放下—看镜头），文字时间轴足够。"
+      }
+    },
+    {
+      "id": "SEG03",
+      "seconds": 9.324667,
+      "source": "V01",
+      "source_start": 8.833333,
+      "source_end": 18.158,
+      "prompt_file": "prompts/seg03.md",
+      "sequence_ids": [
+        "MS03"
+      ],
+      "handoff_in": "中近景：真希波正面站立，双手刚握住球拍两端准备横在腰前；背景为 NERV 白色设备墙与彩色警示斜纹。",
+      "handoff_out": "近景：真希波双手横抱球拍于胸前、歪头看镜头微笑，发丝垂落肩前；画面到 V01 末帧 18.158s 结束。",
+      "continuity_anchor": "同一 NERV 屋顶球场白墙与全息围栏，进入完整节拍的 EVA 赛博配乐。",
+      "claim": "reconstructed",
+      "status": "planned",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "none",
+        "rationale": {
+          "visual_problem": "四镜连切写真收尾（持拍正面→扛拍转身回头笑→搭肩风发→胸前抱拍歪头收尾），必须保留 11.367 / 13.967 / 16.333s 三个内部硬切点。",
+          "why_this_mode": "单 Job 9.325s（224 帧）内用 [Shot 1]–[Shot 4] 与 At MM:SS.mmm 写清内部硬切；Ref2VA 支持单段多镜时间轴。",
+          "why_keyframes": "四镜均为中近景写真，不需要首尾帧。",
+          "why_not_others": "拆成 4 个 Job 会更精确但增加 3 段音频接缝；四镜同场景同光，一个 Job 的 H3 原生配乐可连续铺满。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "reason": "四镜均为简单写真动作，文字与时间码足够。"
+      }
+    },
+    {
+      "id": "SEG04",
+      "seconds": 8.64,
+      "source": "V02",
+      "source_start": 0.0,
+      "source_end": 8.64,
+      "prompt_file": "prompts/seg04.md",
+      "sequence_ids": [
+        "MS04"
+      ],
+      "handoff_in": "EVA 机库同步舞台，正面全身：真希波站在白色反光地面中央、正面对镜头、双脚并立、双手垂在身侧。",
+      "handoff_out": "真希波右手停在太阳穴发间、头微侧、胯顶向一侧的扶发定格；8.640s 段末硬切到更近的正面机位，下一段从手指在发间继续向下捋发接住。",
+      "continuity_anchor": "EVA 机库同步舞台：黑色环幕、白色镜面反光地面、紫色/橙色/荧光绿轮廓光、A.T. 力场六边形投影。",
+      "claim": "reconstructed",
+      "status": "planned",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "在 EVA 机库同步舞台复刻 V02 前 8.64s 连续舞蹈（起跳→弹跳→前屈甩发→贴地仰拍起身指天踢腿→前左三分之四平展摆臂踢腿→扶发摆胯定格），源曲 0.000–8.640s 逐拍对齐。",
+          "why_this_mode": "Tela Ref2VA + <Audio 1> fully_copy + <Video 1> 24fps 源片切片动作引导（0–8.64s，207 帧单窗）；DANCE 与卡点 LoRA 同开，逐拍动作交给 <Video 1>。",
+          "why_keyframes": "不需要：<Video 1> 提供逐拍动作与节奏，<Picture 1> 提供身份与服装。",
+          "why_not_others": "段内 3 个机位（正面全身→贴地仰拍→前左三分之四）在同一次生成里按拍点硬切衔接，不再拆成 3 个独立 Job；段尾手在太阳穴发间定格，下一段 SEG05 从扶发近正面接续。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "reason": "源动作由 <Video 1> 24fps 源片切片逐拍引导，不需要额外动作预演。"
+      }
+    },
+    {
+      "id": "SEG05",
+      "seconds": 8.845,
+      "source": "V02",
+      "source_start": 8.64,
+      "source_end": 17.485,
+      "prompt_file": "prompts/seg05.md",
+      "sequence_ids": [
+        "MS05"
+      ],
+      "handoff_in": "真希波右手在太阳穴发间、头微侧、胯顶一侧；正面稍近机位、全身入画，手指开始向下捋发。",
+      "handoff_out": "17.25s 高踢腿/跳跃峰值在 17.40s 硬切黑，17.40–17.485s 全黑接源音频尾音；第二幕结束。",
+      "continuity_anchor": "同一 EVA 机库同步舞台；正面稍近→正面略低→略高更宽三个机位。",
+      "claim": "reconstructed",
+      "status": "planned",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "cut",
+        "rationale": {
+          "visual_problem": "复刻 V02 后 8.845s 连续舞蹈（正面稍近扶发→双手抱头摇摆→过顶甩发→叉腰定点→正面略低叉腰摆胯、斜前伸臂、摆臂侧踢、双手直伸逼镜→略高更宽上扫甩发、背身转身甩发、高踢腿→17.40s 硬切黑），源曲 8.640–17.485s 逐拍对齐。",
+          "why_this_mode": "Tela Ref2VA + <Audio 1> fully_copy + <Video 1> 24fps 源片切片动作引导（8.64–17.485s，212 帧单窗）；DANCE 与卡点 LoRA 同开。",
+          "why_keyframes": "不需要：<Video 1> 提供逐拍动作与节奏，<Picture 1> 提供身份与服装。",
+          "why_not_others": "段内 3 个机位（正面稍近带强逆光→正面略低→略高更宽带极慢推近）在同一次生成里按拍点硬切衔接；段尾保留源 17.40s 硬切黑与 0.085s 音频尾。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "reason": "源动作由 <Video 1> 24fps 源片切片逐拍引导，不需要额外动作预演。"
+      }
+    },
+    {
+      "id": "SEG06",
+      "seconds": 3.333333,
+      "source": "V03",
+      "source_start": 0.0,
+      "source_end": 3.333333,
+      "prompt_file": "prompts/seg06.md",
+      "sequence_ids": [
+        "MS06"
+      ],
+      "handoff_in": "紫粉 A.T. 力场六边形光纹背景，贴脸近景：真希波右手在脸旁比 V，直视镜头。",
+      "handoff_out": "薄荷绿 MAGI 代码雨背景被横甩成运动模糊，人物拖影未定。",
+      "continuity_anchor": "EVA 赛博快剪棚：紫粉 A.T. 力场六边形光纹背景 → 银色全息膜 → 薄荷绿 MAGI 代码雨背景 → 横甩模糊。",
+      "claim": "reconstructed",
+      "status": "planned",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "none",
+        "rationale": {
+          "visual_problem": "复刻 V03 开场：0.00–0.83s 紫粉亮片背景 5 连切微镜 → 0.83–1.92s 银色锡纸贴脸鬼脸与手指戳镜 → 1.92–3.00s 薄荷绿报纸全身回眸 → 3.00–3.33s 失焦横甩。全部背景改写为 EVA 赛博图形（A.T. 力场六边形光纹、全息膜、MAGI 代码雨）。",
+          "why_this_mode": "80 帧（3.333s）单窗；内部 7 个硬切点按 [Shot 1]–[Shot 7] 时间码写清；源音轨前 3.333s 对齐。",
+          "why_keyframes": "不需要。",
+          "why_not_others": "不绑视频：人物/服装/背景全部重绘，微切密度靠提示词时间码与快速动作表达；源片 0–0.83s 五连切为 0.167s 一切，提示词逐一写出五个微镜。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "reason": "微镜以贴脸手势为主，无多人调度；文字逐镜写清。"
+      }
+    },
+    {
+      "id": "SEG07",
+      "seconds": 3.666667,
+      "source": "V03",
+      "source_start": 3.333333,
+      "source_end": 7.0,
+      "prompt_file": "prompts/seg07.md",
+      "sequence_ids": [
+        "MS07"
+      ],
+      "handoff_in": "薄荷绿 MAGI 代码雨背景近景回眸（承接 3.333s 甩镜落定）。",
+      "handoff_out": "紫色重影近景，人物轮廓开始收束。",
+      "continuity_anchor": "同一 EVA 赛博快剪棚，背景按节拍从代码雨→A.T. 力场网格→纯色光卡→亮粉全息箔→紫色故障重影切换。",
+      "claim": "reconstructed",
+      "status": "planned",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "none",
+        "rationale": {
+          "visual_problem": "复刻 V03 3.33–7.0s：代码雨近景回眸 → 粉紫→蓝网格全身迈步与 4 个克隆拖影 → 纯色背景转圈 → 银色旋涡 → 亮粉箔片近景眨眼吐舌 → 紫色双曝光故障重影。",
+          "why_this_mode": "88 帧（3.667s）单窗；6 个内部硬切/转场；源音轨 3.333–7.0s 对齐。",
+          "why_keyframes": "不需要。",
+          "why_not_others": "不绑视频；克隆与故障重影写为可见的多重影/画面重影瞬间，不承诺精确后期帧。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "reason": "全身步态与转圈动作简单，克隆为后期式重影观感，文字足够。"
+      }
+    },
+    {
+      "id": "SEG08",
+      "seconds": 4.333333,
+      "source": "V03",
+      "source_start": 7.0,
+      "source_end": 11.333333,
+      "prompt_file": "prompts/seg08.md",
+      "sequence_ids": [
+        "MS08"
+      ],
+      "handoff_in": "银蓝 A.T. 力场翼形全息背景，中景：真希波双手抬到肩侧准备比耶。",
+      "handoff_out": "腰腹局部特写：双手停在胯侧，荧光绿/粉/黑故障色块残影覆盖画面。",
+      "continuity_anchor": "同一 EVA 赛博快剪棚，青蓝全息力场翼背景 → 腰部局部 + 荧光绿/粉/黑故障色块 → 绿黑激光。",
+      "claim": "reconstructed",
+      "status": "planned",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "none",
+        "rationale": {
+          "visual_problem": "复刻 V03 7.0–11.333s：银蓝蝴蝶翼背景中景手势连拍 → 旋转甩镜 → 眼部极近 RGB 色散 → 水晶碎片闪切 → 腰腹局部特写配荧光故障色块 → 绿黑激光转场。",
+          "why_this_mode": "104 帧（4.333s）单窗；源音轨 7.0–11.333s 对齐；内部 5 个硬切/转场。",
+          "why_keyframes": "不需要。",
+          "why_not_others": "不绑视频；蝴蝶翼改为 A.T. 力场翼形全息光纹（EVA 语言），眼部特写与故障色块写可见观感。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "reason": "手势与局部动作简单；眼部与腰腹特写不需动作预演。"
+      }
+    },
+    {
+      "id": "SEG09",
+      "seconds": 3.708667,
+      "source": "V03",
+      "source_start": 11.333333,
+      "source_end": 15.042,
+      "prompt_file": "prompts/seg09.md",
+      "sequence_ids": [
+        "MS09"
+      ],
+      "handoff_in": "绿黑激光故障残影中硬切出紫色驾驶舱坐姿中近景：真希波居中坐在弧形控制台后，前景为绿色 MAGI 代码屏。",
+      "handoff_out": "张开的手掌遮满镜头后的全黑画面（约 14.9–15.042s），全片结束。",
+      "continuity_anchor": "紫色 EVA 驾驶舱（MAGI 终端）坐姿中近景，作为全片收尾。",
+      "claim": "reconstructed",
+      "status": "planned",
+      "generation_strategy": {
+        "mode": "ref2va",
+        "motion_bridge": "none",
+        "rationale": {
+          "visual_problem": "复刻 V03 收尾：绿黑激光故障 → 紫色驾驶舱坐姿中近景 → 握拳指节朝镜头推近（手近大远小）→ 张掌遮满镜头 → 压黑结束。",
+          "why_this_mode": "89 帧（3.708s）单窗；源音轨 11.333–15.042s 对齐（约 12.4s 后为控制舱环境声）。",
+          "why_keyframes": "不需要。",
+          "why_not_others": "不绑视频；驾驶舱改为 EVA 紫白机械舱 + MAGI 绿色代码屏，掌心遮镜为片中动作而非后期黑场。"
+        }
+      },
+      "action_previsualization": {
+        "status": "not_required",
+        "reason": "坐姿与手部前伸遮镜，动作简单明确。"
+      }
+    }
+  ]
+}

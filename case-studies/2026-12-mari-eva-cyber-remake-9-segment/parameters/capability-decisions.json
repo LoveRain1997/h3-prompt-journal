@@ -1,0 +1,339 @@
+{
+  "schema": "capability-decisions/v1",
+  "discovery_sha256": "8b7f8eb4bbba4f4419b26acad830c2d53cde6c51e1b906ab7d1dcf803a22d981",
+  "jobs": {
+    "SEG01": {
+      "workflow": {
+        "choice": "tela/workflow_tela_ref2va.api.json",
+        "reason": "锁定 Tela 引擎 + 包内官方 Ref2VA 模板 tela-video-ref2va.json（1.2MP / 9:16 / 24fps，8 图槽 + 1 音频槽，不接 ref_video_0）；本段为纯提示词驱动翻拍，不绑定源视频。"
+      },
+      "model": {
+        "choice": "workflow_native",
+        "reason": "保持锁定 Tela 模板的原生模型档 h3-ref2va-int8：6-step lcm + cfg 1.0 + shift 6/3 + 官方 Pika knots，Pika LoRA 1.0 fold；本段使用 2 张软参考（<Picture 1> 身份与服装、<Picture 2> 仅开场跪坐机位构图），无首尾帧/视频条件，Ref2VA 是唯一匹配路线，不换 FL2VA/I2VA/L2VA 或 pi-H3。",
+        "comparisons": {
+          "h3-ref2va-int8": "候选 h3-ref2va-int8 即本机 Tela Ref2VA 原生 INT8 档，与 workflow_native 一致；其他候选为 FL2VA/pi-H3/ComfyUI 打包 NVFP4（Tela 不认其布局）或未验证路线，会改变已锁定的条件能力与本段参考形态，均不采用。未做视觉 A/B。"
+        }
+      },
+      "sampling": {
+        "choice": "native",
+        "reason": "沿用 Tela Ref2VA 原生采样：lcm 6 步 / cfg 1.0 / shift 6:3 / 官方 knots（1.0,0.972973,0.923077,0.8,0.571429,0.333333,0.0）；无额外 sigma 配方或段级参数覆盖。"
+      },
+      "references": {
+        "choice": "use",
+        "reason": "本段声明 2 张参考：<Picture 1> assets/images/ref01_mari_pink02.png（真希波战损粉色 02 插入服全身）锁身份、发型发色、蓝发箍/头戴装置、红框眼镜、战损插入服与粉红装甲靴，非硬首帧；<Picture 2> assets/images/seg01_entry_mari_kneel.png 为本地图生图派生的 SEG01 开场软参考，只控制高位俯拍机位、双膝跪坐坐回脚跟、躯干直立、双手垂身侧、头看画面左的姿势与右下球拍构图，不主张身份/服装/场景权威，不继承参考图背景与站姿。"
+      },
+      "audio": {
+        "choice": "not_applicable",
+        "reason": "本段不绑定外部 audio_file：第一幕 V01 不用源口播与源歌曲，由 H3 原生生成第一句本人开口中文对白、第二句镜头外前辈画外音、低环境声；提示词明确无配乐，不生成 EVA 赛博配乐。"
+      },
+      "continuity": {
+        "choice": "not_applicable",
+        "reason": "本段为独立 single_pass，目标帧数在单窗上限内；不声明跨 Job 承接或 runtime_refs。SEG01→SEG02 只用干净硬切（高位跪坐近景切低机位逆光全身），后续段界同样只用标准影视硬切或图形匹配，不跨 Job 继承姿态、手位、发丝或机位。"
+      },
+      "lora": {
+        "choice": "use",
+        "reason": "Tela 模板实际加载官方 Pika LoRA（pika_h3_flex_ref2va_v1_bf16.safetensors，fold，强度 1.0）；不新增、不替换、不关闭任何 LoRA。"
+      },
+      "postprocess": {
+        "choice": "use",
+        "reason": "工程共 9 个生成 Job，按顺序合并为一条 V01→V02→V03 三幕竖屏成片（50.685 s）；各段按 postprocess 目标帧裁回设计时长，不烧录字幕。"
+      }
+    },
+    "SEG02": {
+      "workflow": {
+        "choice": "tela/workflow_tela_ref2va.api.json",
+        "reason": "锁定 Tela 引擎 + 包内官方 Ref2VA 模板 tela-video-ref2va.json（1.2MP / 9:16 / 24fps，8 图槽 + 1 音频槽，不接 ref_video_0）；本段为纯提示词驱动翻拍，不绑定源视频。"
+      },
+      "model": {
+        "choice": "workflow_native",
+        "reason": "保持锁定 Tela 模板的原生模型档 h3-ref2va-int8：6-step lcm + cfg 1.0 + shift 6/3 + 官方 Pika knots，Pika LoRA 1.0 fold；本段仅 1 张 <Picture 1> 软参考、无首尾帧/视频条件，Ref2VA 是唯一匹配路线，不换 FL2VA/I2VA/L2VA 或 pi-H3。",
+        "comparisons": {
+          "h3-ref2va-int8": "候选 h3-ref2va-int8 即本机 Tela Ref2VA 原生 INT8 档，与 workflow_native 一致；其他候选为 FL2VA/pi-H3/ComfyUI 打包 NVFP4（Tela 不认其布局）或未验证路线，会改变已锁定的条件能力与本段参考形态，均不采用。未做视觉 A/B。"
+        }
+      },
+      "sampling": {
+        "choice": "native",
+        "reason": "沿用 Tela Ref2VA 原生采样：lcm 6 步 / cfg 1.0 / shift 6:3 / 官方 knots（1.0,0.972973,0.923077,0.8,0.571429,0.333333,0.0）；无额外 sigma 配方或段级参数覆盖。"
+      },
+      "references": {
+        "choice": "use",
+        "reason": "本段声明 1 张参考：<Picture 1> assets/images/ref01_mari_pink02.png（真希波战损粉色 02 插入服全身），只锁身份、发型发色、蓝发箍/头戴装置、红框眼镜、战损插入服与粉红装甲靴，非硬首帧；不继承参考图背景与站姿。"
+      },
+      "audio": {
+        "choice": "not_applicable",
+        "reason": "本段不绑定外部 audio_file：第一幕 V01 不用源口播与源歌曲，由 H3 原生生成真希波中文台词（仅 SEG01 两句 <d> 台词）、环境声与新的 EVA 赛博配乐。"
+      },
+      "continuity": {
+        "choice": "not_applicable",
+        "reason": "本段为独立 single_pass，目标帧数在单窗上限 651 帧内，未声明跨 Job 承接、窗口化或 runtime_refs；段间靠场景/造型/动作承接与硬切设计，不申请额外连续性能力。"
+      },
+      "lora": {
+        "choice": "use",
+        "reason": "Tela 模板实际加载官方 Pika LoRA（pika_h3_flex_ref2va_v1_bf16.safetensors，fold，强度 1.0）；不新增、不替换、不关闭任何 LoRA。"
+      },
+      "postprocess": {
+        "choice": "use",
+        "reason": "工程共 9 个生成 Job，按顺序合并为一条 V01→V02→V03 三幕竖屏成片（50.685 s）；各段按 postprocess 目标帧裁回设计时长，不烧录字幕。"
+      }
+    },
+    "SEG03": {
+      "workflow": {
+        "choice": "tela/workflow_tela_ref2va.api.json",
+        "reason": "锁定 Tela 引擎 + 包内官方 Ref2VA 模板 tela-video-ref2va.json（1.2MP / 9:16 / 24fps，8 图槽 + 1 音频槽，不接 ref_video_0）；本段为纯提示词驱动翻拍，不绑定源视频。"
+      },
+      "model": {
+        "choice": "workflow_native",
+        "reason": "保持锁定 Tela 模板的原生模型档 h3-ref2va-int8：6-step lcm + cfg 1.0 + shift 6/3 + 官方 Pika knots，Pika LoRA 1.0 fold；本段仅 1 张 <Picture 1> 软参考、无首尾帧/视频条件，Ref2VA 是唯一匹配路线，不换 FL2VA/I2VA/L2VA 或 pi-H3。",
+        "comparisons": {
+          "h3-ref2va-int8": "候选 h3-ref2va-int8 即本机 Tela Ref2VA 原生 INT8 档，与 workflow_native 一致；其他候选为 FL2VA/pi-H3/ComfyUI 打包 NVFP4（Tela 不认其布局）或未验证路线，会改变已锁定的条件能力与本段参考形态，均不采用。未做视觉 A/B。"
+        }
+      },
+      "sampling": {
+        "choice": "native",
+        "reason": "沿用 Tela Ref2VA 原生采样：lcm 6 步 / cfg 1.0 / shift 6:3 / 官方 knots（1.0,0.972973,0.923077,0.8,0.571429,0.333333,0.0）；无额外 sigma 配方或段级参数覆盖。"
+      },
+      "references": {
+        "choice": "use",
+        "reason": "本段声明 1 张参考：<Picture 1> assets/images/ref01_mari_pink02.png（真希波战损粉色 02 插入服全身），只锁身份、发型发色、蓝发箍/头戴装置、红框眼镜、战损插入服与粉红装甲靴，非硬首帧；不继承参考图背景与站姿。"
+      },
+      "audio": {
+        "choice": "not_applicable",
+        "reason": "本段不绑定外部 audio_file：第一幕 V01 不用源口播与源歌曲，由 H3 原生生成真希波中文台词（仅 SEG01 两句 <d> 台词）、环境声与新的 EVA 赛博配乐。"
+      },
+      "continuity": {
+        "choice": "not_applicable",
+        "reason": "本段为独立 single_pass，目标帧数在单窗上限 651 帧内，未声明跨 Job 承接、窗口化或 runtime_refs；段间靠场景/造型/动作承接与硬切设计，不申请额外连续性能力。"
+      },
+      "lora": {
+        "choice": "use",
+        "reason": "Tela 模板实际加载官方 Pika LoRA（pika_h3_flex_ref2va_v1_bf16.safetensors，fold，强度 1.0）；不新增、不替换、不关闭任何 LoRA。"
+      },
+      "postprocess": {
+        "choice": "use",
+        "reason": "工程共 9 个生成 Job，按顺序合并为一条 V01→V02→V03 三幕竖屏成片（50.685 s）；各段按 postprocess 目标帧裁回设计时长，不烧录字幕。"
+      }
+    },
+    "SEG04": {
+      "workflow": {
+        "choice": "tela/workflow_tela_ref2va.api.json",
+        "reason": "锁定 Tela 引擎 + 包内官方 Ref2VA 模板 tela-video-ref2va.json（1.2MP / 9:16 / 24fps，8 图槽 + 1 音频槽 + ref_video_0）：本段为 V02 舞蹈翻拍，绑定 24fps 源片切片 <Video 1> 逐拍迁移动作，身份与服装由 <Picture 1> 唯一锚定。"
+      },
+      "model": {
+        "choice": "workflow_native",
+        "reason": "保持锁定 Tela 模板的原生模型档 h3-ref2va-int8：6-step lcm + cfg 1.0 + shift 6/3 + 官方 Pika knots，Pika LoRA 1.0 fold + DANCE 0.85 branch + 舞蹈卡点滑块 1.5 branch（用户要求完整还原舞蹈动作并追问是否使用舞蹈/卡点 LoRA 后确认启用）；本段 1 张 <Picture 1> 软参考 + 1 条 <Video 1> 动作引导，Ref2VA 是唯一匹配路线。",
+        "comparisons": {
+          "h3-ref2va-int8": "候选 h3-ref2va-int8 即本机 Tela Ref2VA 原生 INT8 档，与 workflow_native 一致；其他候选为 FL2VA/pi-H3/ComfyUI 打包 NVFP4（Tela 不认其布局）或未验证路线，会改变已锁定的条件能力与本段参考形态，均不采用。未做视觉 A/B。"
+        }
+      },
+      "sampling": {
+        "choice": "native",
+        "reason": "沿用 Tela Ref2VA 原生采样：lcm 6 步 / cfg 1.0 / shift 6:3 / 官方 knots（1.0,0.972973,0.923077,0.8,0.571429,0.333333,0.0）；无额外 sigma 配方或段级参数覆盖。"
+      },
+      "references": {
+        "choice": "use",
+        "reason": "本段声明 1 张参考：<Picture 1> assets/images/ref01_mari_pink02.png（真希波战损粉色 02 插入服全身），只锁身份、发型发色、蓝发箍/头戴装置、红框眼镜、战损插入服与粉红装甲靴，非硬首帧；不继承参考图背景与站姿。另绑 <Video 1> assets/videos/guides/segXX 提前剪好的 V02 V02 24fps 切片）作动作与节拍权威，只迁移编舞动作，不继承源人物/黑发/棕上衣/牛仔短裤/白袜/黑棚。"
+      },
+      "audio": {
+        "choice": "use",
+        "reason": "本段绑定外部音频 task/audio_cuts/seg04_ref.wav（从 V02 源音轨按采样网格预切的 SEG04 段 48k 立体声切片），作为 fully_copy 交付音轨随 <Audio 1> 注入 ref_audio_0，保留源音乐与源声音节拍。"
+      },
+      "continuity": {
+        "choice": "not_applicable",
+        "reason": "本段为独立 single_pass，目标帧数在单窗上限 651 帧内；两段长舞（SEG04 0–8.64s / SEG05 8.64–17.485s）段内按拍点机位切换、跨段用扶发手在发间的动作接力与文本 handoff 承接，不申请窗口化或 runtime_refs。"
+      },
+      "lora": {
+        "choice": "use",
+        "reason": "Tela 模板加载 Pika LoRA（pika_h3_flex_ref2va_v1_bf16.safetensors，fold，1.0）+ DANCE-minimax-h3.safetensors（branch，0.85，区间 0.7–1.0）+ 舞蹈卡点滑块.safetensors（branch，1.5，区间 1.0–2.0）；task/lora_decision.json 已 approved，用户要求完整还原舞蹈动作后确认。"
+      },
+      "postprocess": {
+        "choice": "use",
+        "reason": "工程共 9 个生成 Job，按顺序合并为一条 V01→V02→V03 三幕竖屏成片（50.685 s）；各段按 postprocess 目标帧裁回设计时长，不烧录字幕。"
+      }
+    },
+    "SEG05": {
+      "workflow": {
+        "choice": "tela/workflow_tela_ref2va.api.json",
+        "reason": "锁定 Tela 引擎 + 包内官方 Ref2VA 模板 tela-video-ref2va.json（1.2MP / 9:16 / 24fps，8 图槽 + 1 音频槽 + ref_video_0）：本段为 V02 舞蹈翻拍，绑定 24fps 源片切片 <Video 1> 逐拍迁移动作，身份与服装由 <Picture 1> 唯一锚定。"
+      },
+      "model": {
+        "choice": "workflow_native",
+        "reason": "保持锁定 Tela 模板的原生模型档 h3-ref2va-int8：6-step lcm + cfg 1.0 + shift 6/3 + 官方 Pika knots，Pika LoRA 1.0 fold + DANCE 0.85 branch + 舞蹈卡点滑块 1.5 branch（用户要求完整还原舞蹈动作并追问是否使用舞蹈/卡点 LoRA 后确认启用）；本段 1 张 <Picture 1> 软参考 + 1 条 <Video 1> 动作引导，Ref2VA 是唯一匹配路线。",
+        "comparisons": {
+          "h3-ref2va-int8": "候选 h3-ref2va-int8 即本机 Tela Ref2VA 原生 INT8 档，与 workflow_native 一致；其他候选为 FL2VA/pi-H3/ComfyUI 打包 NVFP4（Tela 不认其布局）或未验证路线，会改变已锁定的条件能力与本段参考形态，均不采用。未做视觉 A/B。"
+        }
+      },
+      "sampling": {
+        "choice": "native",
+        "reason": "沿用 Tela Ref2VA 原生采样：lcm 6 步 / cfg 1.0 / shift 6:3 / 官方 knots（1.0,0.972973,0.923077,0.8,0.571429,0.333333,0.0）；无额外 sigma 配方或段级参数覆盖。"
+      },
+      "references": {
+        "choice": "use",
+        "reason": "本段声明 1 张参考：<Picture 1> assets/images/ref01_mari_pink02.png（真希波战损粉色 02 插入服全身），只锁身份、发型发色、蓝发箍/头戴装置、红框眼镜、战损插入服与粉红装甲靴，非硬首帧；不继承参考图背景与站姿。另绑 <Video 1> assets/videos/guides/segXX 提前剪好的 V02 V02 24fps 切片）作动作与节拍权威，只迁移编舞动作，不继承源人物/黑发/棕上衣/牛仔短裤/白袜/黑棚。"
+      },
+      "audio": {
+        "choice": "use",
+        "reason": "本段绑定外部音频 task/audio_cuts/seg05_ref.wav（从 V02 源音轨按采样网格预切的 SEG05 段 48k 立体声切片），作为 fully_copy 交付音轨随 <Audio 1> 注入 ref_audio_0，保留源音乐与源声音节拍。"
+      },
+      "continuity": {
+        "choice": "not_applicable",
+        "reason": "本段为独立 single_pass，目标帧数在单窗上限 651 帧内；两段长舞（SEG04 0–8.64s / SEG05 8.64–17.485s）段内按拍点机位切换、跨段用扶发手在发间的动作接力与文本 handoff 承接，不申请窗口化或 runtime_refs。"
+      },
+      "lora": {
+        "choice": "use",
+        "reason": "Tela 模板加载 Pika LoRA（pika_h3_flex_ref2va_v1_bf16.safetensors，fold，1.0）+ DANCE-minimax-h3.safetensors（branch，0.85，区间 0.7–1.0）+ 舞蹈卡点滑块.safetensors（branch，1.5，区间 1.0–2.0）；task/lora_decision.json 已 approved，用户要求完整还原舞蹈动作后确认。"
+      },
+      "postprocess": {
+        "choice": "use",
+        "reason": "工程共 9 个生成 Job，按顺序合并为一条 V01→V02→V03 三幕竖屏成片（50.685 s）；各段按 postprocess 目标帧裁回设计时长，不烧录字幕。"
+      }
+    },
+    "SEG06": {
+      "workflow": {
+        "choice": "tela/workflow_tela_ref2va.api.json",
+        "reason": "锁定 Tela 引擎 + 包内官方 Ref2VA 模板 tela-video-ref2va.json（1.2MP / 9:16 / 24fps，8 图槽 + 1 音频槽，不接 ref_video_0）；本段为纯提示词驱动翻拍，不绑定源视频。"
+      },
+      "model": {
+        "choice": "workflow_native",
+        "reason": "保持锁定 Tela 模板的原生模型档 h3-ref2va-int8：6-step lcm + cfg 1.0 + shift 6/3 + 官方 Pika knots，Pika LoRA 1.0 fold；本段仅 1 张 <Picture 1> 软参考、无首尾帧/视频条件，Ref2VA 是唯一匹配路线，不换 FL2VA/I2VA/L2VA 或 pi-H3。",
+        "comparisons": {
+          "h3-ref2va-int8": "候选 h3-ref2va-int8 即本机 Tela Ref2VA 原生 INT8 档，与 workflow_native 一致；其他候选为 FL2VA/pi-H3/ComfyUI 打包 NVFP4（Tela 不认其布局）或未验证路线，会改变已锁定的条件能力与本段参考形态，均不采用。未做视觉 A/B。"
+        }
+      },
+      "sampling": {
+        "choice": "native",
+        "reason": "沿用 Tela Ref2VA 原生采样：lcm 6 步 / cfg 1.0 / shift 6:3 / 官方 knots（1.0,0.972973,0.923077,0.8,0.571429,0.333333,0.0）；无额外 sigma 配方或段级参数覆盖。"
+      },
+      "references": {
+        "choice": "use",
+        "reason": "本段声明 1 张参考：<Picture 1> assets/images/ref01_mari_pink02.png（真希波战损粉色 02 插入服全身），只锁身份、发型发色、蓝发箍/头戴装置、红框眼镜、战损插入服与粉红装甲靴，非硬首帧；不继承参考图背景与站姿。"
+      },
+      "audio": {
+        "choice": "use",
+        "reason": "本段绑定外部音频 task/audio_cuts/seg06_ref.wav（从 V03 源音轨按采样网格预切的 SEG06 段 48k 立体声切片），作为 fully_copy 交付音轨随 <Audio 1> 注入 ref_audio_0，保留源音乐与源声音节拍。"
+      },
+      "continuity": {
+        "choice": "not_applicable",
+        "reason": "本段为独立 single_pass，目标帧数在单窗上限 651 帧内，未声明跨 Job 承接、窗口化或 runtime_refs；段间靠场景/造型/动作承接与硬切设计，不申请额外连续性能力。"
+      },
+      "lora": {
+        "choice": "use",
+        "reason": "Tela 模板实际加载官方 Pika LoRA（pika_h3_flex_ref2va_v1_bf16.safetensors，fold，强度 1.0）；不新增、不替换、不关闭任何 LoRA。"
+      },
+      "postprocess": {
+        "choice": "use",
+        "reason": "工程共 9 个生成 Job，按顺序合并为一条 V01→V02→V03 三幕竖屏成片（50.685 s）；各段按 postprocess 目标帧裁回设计时长，不烧录字幕。"
+      }
+    },
+    "SEG07": {
+      "workflow": {
+        "choice": "tela/workflow_tela_ref2va.api.json",
+        "reason": "锁定 Tela 引擎 + 包内官方 Ref2VA 模板 tela-video-ref2va.json（1.2MP / 9:16 / 24fps，8 图槽 + 1 音频槽，不接 ref_video_0）；本段为纯提示词驱动翻拍，不绑定源视频。"
+      },
+      "model": {
+        "choice": "workflow_native",
+        "reason": "保持锁定 Tela 模板的原生模型档 h3-ref2va-int8：6-step lcm + cfg 1.0 + shift 6/3 + 官方 Pika knots，Pika LoRA 1.0 fold；本段仅 1 张 <Picture 1> 软参考、无首尾帧/视频条件，Ref2VA 是唯一匹配路线，不换 FL2VA/I2VA/L2VA 或 pi-H3。",
+        "comparisons": {
+          "h3-ref2va-int8": "候选 h3-ref2va-int8 即本机 Tela Ref2VA 原生 INT8 档，与 workflow_native 一致；其他候选为 FL2VA/pi-H3/ComfyUI 打包 NVFP4（Tela 不认其布局）或未验证路线，会改变已锁定的条件能力与本段参考形态，均不采用。未做视觉 A/B。"
+        }
+      },
+      "sampling": {
+        "choice": "native",
+        "reason": "沿用 Tela Ref2VA 原生采样：lcm 6 步 / cfg 1.0 / shift 6:3 / 官方 knots（1.0,0.972973,0.923077,0.8,0.571429,0.333333,0.0）；无额外 sigma 配方或段级参数覆盖。"
+      },
+      "references": {
+        "choice": "use",
+        "reason": "本段声明 1 张参考：<Picture 1> assets/images/ref01_mari_pink02.png（真希波战损粉色 02 插入服全身），只锁身份、发型发色、蓝发箍/头戴装置、红框眼镜、战损插入服与粉红装甲靴，非硬首帧；不继承参考图背景与站姿。"
+      },
+      "audio": {
+        "choice": "use",
+        "reason": "本段绑定外部音频 task/audio_cuts/seg07_ref.wav（从 V03 源音轨按采样网格预切的 SEG07 段 48k 立体声切片），作为 fully_copy 交付音轨随 <Audio 1> 注入 ref_audio_0，保留源音乐与源声音节拍。"
+      },
+      "continuity": {
+        "choice": "not_applicable",
+        "reason": "本段为独立 single_pass，目标帧数在单窗上限 651 帧内，未声明跨 Job 承接、窗口化或 runtime_refs；段间靠场景/造型/动作承接与硬切设计，不申请额外连续性能力。"
+      },
+      "lora": {
+        "choice": "use",
+        "reason": "Tela 模板实际加载官方 Pika LoRA（pika_h3_flex_ref2va_v1_bf16.safetensors，fold，强度 1.0）；不新增、不替换、不关闭任何 LoRA。"
+      },
+      "postprocess": {
+        "choice": "use",
+        "reason": "工程共 9 个生成 Job，按顺序合并为一条 V01→V02→V03 三幕竖屏成片（50.685 s）；各段按 postprocess 目标帧裁回设计时长，不烧录字幕。"
+      }
+    },
+    "SEG08": {
+      "workflow": {
+        "choice": "tela/workflow_tela_ref2va.api.json",
+        "reason": "锁定 Tela 引擎 + 包内官方 Ref2VA 模板 tela-video-ref2va.json（1.2MP / 9:16 / 24fps，8 图槽 + 1 音频槽，不接 ref_video_0）；本段为纯提示词驱动翻拍，不绑定源视频。"
+      },
+      "model": {
+        "choice": "workflow_native",
+        "reason": "保持锁定 Tela 模板的原生模型档 h3-ref2va-int8：6-step lcm + cfg 1.0 + shift 6/3 + 官方 Pika knots，Pika LoRA 1.0 fold；本段仅 1 张 <Picture 1> 软参考、无首尾帧/视频条件，Ref2VA 是唯一匹配路线，不换 FL2VA/I2VA/L2VA 或 pi-H3。",
+        "comparisons": {
+          "h3-ref2va-int8": "候选 h3-ref2va-int8 即本机 Tela Ref2VA 原生 INT8 档，与 workflow_native 一致；其他候选为 FL2VA/pi-H3/ComfyUI 打包 NVFP4（Tela 不认其布局）或未验证路线，会改变已锁定的条件能力与本段参考形态，均不采用。未做视觉 A/B。"
+        }
+      },
+      "sampling": {
+        "choice": "native",
+        "reason": "沿用 Tela Ref2VA 原生采样：lcm 6 步 / cfg 1.0 / shift 6:3 / 官方 knots（1.0,0.972973,0.923077,0.8,0.571429,0.333333,0.0）；无额外 sigma 配方或段级参数覆盖。"
+      },
+      "references": {
+        "choice": "use",
+        "reason": "本段声明 1 张参考：<Picture 1> assets/images/ref01_mari_pink02.png（真希波战损粉色 02 插入服全身），只锁身份、发型发色、蓝发箍/头戴装置、红框眼镜、战损插入服与粉红装甲靴，非硬首帧；不继承参考图背景与站姿。"
+      },
+      "audio": {
+        "choice": "use",
+        "reason": "本段绑定外部音频 task/audio_cuts/seg08_ref.wav（从 V03 源音轨按采样网格预切的 SEG08 段 48k 立体声切片），作为 fully_copy 交付音轨随 <Audio 1> 注入 ref_audio_0，保留源音乐与源声音节拍。"
+      },
+      "continuity": {
+        "choice": "not_applicable",
+        "reason": "本段为独立 single_pass，目标帧数在单窗上限 651 帧内，未声明跨 Job 承接、窗口化或 runtime_refs；段间靠场景/造型/动作承接与硬切设计，不申请额外连续性能力。"
+      },
+      "lora": {
+        "choice": "use",
+        "reason": "Tela 模板实际加载官方 Pika LoRA（pika_h3_flex_ref2va_v1_bf16.safetensors，fold，强度 1.0）；不新增、不替换、不关闭任何 LoRA。"
+      },
+      "postprocess": {
+        "choice": "use",
+        "reason": "工程共 9 个生成 Job，按顺序合并为一条 V01→V02→V03 三幕竖屏成片（50.685 s）；各段按 postprocess 目标帧裁回设计时长，不烧录字幕。"
+      }
+    },
+    "SEG09": {
+      "workflow": {
+        "choice": "tela/workflow_tela_ref2va.api.json",
+        "reason": "锁定 Tela 引擎 + 包内官方 Ref2VA 模板 tela-video-ref2va.json（1.2MP / 9:16 / 24fps，8 图槽 + 1 音频槽，不接 ref_video_0）；本段为纯提示词驱动翻拍，不绑定源视频。"
+      },
+      "model": {
+        "choice": "workflow_native",
+        "reason": "保持锁定 Tela 模板的原生模型档 h3-ref2va-int8：6-step lcm + cfg 1.0 + shift 6/3 + 官方 Pika knots，Pika LoRA 1.0 fold；本段仅 1 张 <Picture 1> 软参考、无首尾帧/视频条件，Ref2VA 是唯一匹配路线，不换 FL2VA/I2VA/L2VA 或 pi-H3。",
+        "comparisons": {
+          "h3-ref2va-int8": "候选 h3-ref2va-int8 即本机 Tela Ref2VA 原生 INT8 档，与 workflow_native 一致；其他候选为 FL2VA/pi-H3/ComfyUI 打包 NVFP4（Tela 不认其布局）或未验证路线，会改变已锁定的条件能力与本段参考形态，均不采用。未做视觉 A/B。"
+        }
+      },
+      "sampling": {
+        "choice": "native",
+        "reason": "沿用 Tela Ref2VA 原生采样：lcm 6 步 / cfg 1.0 / shift 6:3 / 官方 knots（1.0,0.972973,0.923077,0.8,0.571429,0.333333,0.0）；无额外 sigma 配方或段级参数覆盖。"
+      },
+      "references": {
+        "choice": "use",
+        "reason": "本段声明 1 张参考：<Picture 1> assets/images/ref01_mari_pink02.png（真希波战损粉色 02 插入服全身），只锁身份、发型发色、蓝发箍/头戴装置、红框眼镜、战损插入服与粉红装甲靴，非硬首帧；不继承参考图背景与站姿。"
+      },
+      "audio": {
+        "choice": "use",
+        "reason": "本段绑定外部音频 task/audio_cuts/seg09_ref.wav（从 V03 源音轨按采样网格预切的 SEG09 段 48k 立体声切片），作为 fully_copy 交付音轨随 <Audio 1> 注入 ref_audio_0，保留源音乐与源声音节拍。"
+      },
+      "continuity": {
+        "choice": "not_applicable",
+        "reason": "本段为独立 single_pass，目标帧数在单窗上限 651 帧内，未声明跨 Job 承接、窗口化或 runtime_refs；段间靠场景/造型/动作承接与硬切设计，不申请额外连续性能力。"
+      },
+      "lora": {
+        "choice": "use",
+        "reason": "Tela 模板实际加载官方 Pika LoRA（pika_h3_flex_ref2va_v1_bf16.safetensors，fold，强度 1.0）；不新增、不替换、不关闭任何 LoRA。"
+      },
+      "postprocess": {
+        "choice": "use",
+        "reason": "工程共 9 个生成 Job，按顺序合并为一条 V01→V02→V03 三幕竖屏成片（50.685 s）；各段按 postprocess 目标帧裁回设计时长，不烧录字幕。"
+      }
+    }
+  }
+}

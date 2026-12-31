@@ -1,0 +1,547 @@
+{
+  "schema_version": "source-evidence/v1",
+  "source_id": "V03",
+  "archive": {
+    "file": "assets/videos/V03_source.mp4",
+    "duration_seconds": 15.042,
+    "fps": 24,
+    "width": 384,
+    "height": 736,
+    "audio_present": true,
+    "audio_relevant": true,
+    "capability_status": "COMPLETE",
+    "scope": "完整 V03（Y2K 千禧赛博高密度快剪）逐镜取证；离线证据，不绑定为 <Video>",
+    "film_type": "C_multi_shot_fast_cut",
+    "notes": "24fps、361 帧/15.042s；AAC 32k；约 12.4s 后音乐收掉，后段控制台段为近似静音/环境声；源人物为浅棕长卷发、白发箍、白蕾丝内衣与白色长袖外套；源音乐歌词无法可靠识别。"
+  },
+  "ambiguities": [
+    {
+      "visible_event": "0.0–0.85s 与 9.4–11.4s 存在大量 1–8 帧的超短镜头和色块跳变。",
+      "interpretation": "部分是硬切微镜，部分是逐帧闪烁的故障/色块/转场叠层，无法逐一区分“切镜”与“叠层”。",
+      "retain": [
+        "微切密度与顺序（V 手势、指镜、坐姿外套滑落、贴脸翻白眼、指戳镜头）",
+        "9.4–11.4s 的旋转甩镜 → 眼部大特写 → 水晶碎片 → 腰胯局部特写配荧光故障色块 → 绿黑激光转场的快剪顺序"
+      ],
+      "replace": [
+        "背景改为 EVA 赛博色块/全息界面，不复刻源 Y2K 报纸与亮片"
+      ],
+      "questions": []
+    },
+    {
+      "visible_event": "源服装为白蕾丝内衣/白色长袖外套，与参考图完全不同。",
+      "interpretation": "用户要求唯一服装权威为 <Picture 1> 战损粉色 02 插入服。",
+      "retain": [
+        "手势、姿态、景别与动作节奏"
+      ],
+      "replace": [
+        "全部服装、发型、发色、配饰改为 <Picture 1>（战损粉色 02 插入服、棕长发、蓝发箍、红框眼镜）"
+      ],
+      "questions": []
+    }
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "source_start": 0.0,
+      "source_end": 0.833333,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "紫/粉亮片背景，贴身近景。",
+        "initiation": "0.00–0.17s 脸旁比 V 字。",
+        "expansion": "0.17–0.50s 手指指镜头；坐姿，外套从肩头滑落。",
+        "accent": "0.50–0.67s 身体前倾凑近镜头，脸旁 V 字。",
+        "recovery": "0.67–0.83s V 字 + 吐舌定格，硬切。"
+      },
+      "formation_or_facing": "女主居中近景，正面朝镜头，背景为紫粉色高反光亮片。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "sheet1.jpg"
+      ],
+      "notes": "5 个 0.17s 左右微镜连切。"
+    },
+    {
+      "id": "E02",
+      "source_start": 0.833333,
+      "source_end": 1.916667,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "硬切到银色锡纸/全息反光背景贴脸大特写。",
+        "initiation": "0.83–1.2s 脸占满画面，视线向上翻、吐舌做鬼脸。",
+        "expansion": "1.2–1.55s 保持搞怪表情，头轻微左右晃。",
+        "accent": "1.55–1.85s 手指从画面下方伸向镜头并戳向镜片。",
+        "recovery": "1.85–1.92s 手指遮住镜头边缘，硬切。"
+      },
+      "formation_or_facing": "贴脸大特写（头肩占满画面），正面；背景是银色反光锡纸。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "sheet1.jpg"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "E03",
+      "source_start": 1.916667,
+      "source_end": 3.916667,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "硬切到薄荷绿英文报纸印花背景。",
+        "initiation": "1.92–2.4s 全身侧身站立，回眸看镜头，一手扶腰。",
+        "expansion": "2.4–3.0s 保持回眸，肩头转向镜头。",
+        "accent": "3.0–3.33s 镜头快速横甩失焦，人物拉成拖影。",
+        "recovery": "3.33–3.92s 甩镜落定成同背景近景回眸。"
+      },
+      "formation_or_facing": "全身侧身（身体朝画面左/右，头转回镜头）→ 近景回眸；背景为薄荷绿报纸印花。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "sheet1.jpg"
+      ],
+      "notes": "3.0–3.33s 是甩镜转场，不是现场动作。"
+    },
+    {
+      "id": "E04",
+      "source_start": 3.916667,
+      "source_end": 5.5,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "硬切到粉紫→蓝网格背景。",
+        "initiation": "3.92–4.1s 全身正面迈步向镜头走。",
+        "expansion": "4.1–4.58s 每走一步在身侧复制一个克隆，形成 4 个并排拖影。",
+        "accent": "4.58–5.17s 硬切纯色背景（粉紫/青绿），原地转圈。",
+        "recovery": "5.17–5.5s 纯色背景（青绿/粉紫）继续转身，衣摆/长发甩动。"
+      },
+      "formation_or_facing": "全身正面居中，克隆在主角左右两侧等距排开；纯色段为全身转圈。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "sheet2.jpg"
+      ],
+      "notes": "克隆为后期叠层，不是真人；重拍只保留“分身重影”观感。"
+    },
+    {
+      "id": "E05",
+      "source_start": 5.5,
+      "source_end": 6.5,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "银色全息旋涡转场。",
+        "initiation": "5.67s 硬切亮粉箔片背景近景。",
+        "expansion": "5.7–6.1s 对镜头微笑，手贴脸侧。",
+        "accent": "6.1–6.45s 眨眼（wink）并吐舌，手指在脸旁比划。",
+        "recovery": "6.45–6.5s 保持笑脸，硬切。"
+      },
+      "formation_or_facing": "近景居中，正面；背景为亮粉反光箔片。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "sheet2.jpg"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "E06",
+      "source_start": 6.5,
+      "source_end": 7.0,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "笑脸硬切。",
+        "initiation": "6.5–6.65s 画面变成紫色双曝光/故障重影，人物轮廓叠化。",
+        "expansion": "6.65–6.9s 重影错位、画面闪动。",
+        "accent": "6.9–7.0s 重影收束准备切蝴蝶翼背景。",
+        "recovery": "7.0s 硬切到银蓝蝴蝶翼背景中景。"
+      },
+      "formation_or_facing": "近景居中，紫色双曝光重影。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "sheet2.jpg"
+      ],
+      "notes": "故障重影属后期层。"
+    },
+    {
+      "id": "E07",
+      "source_start": 7.0,
+      "source_end": 9.375,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "硬切银蓝全息蝴蝶翼背景中景，双手抬到两侧。",
+        "initiation": "7.0–7.5s 双手比耶/抬到肩侧。",
+        "expansion": "7.5–8.4s 双手在脸旁轮换比耶、眨眼、吐舌。",
+        "accent": "8.4–8.9s 双手食指指向镜头。",
+        "recovery": "8.9–9.37s 一手比耶一手贴脸，微笑定格。"
+      },
+      "formation_or_facing": "中景（腰上）居中，正面；背景为银蓝金属光泽的蝴蝶翼/全息翼形。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "sheet2.jpg",
+        "sheet3.jpg"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "E08",
+      "source_start": 9.375,
+      "source_end": 10.0,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "9.375–9.583s 旋转变焦甩镜，画面拖成旋转模糊。",
+        "initiation": "9.583s 硬切眼部大特写。",
+        "expansion": "9.583–9.9s 眼部特写叠 RGB 色散扫光。",
+        "accent": "9.917–10.0s 水晶碎片状转场闪切。",
+        "recovery": "10.0s 硬切腰腹局部特写。"
+      },
+      "formation_or_facing": "极近特写（眼部占满画面）→ 腰腹局部特写。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "sheet3.jpg"
+      ],
+      "notes": "眼部/RGB 为后期图形层。"
+    },
+    {
+      "id": "E09",
+      "source_start": 10.0,
+      "source_end": 11.333333,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "硬切腰腹/手部局部特写。",
+        "initiation": "10.0–10.5s 双手扶在腰侧，手指沿腰线滑动。",
+        "expansion": "10.5–11.0s 手掌滑到胯部/大腿外侧。",
+        "accent": "10.75–11.25s 荧光绿/粉/黑故障色块分段扫过身体。",
+        "recovery": "11.25–11.33s 手指停在胯侧，绿黑激光故障转场。"
+      },
+      "formation_or_facing": "腰腹到胯部局部特写，正面；无头脸入画。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "sheet3.jpg"
+      ],
+      "notes": "故障色块逐段扫过，约每 0.08–0.17s 换一段。"
+    },
+    {
+      "id": "E10",
+      "source_start": 11.333333,
+      "source_end": 15.042,
+      "performers": [
+        "女主（唯一主体）"
+      ],
+      "causal_chain": {
+        "trigger": "绿黑激光故障转场。",
+        "initiation": "11.42s 硬切紫色科幻控制舱：女主居中坐在弧形控制台后，前景绿色代码屏。",
+        "expansion": "11.42–13.3s 她面朝镜头，头左右歪、眨眼、身体前倾靠近控制台。",
+        "accent": "13.3–14.4s 抬起右手握拳、指节朝镜头推近（手近大远小）。",
+        "recovery": "14.4–14.67s 拳头逼近填满画面；14.67–15.04s 张开手掌盖住镜头，画面压黑。"
+      },
+      "formation_or_facing": "女主居中坐在控制台后（胸口以上入画），正面看镜头；弧形控制台与绿色代码位于前景下方。",
+      "fact_state": "observed",
+      "evidence_channels": [
+        "frame",
+        "clip"
+      ],
+      "evidence_frames": [
+        "sheet3.jpg",
+        "sheet4.jpg"
+      ],
+      "notes": "音乐约 12.4s 收掉，后段为近静音/环境声。"
+    }
+  ],
+  "camera": [
+    {
+      "time": 0.0,
+      "shot_size": "近景/贴脸特写（微镜快切）",
+      "height_distance": "机位约眼高，距人物 0.5–1m，平视或略俯",
+      "movement": "固定机位快切；0.5s 处人物主动前倾",
+      "motivation": "Y2K 自拍式高密度快切亮片棚",
+      "evidence_frame": "sheet1.jpg",
+      "fact_state": "observed"
+    },
+    {
+      "time": 0.833333,
+      "shot_size": "贴脸大特写",
+      "height_distance": "机位贴近脸部，距 0.3–0.5m，平视",
+      "movement": "固定微晃，手指戳镜",
+      "motivation": "搞怪鬼脸贴脸冲击",
+      "evidence_frame": "sheet1.jpg",
+      "fact_state": "observed"
+    },
+    {
+      "time": 1.916667,
+      "shot_size": "全身 → 近景",
+      "height_distance": "机位约胸高，距人物约 2m，平视",
+      "movement": "3.0–3.33s 快速横甩失焦；3.33s 落定近景",
+      "motivation": "甩镜转场强调回眸",
+      "evidence_frame": "sheet1.jpg",
+      "fact_state": "observed"
+    },
+    {
+      "time": 3.916667,
+      "shot_size": "全身",
+      "height_distance": "机位约腰高，距人物约 2.5m，平视",
+      "movement": "固定，人物向前迈步；克隆为后期叠层",
+      "motivation": "千禧年分身走秀",
+      "evidence_frame": "sheet2.jpg",
+      "fact_state": "observed"
+    },
+    {
+      "time": 4.583333,
+      "shot_size": "全身",
+      "height_distance": "机位约腰高，距人物约 2.5m，平视",
+      "movement": "固定，纯色背景随节拍切换",
+      "motivation": "纯色卡点换底",
+      "evidence_frame": "sheet2.jpg",
+      "fact_state": "observed"
+    },
+    {
+      "time": 5.666667,
+      "shot_size": "近景",
+      "height_distance": "机位约眼高，距人物约 0.8m，平视",
+      "movement": "固定微晃",
+      "motivation": "亮粉箔片前近距离卖萌",
+      "evidence_frame": "sheet2.jpg",
+      "fact_state": "observed"
+    },
+    {
+      "time": 7.0,
+      "shot_size": "中景（腰上）",
+      "height_distance": "机位约胸高，距人物约 1.5m，平视",
+      "movement": "固定，带极轻微呼吸晃动",
+      "motivation": "蝴蝶翼全息背景手势连拍",
+      "evidence_frame": "sheet3.jpg",
+      "fact_state": "observed"
+    },
+    {
+      "time": 9.375,
+      "shot_size": "旋转模糊 → 眼部极近特写 → 腰腹局部特写",
+      "height_distance": "眼部特写距 0.3m；腰腹特写距 0.5–0.8m，略俯",
+      "movement": "旋转甩镜 + 硬切",
+      "motivation": "节奏加密的视觉冲击段",
+      "evidence_frame": "sheet3.jpg",
+      "fact_state": "observed"
+    },
+    {
+      "time": 11.416667,
+      "shot_size": "坐姿中近景（胸口以上）",
+      "height_distance": "机位在控制台正前方、约坐姿眼高，距人物约 1.2m，平视",
+      "movement": "固定；13.3s 后拳头主动伸向镜头形成手近大远小",
+      "motivation": "控制舱终端收尾，打破第四面墙",
+      "evidence_frame": "sheet4.jpg",
+      "fact_state": "observed"
+    }
+  ],
+  "editing_effects": [
+    {
+      "in": 3.0,
+      "type": "other",
+      "duration": 0.34,
+      "overlay": "失焦横甩甩镜（运动模糊拖影）",
+      "return_to_live": "3.33s 落定近景",
+      "onset": 3.0,
+      "fact_state": "observed"
+    },
+    {
+      "in": 3.916667,
+      "type": "other",
+      "duration": 0.67,
+      "overlay": "克隆拖影/多重叠影（4 个并排分身）+ 网格背景",
+      "return_to_live": "4.58s 硬切纯色背景",
+      "onset": 3.916667,
+      "fact_state": "observed"
+    },
+    {
+      "in": 5.5,
+      "type": "other",
+      "duration": 0.17,
+      "overlay": "银色全息旋涡转场",
+      "return_to_live": "5.67s 切亮粉箔片近景",
+      "onset": 5.5,
+      "fact_state": "observed"
+    },
+    {
+      "in": 6.5,
+      "type": "rgb_glitch",
+      "duration": 0.5,
+      "overlay": "紫色双曝光/故障重影",
+      "return_to_live": "7.0s 硬切蝴蝶翼背景",
+      "onset": 6.5,
+      "fact_state": "observed"
+    },
+    {
+      "in": 9.375,
+      "type": "other",
+      "duration": 0.21,
+      "overlay": "旋转变焦甩镜模糊",
+      "return_to_live": "9.583s 硬切眼部大特写",
+      "onset": 9.375,
+      "fact_state": "observed"
+    },
+    {
+      "in": 9.583,
+      "type": "rgb_glitch",
+      "duration": 0.33,
+      "overlay": "眼部大特写叠 RGB 色散扫光",
+      "return_to_live": "9.917s 水晶碎片转场",
+      "onset": 9.583,
+      "fact_state": "observed"
+    },
+    {
+      "in": 9.916667,
+      "type": "other",
+      "duration": 0.085,
+      "overlay": "水晶碎片闪切转场",
+      "return_to_live": "10.0s 硬切腰腹特写",
+      "onset": 9.916667,
+      "fact_state": "uncertain"
+    },
+    {
+      "in": 10.0,
+      "type": "rgb_glitch",
+      "duration": 1.33,
+      "overlay": "荧光绿/粉/黑故障色块分段扫过腰腹特写（约每 0.08–0.17s 换段）",
+      "return_to_live": "11.33s 绿黑激光故障转场",
+      "onset": 10.0,
+      "fact_state": "observed"
+    },
+    {
+      "in": 11.333333,
+      "type": "other",
+      "duration": 0.09,
+      "overlay": "绿黑激光故障转场（约 2 帧）",
+      "return_to_live": "11.42s 硬切控制舱",
+      "onset": 11.333333,
+      "fact_state": "observed"
+    },
+    {
+      "in": 14.666667,
+      "type": "other",
+      "duration": 0.375,
+      "overlay": "张开手掌遮满镜头后画面压黑",
+      "return_to_live": "不返回",
+      "onset": 14.666667,
+      "fact_state": "observed"
+    }
+  ],
+  "facts": [
+    {
+      "fact": "23 个源镜头/微镜的切点与结构（见 shot-spec.json V03-SH01..SH23）；总长 15.042s（361 帧、24fps）。",
+      "state": "observed",
+      "channels": [
+        "frame",
+        "metadata"
+      ],
+      "enters_prompt": true
+    },
+    {
+      "fact": "全片为 Y2K 千禧赛博快剪：亮片/锡纸/报纸/网格/纯色/全息蝴蝶翼/控制舱等背景高频切换，配合甩镜、克隆、RGB 色散、故障色块与激光转场。",
+      "state": "observed",
+      "channels": [
+        "frame",
+        "clip"
+      ],
+      "enters_prompt": true
+    },
+    {
+      "fact": "源音乐约 12.4s 收掉，后段控制台段为近似静音/环境声；源音频逐段预切作 <Audio 1> fully_copy。",
+      "state": "observed",
+      "channels": [
+        "audio"
+      ],
+      "enters_prompt": true
+    },
+    {
+      "fact": "源人物服装（白蕾丝内衣、白色长袖外套）、发色与所有 Y2K 背景不继承；重绘为 <Picture 1> + EVA 赛博色块/全息界面/控制舱。",
+      "state": "user_requested",
+      "channels": [
+        "frame"
+      ],
+      "enters_prompt": true
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "源音乐的人声语言与歌词无法可靠识别（whisper 仅得到重复“You Yuan”/韩语乱码）。",
+      "impact": "V03 保留源音轨 fully_copy，不需要识别歌词；提示词不写歌词。",
+      "decision_needed": false,
+      "resolution": "歌词不进入任何提示词；V03 无台词。"
+    },
+    {
+      "gap": "约 12.4s 音乐收掉后到 15.04s 的环境声细节听不清。",
+      "impact": "源音轨原样保留，无额外要求。",
+      "decision_needed": false,
+      "resolution": "控制舱段保留源音频 fully_copy。"
+    }
+  ],
+  "speculation": [
+    {
+      "event_ids": [
+        "E10"
+      ],
+      "claim": "控制舱段是源片的“终局/登录”人设演绎：坐在终端前，拳头到手掌遮镜收尾。",
+      "basis": "控制台绿色代码屏、机械舱背景、戴耳机，动作是握拳→张掌盖镜→黑。",
+      "candidate_explanations": [
+        "模拟黑客/驾驶员 A10 神经连接",
+        "控制台前的角色扮演",
+        "纯视觉收尾动作"
+      ]
+    },
+    {
+      "event_ids": [
+        "E04"
+      ],
+      "claim": "克隆拖影是后期多重曝光，不是现场多人。",
+      "basis": "四个分身外貌、服装、步态与本体的相位差完全一致，且背景网格同帧连续。",
+      "candidate_explanations": [
+        "后期时间延迟克隆叠层",
+        "多次曝光合成",
+        "多机位拼接"
+      ]
+    }
+  ]
+}

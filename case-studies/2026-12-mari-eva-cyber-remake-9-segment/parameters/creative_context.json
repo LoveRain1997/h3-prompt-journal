@@ -1,0 +1,325 @@
+{
+  "schema_version": "creative-context/v2",
+  "task": {
+    "route": "motion_transfer",
+    "unit": "full_source_motion_sequence",
+    "task_type": "full_source_motion_sequence",
+    "source_mode": null
+  },
+  "user_requirements": [
+    {
+      "requirement_id": "UR01",
+      "kind": "require_source_reconstruction",
+      "statement": "按 V01 → V02 → V03 顺序翻拍三段参考视频为一条约 50.7 秒的三幕式成片，保留各自源时间结构、切点与剪辑气质（V01 明亮户外六镜写真 vlog；V02 黑棚单镜全身舞；V03 Y2K 千禧赛博高密度快剪），整体改成 EVA 赛博风。",
+      "evidence_excerpt": "翻拍 … 在成都的变黑日记.mp4 / 希望每天都是Good time！.mp4 / HyVU3clO5wdq39mF.mp4 最好把剪辑风都复刻出来 改成eva赛博风",
+      "source_ids": [
+        "V01",
+        "V02",
+        "V03",
+        "USER_BRIEF"
+      ]
+    },
+    {
+      "requirement_id": "UR02",
+      "kind": "other",
+      "statement": "全片唯一人物、服装与外观权威为 <Picture 1>：棕长发、蓝发箍、红框眼镜、战损粉色“02”插入服（橙/黑/白胸甲、黑手套、粉色短靴）；不继承任何源人物、源服装、源场景、源水印或源字幕。",
+      "evidence_excerpt": "翻拍 阳光下的战损明日香Cosplay.png",
+      "source_ids": [
+        "REF01",
+        "USER_BRIEF"
+      ]
+    },
+    {
+      "requirement_id": "UR03",
+      "kind": "other",
+      "statement": "涉及台词改成适合真希波（Mari）的语气：V01 镜头 1 原口播改为真希波式中文台词；V02/V03 为歌曲段落无台词，保留源音乐。",
+      "evidence_excerpt": "涉及台词改成适合真希波",
+      "source_ids": [
+        "V01",
+        "V02",
+        "V03",
+        "USER_BRIEF"
+      ]
+    },
+    {
+      "requirement_id": "UR04",
+      "kind": "other",
+      "statement": "执行路线为 Tela Ref2VA 提示词驱动翻拍，不绑定任何 <Video N> 源视频切片；V02 与 V03 的源音轨逐段预切为 <Audio 1> fully_copy；V01 不沿用源音轨，由 H3 原生生成真希波中文台词 + EVA 赛博环境声与新配乐。",
+      "evidence_excerpt": "涉及台词改成适合真希波 / 改成eva赛博风",
+      "source_ids": [
+        "V01",
+        "V02",
+        "V03",
+        "USER_BRIEF"
+      ]
+    },
+    {
+      "requirement_id": "UR05",
+      "kind": "other",
+      "statement": "本轮只完成源反推、设计母稿与逐段提示词；任何视频、音频或图像模型生成必须在用户明确授权后启动。",
+      "evidence_excerpt": "本轮只完成源反推、设计母稿与提示词（导演转写约束第 5 条）",
+      "source_ids": [
+        "USER_BRIEF"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "V01",
+      "kind": "video",
+      "path": "assets/videos/V01_source.mp4",
+      "content_class": "binary",
+      "role": "参考源视频（只读离线证据；不进入任何 <Video N> 或 ref_video 槽）",
+      "notes": "720x1280 主视频流 30fps、544 帧/18.133s，容器 18.158s 含 AAC 44.1k 立体声；6 镜硬切写真 vlog，源画面带 bilibili 水印与字幕，源音频含中文口播与歌曲。"
+    },
+    {
+      "source_id": "V02",
+      "kind": "video",
+      "path": "assets/videos/V02_source.mp4",
+      "content_class": "binary",
+      "role": "参考源视频（只读离线证据；不进入任何 <Video N> 或 ref_video 槽）",
+      "notes": "720x1280 主视频流 30fps、524 帧/17.467s，容器 17.485s 含 AAC 44.1k 立体声；黑幕影棚单镜全身舞，源画面右上带 bilibili 水印，BGM 实测约 125 BPM；源音频逐段预切为 SEG04–SEG05 的 <Audio 1> fully_copy。"
+    },
+    {
+      "source_id": "V03",
+      "kind": "video",
+      "path": "assets/videos/V03_source.mp4",
+      "content_class": "binary",
+      "role": "参考源视频（只读离线证据；不进入任何 <Video N> 或 ref_video 槽）",
+      "notes": "384x736、24fps、361 帧/15.042s，AAC 32k 立体声；Y2K 千禧赛博高密度快剪，源音频约 12.4s 后转为控制台环境声；源音频逐段预切为 SEG06–SEG09 的 <Audio 1> fully_copy。"
+    },
+    {
+      "source_id": "REF01",
+      "kind": "image",
+      "path": "assets/images/ref01_mari_pink02.png",
+      "content_class": "binary",
+      "role": "<Picture 1>：唯一身份、发型发饰、眼镜、服装结构与配色权威；全身构图与战损细节权威",
+      "notes": "竖版全身：棕红长卷发被风吹起、蓝色发箍、红框眼镜、战损粉色“02”插入服（橙/黑/白胸甲、蓝领口、露腰、黑手套、腿侧蓝黑条纹、粉色短靴）；原图户外蓝色网球场与楼群背景不继承。"
+    },
+    {
+      "source_id": "USER_BRIEF",
+      "kind": "other",
+      "path": "task/constraints/user-brief.md",
+      "content_class": "text",
+      "declared_coverage": "full",
+      "role": "用户本轮原话与导演转写约束",
+      "notes": "包含三段翻拍顺序、唯一参考、EVA 赛博风、台词改真希波、不启动生成等约束。",
+      "read_ranges": [
+        {
+          "start_line": 1,
+          "end_line": 17,
+          "range_sha256": "22597ed740818443aad24a64f6ce56850ec11ec864f6ca093b63a7786446bfc7",
+          "char_count": 744,
+          "source_sha256": "895c776e0e210425653db19fcdf9b6899a7cffb301c7b342e5490035acb10335"
+        }
+      ]
+    }
+  ],
+  "execution": {
+    "engine": "tela",
+    "engine_locked": true,
+    "engine_selected_by": "explicit",
+    "capability_snapshot_sha256": "35db5b82f89257c4ee7fcfbe1ba83cd2e72242d0d508137851b4e82221531d44",
+    "workflow_sha256": null,
+    "engine_lock": {
+      "schema": "engine-lock/v2",
+      "policy_version": "engine-lock-policy/v2",
+      "engine": "tela",
+      "locked": true,
+      "selected_by": "explicit",
+      "selected_at": "2026-12-31T01:05:11+08:00",
+      "reason": "用户显式指定 tela",
+      "capability_snapshot_sha256": "35db5b82f89257c4ee7fcfbe1ba83cd2e72242d0d508137851b4e82221531d44",
+      "workflow_sha256": null,
+      "engine_version": "documented-only",
+      "status": "CONFIRMED",
+      "authority": "USER_EXPLICIT",
+      "protected": true,
+      "probe": {
+        "state": "NOT_RUN",
+        "checked_at": null,
+        "result": null,
+        "evidence": [],
+        "engine_version": "documented-only",
+        "capability_snapshot_sha256": "35db5b82f89257c4ee7fcfbe1ba83cd2e72242d0d508137851b4e82221531d44"
+      },
+      "previous_engine": null,
+      "decision_reason": null,
+      "history": []
+    }
+  },
+  "computed": {
+    "resolver_version": "c1-rev1",
+    "contract_resolution": {
+      "state": "RESOLVED",
+      "required_sources": [
+        {
+          "source_id": "V01",
+          "required_by_contract": true,
+          "reason_codes": [
+            "ROUTE_MATERIAL"
+          ],
+          "scope_state": "IN_SCOPE",
+          "requirement_state": "REQUIRED",
+          "availability": "PRESENT"
+        },
+        {
+          "source_id": "V02",
+          "required_by_contract": true,
+          "reason_codes": [
+            "ROUTE_MATERIAL"
+          ],
+          "scope_state": "IN_SCOPE",
+          "requirement_state": "REQUIRED",
+          "availability": "PRESENT"
+        },
+        {
+          "source_id": "V03",
+          "required_by_contract": true,
+          "reason_codes": [
+            "ROUTE_MATERIAL"
+          ],
+          "scope_state": "IN_SCOPE",
+          "requirement_state": "REQUIRED",
+          "availability": "PRESENT"
+        },
+        {
+          "source_id": "REF01",
+          "required_by_contract": true,
+          "reason_codes": [
+            "ROUTE_MATERIAL"
+          ],
+          "scope_state": "IN_SCOPE",
+          "requirement_state": "REQUIRED",
+          "availability": "PRESENT"
+        },
+        {
+          "source_id": "USER_BRIEF",
+          "required_by_contract": true,
+          "reason_codes": [
+            "ROUTE_MATERIAL"
+          ],
+          "scope_state": "IN_SCOPE",
+          "requirement_state": "REQUIRED",
+          "availability": "PRESENT"
+        }
+      ],
+      "unresolved_reasons": []
+    },
+    "source_integrity": [
+      {
+        "source_id": "V01",
+        "locked_snapshot": {
+          "resolved_path": "assets/videos/V01_source.mp4",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 2854942,
+          "total_lines": null,
+          "source_sha256": "f64920d7b92f6f3cd42765c3a0df675d8583a105c9eaaac9eacac95c1091fa6d"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2026-12-31T01:12:30+08:00",
+          "observed": {
+            "resolved_path": "assets/videos/V01_source.mp4",
+            "byte_length": 2854942,
+            "total_lines": null,
+            "source_sha256": "f64920d7b92f6f3cd42765c3a0df675d8583a105c9eaaac9eacac95c1091fa6d"
+          }
+        }
+      },
+      {
+        "source_id": "V02",
+        "locked_snapshot": {
+          "resolved_path": "assets/videos/V02_source.mp4",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 2290002,
+          "total_lines": null,
+          "source_sha256": "56a4002319ff177bc0c79185b2e44ff2963105e1d7ac5d298d9cacc3762cffa4"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2026-12-31T01:12:30+08:00",
+          "observed": {
+            "resolved_path": "assets/videos/V02_source.mp4",
+            "byte_length": 2290002,
+            "total_lines": null,
+            "source_sha256": "56a4002319ff177bc0c79185b2e44ff2963105e1d7ac5d298d9cacc3762cffa4"
+          }
+        }
+      },
+      {
+        "source_id": "V03",
+        "locked_snapshot": {
+          "resolved_path": "assets/videos/V03_source.mp4",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 1722453,
+          "total_lines": null,
+          "source_sha256": "4dfd8ad110ee2204116bb04236d79a7fa7d29e4a2b96d00a5a14d9cbfc89e979"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2026-12-31T01:12:30+08:00",
+          "observed": {
+            "resolved_path": "assets/videos/V03_source.mp4",
+            "byte_length": 1722453,
+            "total_lines": null,
+            "source_sha256": "4dfd8ad110ee2204116bb04236d79a7fa7d29e4a2b96d00a5a14d9cbfc89e979"
+          }
+        }
+      },
+      {
+        "source_id": "REF01",
+        "locked_snapshot": {
+          "resolved_path": "assets/images/ref01_mari_pink02.png",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 1963314,
+          "total_lines": null,
+          "source_sha256": "ca88f7b24314fb8de31f1abcbf730f34969785eff898afcd7fa34cd8d26123e8"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2026-12-31T01:12:30+08:00",
+          "observed": {
+            "resolved_path": "assets/images/ref01_mari_pink02.png",
+            "byte_length": 1963314,
+            "total_lines": null,
+            "source_sha256": "ca88f7b24314fb8de31f1abcbf730f34969785eff898afcd7fa34cd8d26123e8"
+          }
+        }
+      },
+      {
+        "source_id": "USER_BRIEF",
+        "locked_snapshot": {
+          "resolved_path": "task/constraints/user-brief.md",
+          "hash_mode": "normalized_text_sha256",
+          "byte_length": 1627,
+          "total_lines": 17,
+          "source_sha256": "895c776e0e210425653db19fcdf9b6899a7cffb301c7b342e5490035acb10335"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2026-12-31T01:12:30+08:00",
+          "observed": {
+            "resolved_path": "task/constraints/user-brief.md",
+            "byte_length": 1627,
+            "total_lines": 17,
+            "source_sha256": "895c776e0e210425653db19fcdf9b6899a7cffb301c7b342e5490035acb10335"
+          }
+        }
+      }
+    ],
+    "composition": {
+      "composition_origin": "NOT_APPLICABLE",
+      "trace_state": "NOT_APPLICABLE",
+      "action_count": 0,
+      "conflicts": []
+    },
+    "lock": {
+      "state": "LOCKED",
+      "attempted_at": "2026-12-31T01:12:30+08:00",
+      "locked_at": "2026-12-31T01:12:30+08:00",
+      "input_fingerprint": "e59d51558697878dce546fd6f5b66c2c848b3fcc4f0ec689267edc20dd5d0366",
+      "current_fingerprint": "e59d51558697878dce546fd6f5b66c2c848b3fcc4f0ec689267edc20dd5d0366"
+    }
+  }
+}

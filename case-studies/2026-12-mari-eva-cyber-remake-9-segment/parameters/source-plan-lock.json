@@ -1,0 +1,34 @@
+{
+  "job_sha256": {
+    "SEG01": "2fffa1b44be591c7446b436a1dac6f112f1b7d700ea5286ae0e7ac5a2a260ca6",
+    "SEG02": "7be3de2446d76318697475da2e5f928f3f463ee6c213e2f14b4281b64679d91a",
+    "SEG03": "c57de57bc3538ee82e25988ab8925fb98b19ca1a4b76d325c53b1a96d09b50a4",
+    "SEG04": "7e686601aba55e3f6d24c43876c7b428a18f64312204db6c10c088fe50811fa9",
+    "SEG05": "17e0b40fdf3c9c7fce09ef10dd0b41f8e42f25bb29e67053f0f36c663bb3a48b",
+    "SEG06": "e1bca9fd264e84cf71386544d5adbf7b5386b499f2caec27439e774b5c59423e",
+    "SEG07": "764b223b977c335b9f22855a5cc8714aa2eae69b85efa10d7507afc776c6b02b",
+    "SEG08": "f0fa9fa07ecd40da3ec251fdd3472fa39519423248eead91e2d02213da8da4df",
+    "SEG09": "72552dea55cfa472d054cb41101b08e26f971e2a4e86801ae70fea5cd43acdd7"
+  },
+  "schema_version": "source-plan-lock/v1",
+  "inputs": {
+    "task/shot-spec.json": "339c75b0bcace090de063a63f3f0095f2558872e12c789239f53cadb24f170fc",
+    "master/transfer-plan.json": "59b19700c55623d27ca251a7eab59052046bbc3f6f1bb3d4425f26f8f968693c",
+    "master/motion-sequence.json": "bc96f08b1ead012ebafafd10425f327c23e917398940d4a49a2ae75bce5a1b5a",
+    "task/reference-map.json": "4e844ad8a435a2eec2e2bcdaf77411f907aa168229d9142c3ff224220f5b92fe",
+    "prompts/seg01.md": "99a0e401d850e22ec52a8ae71ee9970c0e199862d82edcf5871a93e7b48b0d42",
+    "prompts/seg02.md": "257f4347526402e5c8bfb97178471f7ac7ac3077aad283d93ce9b9cf12b0687f",
+    "prompts/seg03.md": "7150f1738326d487dd1ea2a7a0d5f237f1ca490b317b23f5453e077cdd3c7afc",
+    "prompts/seg04.md": "73078f78385849405c36021106289cc4f7b9ce4bc36477f2451201dc2bc5dfa1",
+    "prompts/seg05.md": "2990f8fcb09ab3f492465166b20177650cde764805a409e2e67dce314e23a680",
+    "prompts/seg06.md": "dfbd1c99e3510469c3491e84713a74866ac298774956e2f419b39d8e535d479d",
+    "prompts/seg07.md": "8203b23dac4c339fe358e3623812de2f05f40642b557a3cc5b1dc4bd087dcedb",
+    "prompts/seg08.md": "b8403452f4e2d7975e7418379b01bbae90f303b3141a942af078044a1281e474",
+    "prompts/seg09.md": "05b3d207a8724a4224f52ef6219def2f8eb4ddacc505160cfda4ade6624ffbb7",
+    "assets/images/ref01_mari_pink02.png": "d81d03b222589bd9d5aa49ca085a8a7f0e1af72644a77b1754b04ead5da60938",
+    "assets/images/seg01_entry_mari_kneel.png": "445975512f162fbbc190d5176bae5dd1bd4f3da7761cfc80de127fac086eba3d"
+  },
+  "execution_plan_sha256": "0750475aef4439f4817fc77bb7fbc643efae912e40e19ed5979b617054cbb4ef",
+  "shot_spec_sha256": "339c75b0bcace090de063a63f3f0095f2558872e12c789239f53cadb24f170fc",
+  "transfer_plan_sha256": "59b19700c55623d27ca251a7eab59052046bbc3f6f1bb3d4425f26f8f968693c"
+}
