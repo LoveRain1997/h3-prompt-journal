@@ -1,0 +1,713 @@
+{
+  "references": [
+    {
+      "id": "huo_redgold",
+      "slot": "<Picture 1>",
+      "picture": 1,
+      "file": "assets/images/红金流焰幻想礼服少女.png",
+      "role": "identity_costume",
+      "scopes": [
+        "all"
+      ],
+      "notes": "黑发状态火灵儿身份、发型、完整红金礼服结构与配色的唯一全身权威。所有出现腰以下、腿部、鞋履或裙摆全貌的镜头必须用本图作 Picture 1；只在画面不露腰以下的胸上/面部近景改用 ref_face。不继承白底、站姿、正面构图或画幅。"
+    },
+    {
+      "id": "ref_face",
+      "slot": "<Picture 2>#2",
+      "picture": 1,
+      "file": "assets/images/ref_face_huo.png",
+      "role": "identity_costume",
+      "scopes": [
+        "SEG01-J01",
+        "SEG01-J02",
+        "SEG02-J02",
+        "SEG03-J01",
+        "SEG05-J01",
+        "SEG07-J02",
+        "SEG09-J02",
+        "SEG09-J03",
+        "SEG11-J02",
+        "SEG13-J01",
+        "SEG15-J02",
+        "SEG16-J01"
+      ],
+      "notes": "从黑发原图同源裁切的头部至腰线参考，不重绘五官。只在画面不露腰以下的胸上/面部近景作 Picture 1；在 SEG01-J01 作 Picture 2 补脸部细节。不得用它推断裙摆、鞋履和下半身。"
+    },
+    {
+      "id": "huo_white",
+      "slot": "<Picture 1>#2",
+      "picture": 1,
+      "file": "assets/images/银发金饰红衣幻境肖像.png",
+      "role": "identity_costume",
+      "scopes": [
+        "SEG05-J02",
+        "SEG05-J03",
+        "SEG07-J03",
+        "SEG08-J01",
+        "SEG10-J01",
+        "SEG10-J02",
+        "SEG14-J02"
+      ],
+      "notes": "白发状态火灵儿身份与上半身外观权威：银白长发与半扎发髻、火焰形红金发饰、流苏耳坠、层叠金饰、红金抹胸礼服与半透红纱袖。只允许用于腰上/胸上/面部镜头；不用于任何全身、腿部可见或需要完整裙摆的镜头；不继承灰底与垂直画幅，不虚构下半身结构。"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "<Subject 1>",
+      "name": "火灵儿",
+      "picture": "<Picture 1>",
+      "identity_source": "user_supplied_reference"
+    }
+  ],
+  "assets": [
+    {
+      "label": "<Picture 1>",
+      "role": "identity_costume",
+      "asset_id": "img_002",
+      "source": "assets/images/红金流焰幻想礼服少女.png",
+      "controls": [
+        "火灵儿黑发状态身份与面部",
+        "半挽长发与火焰形红金发饰",
+        "红金流苏耳坠",
+        "金线绣纹红金抹胸高开衩长裙",
+        "半透层叠裙摆与火焰形袖纱",
+        "金镯与红色手指甲",
+        "金饰凉鞋与脚踝金环"
+      ],
+      "preserve": [
+        "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+        "完整服装从肩胸到鞋履与裙摆为同一套设计"
+      ],
+      "forbid": [
+        "不把白色背景当作世界或光源",
+        "不继承正面站姿、全身居中构图或竖幅画幅",
+        "不改变礼服主色、发饰结构与红色指甲"
+      ],
+      "scope": "所有出现腰以下、腿部、鞋履或裙摆全貌的黑发镜头（唯一全身权威）",
+      "effective_scope": [
+        "all"
+      ]
+    },
+    {
+      "label": "<Picture 2>#2",
+      "role": "identity_costume",
+      "asset_id": "img_005",
+      "source": "assets/images/ref_face_huo.png",
+      "controls": [
+        "黑发状态脸部、眼神与表情载体",
+        "半挽长发、火焰形发饰与耳坠",
+        "颈饰、肩部金绣与红金礼服上半身结构",
+        "红色手指甲"
+      ],
+      "preserve": [
+        "与 huo_redgold 为同一人物同一套服装",
+        "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+      ],
+      "forbid": [
+        "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+        "不设定场景、摄影机、动作或下半身姿态",
+        "不得用本图推断裙摆、鞋履和下半身结构"
+      ],
+      "scope": "不露腰以下的黑发胸上/面部近景；SEG01-J01 作 Picture 2 脸部细节",
+      "effective_scope": [
+        "SEG01-J01",
+        "SEG01-J02",
+        "SEG02-J02",
+        "SEG03-J01",
+        "SEG05-J01",
+        "SEG07-J02",
+        "SEG09-J02",
+        "SEG09-J03",
+        "SEG11-J02",
+        "SEG13-J01",
+        "SEG15-J02",
+        "SEG16-J01"
+      ]
+    },
+    {
+      "label": "<Picture 1>#2",
+      "role": "identity_costume",
+      "asset_id": "img_003",
+      "source": "assets/images/银发金饰红衣幻境肖像.png",
+      "controls": [
+        "白发状态火灵儿的脸、神态与同一岁数感",
+        "银白长发、半扎发髻与火焰形红金发饰",
+        "红金流苏耳坠",
+        "金色层叠颈饰与红宝石坠",
+        "红金抹胸礼服上半身、金线绣纹与半透红纱袖",
+        "金镯与红色手指甲"
+      ],
+      "preserve": [
+        "白发为同一人物的时间/记忆状态，不是衰老、第二人物或人格改变",
+        "只保留画面上半身可见的抹胸轮廓、金线绣纹、红金配饰与红纱袖"
+      ],
+      "forbid": [
+        "不继承灰色背景、半身裁切、静止站姿或垂直画幅",
+        "不把白发画成灰暗、衰弱、增龄或另一张脸",
+        "不得补出参考图未显示的裙摆、开衩、鞋履与下半身结构",
+        "不改动发饰、领口、主色与上半身服装结构"
+      ],
+      "scope": "白发状态腰上/胸上/面部镜头（本版禁止全身与腿部可见镜头）",
+      "effective_scope": [
+        "SEG05-J02",
+        "SEG05-J03",
+        "SEG07-J03",
+        "SEG08-J01",
+        "SEG10-J01",
+        "SEG10-J02",
+        "SEG14-J02"
+      ]
+    }
+  ],
+  "per_segment": {
+    "SEG01-J01": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 2>#2"
+      ]
+    },
+    "SEG01-J02": {
+      "inherit_from": null,
+      "remove": [
+        "<Picture 1>"
+      ],
+      "add": [
+        "<Picture 2>#2"
+      ]
+    },
+    "SEG01-J03": {
+      "inherit_from": null
+    },
+    "SEG02-J01": {
+      "inherit_from": null
+    },
+    "SEG02-J02": {
+      "inherit_from": null,
+      "remove": [
+        "<Picture 1>"
+      ],
+      "add": [
+        "<Picture 2>#2"
+      ]
+    },
+    "SEG03-J01": {
+      "inherit_from": null,
+      "remove": [
+        "<Picture 1>"
+      ],
+      "add": [
+        "<Picture 2>#2"
+      ]
+    },
+    "SEG03-J02": {
+      "inherit_from": null
+    },
+    "SEG04-J01": {
+      "inherit_from": null
+    },
+    "SEG04-J02": {
+      "inherit_from": null
+    },
+    "SEG05-J01": {
+      "inherit_from": null,
+      "remove": [
+        "<Picture 1>"
+      ],
+      "add": [
+        "<Picture 2>#2"
+      ]
+    },
+    "SEG05-J02": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 2>#2"
+      ]
+    },
+    "SEG05-J03": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 2>#2"
+      ]
+    },
+    "SEG06-J01": {
+      "inherit_from": null
+    },
+    "SEG06-J02": {
+      "inherit_from": null
+    },
+    "SEG07-J01": {
+      "inherit_from": null
+    },
+    "SEG07-J02": {
+      "inherit_from": null,
+      "remove": [
+        "<Picture 1>"
+      ],
+      "add": [
+        "<Picture 2>#2"
+      ]
+    },
+    "SEG07-J03": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>"
+      ]
+    },
+    "SEG08-J01": {
+      "inherit_from": null,
+      "remove": [
+        "<Picture 1>"
+      ],
+      "add": [
+        "<Picture 1>#2"
+      ]
+    },
+    "SEG09-J01": {
+      "inherit_from": null
+    },
+    "SEG09-J02": {
+      "inherit_from": null,
+      "remove": [
+        "<Picture 1>"
+      ],
+      "add": [
+        "<Picture 2>#2"
+      ]
+    },
+    "SEG09-J03": {
+      "inherit_from": null,
+      "remove": [
+        "<Picture 1>"
+      ],
+      "add": [
+        "<Picture 2>#2"
+      ]
+    },
+    "SEG10-J01": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 2>#2"
+      ]
+    },
+    "SEG10-J02": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 1>"
+      ]
+    },
+    "SEG11-J01": {
+      "inherit_from": null
+    },
+    "SEG11-J02": {
+      "inherit_from": null,
+      "remove": [
+        "<Picture 1>"
+      ],
+      "add": [
+        "<Picture 2>#2"
+      ]
+    },
+    "SEG12-J01": {
+      "inherit_from": null
+    },
+    "SEG12-J02": {
+      "inherit_from": null
+    },
+    "SEG13-J01": {
+      "inherit_from": null,
+      "remove": [
+        "<Picture 1>"
+      ],
+      "add": [
+        "<Picture 2>#2"
+      ]
+    },
+    "SEG14-J01": {
+      "inherit_from": null
+    },
+    "SEG14-J02": {
+      "inherit_from": null,
+      "add": [
+        "<Picture 2>#2"
+      ]
+    },
+    "SEG15-J01": {
+      "inherit_from": null
+    },
+    "SEG15-J02": {
+      "inherit_from": null,
+      "remove": [
+        "<Picture 1>"
+      ],
+      "add": [
+        "<Picture 2>#2"
+      ]
+    },
+    "SEG16-J01": {
+      "inherit_from": null,
+      "remove": [
+        "<Picture 1>"
+      ],
+      "add": [
+        "<Picture 2>#2"
+      ]
+    },
+    "SEG13-J02": {
+      "inherit_from": null,
+      "remove": [
+        "<Picture 1>"
+      ],
+      "add": [
+        "<Picture 2>#2"
+      ]
+    }
+  },
+  "warnings": [
+    "开头 SEG01-J01/J02 绑定房夫人原片切片（SRC_OPEN）；四条福利片用于中后段摆拍/福利翻拍，全部真实绑定引导视频。",
+    "全部全身/腿部/鞋履可见镜头只用 huo_redgold 作唯一全身服装与人体比例权威；不把半身参考补全成全身。",
+    "黑发胸上/面部近景只用同源 ref_face；SEG01-J01 同时绑定 huo_redgold（Picture 1 全身）+ ref_face（Picture 2 脸部细节）。",
+    "白发 huo_white 仅用于腰上/胸上/面部镜头；不拍腿、不补裙摆；本版不设白发全身镜头。",
+    "所有参考视频只提供动作/姿态/机位/特效节奏；成片必须是写实真人实拍质感，不继承源身份、服装、白底、二次元画风、水印、界面字与音轨。",
+    "特效只用火灵儿自己的语汇：火桑花瓣迸散、流焰光丝、余烬火星、火焰弧与火凰虚影、花瓣凝止、水面火色倒影；不使用源片冰晶、水花、青色风元素。",
+    "独立 Job 之间默认硬切；上一段重心、裙摆、发丝与摄影机状态不由文字伪继承。"
+  ],
+  "creative_direction": {
+    "creative_mode": "fusion",
+    "reference_inputs": [
+      {
+        "reference_id": "SRC_OPEN",
+        "source_type": "video",
+        "authority_scope": [
+          "lying_rest_pose_no_wake",
+          "low_angle_foot_and_ankle_survey",
+          "legs_and_skirt_hem_line",
+          "dual_hands_pressed_on_chest",
+          "face_close_up_lip_trace",
+          "head_turn_aside"
+        ],
+        "applicable_targets": [
+          "SEG01-J01",
+          "SEG01-J02"
+        ],
+        "confidence": "high",
+        "adaptation_status": "adopted",
+        "adopted_reason": "开头按房夫人原片翻拍：极近低角足踝与小腿、腿部与裙裾、双手交叠按胸、面部微启唇、头轻侧转五个镜序与镜距；她全程躺着休息，不惊醒、不坐起、不加惊醒剧情。",
+        "rejected_reason": "不继承黑色床铺与室内陈设、源角色脸与发色、面纱与青绿3D材质、源音轨；场景换成室外火桑林落花床，材质换成写实真人。",
+        "clips": [
+          {
+            "job_id": "SEG01-J01",
+            "file": "reference/clips_v5/SEG01-J01__SRC_OPEN_0.000-4.430.mp4",
+            "start": 0.0,
+            "end": 4.43
+          },
+          {
+            "job_id": "SEG01-J02",
+            "file": "reference/clips_v5/SEG01-J02__SRC_OPEN_1.780-4.110.mp4",
+            "start": 1.78,
+            "end": 4.11
+          }
+        ]
+      },
+      {
+        "reference_id": "SRC_POSE01",
+        "source_type": "video",
+        "authority_scope": [
+          "fanservice_full_body_dance_energy",
+          "arm_and_leg_lines",
+          "spin_and_pose_lock",
+          "fast_arrive_brake_hold_tempo",
+          "playful_eye_contact"
+        ],
+        "applicable_targets": [
+          "SEG01-J03",
+          "SEG01-J03",
+          "SEG02-J01",
+          "SEG03-J02",
+          "SEG04-J01",
+          "SEG04-J02",
+          "SEG06-J01",
+          "SEG06-J02",
+          "SEG09-J01",
+          "SEG11-J01",
+          "SEG12-J01",
+          "SEG14-J01"
+        ],
+        "confidence": "high",
+        "adaptation_status": "adopted",
+        "adopted_reason": "SEG01-J03 起从躺卧平滑起身进舞时借其站起后的臂线与旋身能量；其余切片供给对应 Job 的全身舞姿、旋身与急停。冰爆与水花转译为火灵儿自身的火桑花瓣迸散、流焰光丝与火凰虚影，不搬用源片冰水。",
+        "rejected_reason": "不继承白底棚景、二次元画风、角色脸与蓝白发色、泳装短裤、冰晶水花本身、源音轨；只保留其特效触发节奏与拍摄手法。",
+        "clips": [
+          {
+            "job_id": "SEG01-J03",
+            "file": "reference/clips_v5/SEG01-J03__POSE01_A_2.320-4.950.mp4",
+            "start": 2.32,
+            "end": 4.95
+          },
+          {
+            "job_id": "SEG02-J01",
+            "file": "reference/clips_v5/SEG02-J01__POSE01_B_4.950-7.867.mp4",
+            "start": 4.95,
+            "end": 7.867
+          },
+          {
+            "job_id": "SEG03-J02",
+            "file": "reference/clips_v5/SEG03-J02__POSE01_C_6.000-8.400.mp4",
+            "start": 6.0,
+            "end": 8.4
+          },
+          {
+            "job_id": "SEG04-J01",
+            "file": "reference/clips_v5/SEG04-J01__POSE01_A_2.320-4.950.mp4",
+            "start": 2.32,
+            "end": 4.95
+          },
+          {
+            "job_id": "SEG04-J02",
+            "file": "reference/clips_v5/SEG04-J02__POSE01_A_2.320-4.950.mp4",
+            "start": 2.32,
+            "end": 4.95
+          },
+          {
+            "job_id": "SEG06-J02",
+            "file": "reference/clips_v5/SEG06-J02__POSE01_D_7.867-10.017.mp4",
+            "start": 7.867,
+            "end": 10.017
+          },
+          {
+            "job_id": "SEG09-J01",
+            "file": "reference/clips_v5/SEG09-J01__POSE01_B_4.950-7.867.mp4",
+            "start": 4.95,
+            "end": 7.867
+          },
+          {
+            "job_id": "SEG11-J01",
+            "file": "reference/clips_v5/SEG11-J01__POSE01_C_6.000-8.400.mp4",
+            "start": 6.0,
+            "end": 8.4
+          },
+          {
+            "job_id": "SEG12-J01",
+            "file": "reference/clips_v5/SEG12-J01__POSE01_A_2.320-4.950.mp4",
+            "start": 2.32,
+            "end": 4.95
+          },
+          {
+            "job_id": "SEG06-J01",
+            "file": "reference/clips_v5/SEG06-J01__POSE01_FULL_0.000-9.900.mp4",
+            "start": 0.0,
+            "end": 9.9
+          },
+          {
+            "job_id": "SEG14-J01",
+            "file": "reference/clips_v5/SEG14-J01__POSE01_A_2.320-4.950.mp4",
+            "start": 2.32,
+            "end": 4.95
+          }
+        ]
+      },
+      {
+        "reference_id": "SRC_POSE02",
+        "source_type": "video",
+        "authority_scope": [
+          "face_close_up_micro_expression",
+          "hand_to_ear_and_hair",
+          "eye_lift",
+          "lip_settle",
+          "extreme_close_up_tempo"
+        ],
+        "applicable_targets": [
+          "SEG05-J02",
+          "SEG05-J03",
+          "SEG09-J03",
+          "SEG14-J02",
+          "SEG16-J01"
+        ],
+        "confidence": "high",
+        "adaptation_status": "adopted",
+        "adopted_reason": "胸上/面部近景翻拍式融合：保留源片摸发、指尖近耳、指尖近唇、抬眸轻笑的镜头距离、手势顺序与节奏；全部表情轻微，甜而克制，只用于胸上近景。",
+        "rejected_reason": "不继承白底、二次元五官、银紫发色、白紫服装、快切与源 BGM。",
+        "clips": [
+          {
+            "job_id": "SEG05-J02",
+            "file": "reference/clips_v5/SEG05-J02__POSE02_B_3.483-6.533.mp4",
+            "start": 3.483,
+            "end": 6.533
+          },
+          {
+            "job_id": "SEG05-J03",
+            "file": "reference/clips_v5/SEG05-J03__POSE02_C_6.533-10.017.mp4",
+            "start": 6.533,
+            "end": 10.017
+          },
+          {
+            "job_id": "SEG09-J03",
+            "file": "reference/clips_v5/SEG09-J03__POSE02_A_0.000-2.983.mp4",
+            "start": 0.0,
+            "end": 2.983
+          },
+          {
+            "job_id": "SEG14-J02",
+            "file": "reference/clips_v5/SEG14-J02__POSE02_C_6.533-10.017.mp4",
+            "start": 6.533,
+            "end": 10.017
+          },
+          {
+            "job_id": "SEG16-J01",
+            "file": "reference/clips_v5/SEG16-J01__POSE02_C_6.533-10.017.mp4",
+            "start": 6.533,
+            "end": 10.017
+          }
+        ]
+      },
+      {
+        "reference_id": "SRC_POSE03",
+        "source_type": "video",
+        "authority_scope": [
+          "hand_to_collarbone",
+          "finger_to_lip",
+          "palm_to_lens_depth",
+          "side_glance",
+          "playful_shoulder_line"
+        ],
+        "applicable_targets": [
+          "SEG02-J02",
+          "SEG03-J01",
+          "SEG05-J01",
+          "SEG07-J02",
+          "SEG08-J01",
+          "SEG09-J02",
+          "SEG10-J01",
+          "SEG11-J02",
+          "SEG13-J01",
+          "SEG15-J02"
+        ],
+        "confidence": "high",
+        "adaptation_status": "adopted",
+        "adopted_reason": "胸上近景翻拍式融合：保留掩口轻笑、手指点唇、手到锁骨、掌心向镜的纵深与侧眼节奏；对应歌词的俏皮、淡淡惆怅与甜蜜，表情轻，不夸张。",
+        "rejected_reason": "不继承白底、二次元角色、青绿双马尾、泳装白衬衫、内部快切、屏幕字与源 BGM。",
+        "clips": [
+          {
+            "job_id": "SEG02-J02",
+            "file": "reference/clips_v5/SEG02-J02__POSE03_B_3.400-5.900.mp4",
+            "start": 3.4,
+            "end": 5.9
+          },
+          {
+            "job_id": "SEG03-J01",
+            "file": "reference/clips_v5/SEG03-J01__POSE03_C_5.900-8.017.mp4",
+            "start": 5.9,
+            "end": 8.017
+          },
+          {
+            "job_id": "SEG05-J01",
+            "file": "reference/clips_v5/SEG05-J01__POSE03_B_3.400-5.900.mp4",
+            "start": 3.4,
+            "end": 5.9
+          },
+          {
+            "job_id": "SEG07-J02",
+            "file": "reference/clips_v5/SEG07-J02__POSE03_A_1.733-4.667.mp4",
+            "start": 1.733,
+            "end": 4.667
+          },
+          {
+            "job_id": "SEG08-J01",
+            "file": "reference/clips_v5/SEG08-J01__POSE03_A_1.733-4.667.mp4",
+            "start": 1.733,
+            "end": 4.667
+          },
+          {
+            "job_id": "SEG09-J02",
+            "file": "reference/clips_v5/SEG09-J02__POSE03_B_3.400-5.900.mp4",
+            "start": 3.4,
+            "end": 5.9
+          },
+          {
+            "job_id": "SEG10-J01",
+            "file": "reference/clips_v5/SEG10-J01__POSE03_B_3.400-5.900.mp4",
+            "start": 3.4,
+            "end": 5.9
+          },
+          {
+            "job_id": "SEG11-J02",
+            "file": "reference/clips_v5/SEG11-J02__POSE03_C_5.900-8.017.mp4",
+            "start": 5.9,
+            "end": 8.017
+          },
+          {
+            "job_id": "SEG15-J02",
+            "file": "reference/clips_v5/SEG15-J02__POSE03_A_1.733-4.667.mp4",
+            "start": 1.733,
+            "end": 4.667
+          },
+          {
+            "job_id": "SEG13-J01",
+            "file": "reference/clips_v5/SEG13-J01__POSE03_FULL_0.000-8.000.mp4",
+            "start": 0.0,
+            "end": 8.0
+          }
+        ]
+      },
+      {
+        "reference_id": "SRC_POSE04",
+        "source_type": "video",
+        "authority_scope": [
+          "ankle_and_step_detail",
+          "side_body_counter_pull",
+          "back_hair_whip",
+          "look_back_over_shoulder"
+        ],
+        "applicable_targets": [
+          "SEG07-J01",
+          "SEG07-J03",
+          "SEG10-J02",
+          "SEG12-J02",
+          "SEG13-J02",
+          "SEG15-J01"
+        ],
+        "confidence": "high",
+        "adaptation_status": "adopted",
+        "adopted_reason": "全身与胸上镜头翻拍式融合：保留踝部步法、侧身重心、背身甩发、四分之三回眸与腰肩对拉的动作顺序与节奏；场景为室外火桑林，不继承源角色与白底。",
+        "rejected_reason": "不继承白底、二次元角色、青绿发色、厚底凉鞋与短裤、比 V 与掌心遮镜编排、源 BGM。",
+        "clips": [
+          {
+            "job_id": "SEG07-J01",
+            "file": "reference/clips_v5/SEG07-J01__POSE04_A_0.000-2.417.mp4",
+            "start": 0.0,
+            "end": 2.417
+          },
+          {
+            "job_id": "SEG07-J03",
+            "file": "reference/clips_v5/SEG07-J03__POSE04_B_2.417-4.483.mp4",
+            "start": 2.417,
+            "end": 4.483
+          },
+          {
+            "job_id": "SEG10-J02",
+            "file": "reference/clips_v5/SEG10-J02__POSE04_C_4.483-6.817.mp4",
+            "start": 4.483,
+            "end": 6.817
+          },
+          {
+            "job_id": "SEG12-J02",
+            "file": "reference/clips_v5/SEG12-J02__POSE04_B_2.417-4.483.mp4",
+            "start": 2.417,
+            "end": 4.483
+          },
+          {
+            "job_id": "SEG15-J01",
+            "file": "reference/clips_v5/SEG15-J01__POSE04_C_4.483-6.817.mp4",
+            "start": 4.483,
+            "end": 6.817
+          },
+          {
+            "job_id": "SEG13-J02",
+            "file": "reference/clips_v5/SEG13-J02__POSE04_C_4.483-6.817.mp4",
+            "start": 4.483,
+            "end": 6.817
+          }
+        ]
+      }
+    ]
+  }
+}

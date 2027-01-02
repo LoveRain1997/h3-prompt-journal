@@ -1,0 +1,930 @@
+{
+  "schema": "video-job-spec/1",
+  "mode": "dance",
+  "engine": {
+    "preference": "tela",
+    "fallback": "none",
+    "hybrid": false
+  },
+  "output": {
+    "aspect_ratio": "4:3",
+    "megapixels": "auto",
+    "fps": null,
+    "align": 32
+  },
+  "requires": [
+    "audio",
+    "ref_image",
+    "ref_video"
+  ],
+  "jobs": [
+    {
+      "id": "SEG01-J01",
+      "seconds": 4.43,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 107,
+        "frames": 107,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 4.458
+      },
+      "prompt_chars": 5835,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png",
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG01-J01__SRC_OPEN_0.000-4.430.mp4",
+      "audio": [
+        "task/audio_cuts/seg01_00m00p00s-00m13p00s-seg01-j01.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG01-J01.mp4"
+    },
+    {
+      "id": "SEG01-J02",
+      "seconds": 2.33,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 56,
+        "frames": 56,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 2.333
+      },
+      "prompt_chars": 3935,
+      "ref_images": [
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG01-J02__SRC_OPEN_1.780-4.110.mp4",
+      "audio": [
+        "task/audio_cuts/seg01_00m00p00s-00m13p00s-seg01-j02.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG01-J02.mp4"
+    },
+    {
+      "id": "SEG01-J03",
+      "seconds": 6.24,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 158,
+        "frames": 158,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 6.583
+      },
+      "prompt_chars": 5265,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG01-J03__POSE01_A_2.320-4.950.mp4",
+      "audio": [
+        "task/audio_cuts/seg01_00m00p00s-00m13p00s-seg01-j03.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG01-J03.mp4"
+    },
+    {
+      "id": "SEG02-J01",
+      "seconds": 7.4,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 192,
+        "frames": 192,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.0
+      },
+      "prompt_chars": 5849,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG02-J01__POSE01_B_4.950-7.867.mp4",
+      "audio": [
+        "task/audio_cuts/seg02_00m13p00s-00m28p40s-seg02-j01.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG02-J01.mp4"
+    },
+    {
+      "id": "SEG02-J02",
+      "seconds": 8.0,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 192,
+        "frames": 192,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.0
+      },
+      "prompt_chars": 5116,
+      "ref_images": [
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG02-J02__POSE03_B_3.400-5.900.mp4",
+      "audio": [
+        "task/audio_cuts/seg02_00m13p00s-00m28p40s-seg02-j02.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG02-J02.mp4"
+    },
+    {
+      "id": "SEG03-J01",
+      "seconds": 6.5,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 158,
+        "frames": 158,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 6.583
+      },
+      "prompt_chars": 4494,
+      "ref_images": [
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG03-J01__POSE03_C_5.900-8.017.mp4",
+      "audio": [
+        "task/audio_cuts/seg03_00m28p40s-00m42p00s-seg03-j01.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG03-J01.mp4"
+    },
+    {
+      "id": "SEG03-J02",
+      "seconds": 7.1,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 175,
+        "frames": 175,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 7.292
+      },
+      "prompt_chars": 5633,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG03-J02__POSE01_C_6.000-8.400.mp4",
+      "audio": [
+        "task/audio_cuts/seg03_00m28p40s-00m42p00s-seg03-j02.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG03-J02.mp4"
+    },
+    {
+      "id": "SEG04-J01",
+      "seconds": 8.2,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 209,
+        "frames": 209,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.708
+      },
+      "prompt_chars": 5631,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG04-J01__POSE01_A_2.320-4.950.mp4",
+      "audio": [
+        "task/audio_cuts/seg04_00m42p00s-00m58p90s-seg04-j01.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG04-J01.mp4"
+    },
+    {
+      "id": "SEG04-J02",
+      "seconds": 8.7,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 209,
+        "frames": 209,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.708
+      },
+      "prompt_chars": 5471,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG04-J02__POSE01_A_2.320-4.950.mp4",
+      "audio": [
+        "task/audio_cuts/seg04_00m42p00s-00m58p90s-seg04-j02.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG04-J02.mp4"
+    },
+    {
+      "id": "SEG05-J01",
+      "seconds": 4.8,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 124,
+        "frames": 124,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 5.167
+      },
+      "prompt_chars": 4196,
+      "ref_images": [
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG05-J01__POSE03_B_3.400-5.900.mp4",
+      "audio": [
+        "task/audio_cuts/seg05_00m58p90s-01m17p00s-seg05-j01.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG05-J01.mp4"
+    },
+    {
+      "id": "SEG05-J02",
+      "seconds": 6.8,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 175,
+        "frames": 175,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 7.292
+      },
+      "prompt_chars": 4576,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png",
+        "assets/images/银发金饰红衣幻境肖像.png",
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG05-J02__POSE02_B_3.483-6.533.mp4",
+      "audio": [
+        "task/audio_cuts/seg05_00m58p90s-01m17p00s-seg05-j02.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG05-J02.mp4"
+    },
+    {
+      "id": "SEG05-J03",
+      "seconds": 6.5,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 158,
+        "frames": 158,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 6.583
+      },
+      "prompt_chars": 4547,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png",
+        "assets/images/银发金饰红衣幻境肖像.png",
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG05-J03__POSE02_C_6.533-10.017.mp4",
+      "audio": [
+        "task/audio_cuts/seg05_00m58p90s-01m17p00s-seg05-j03.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG05-J03.mp4"
+    },
+    {
+      "id": "SEG06-J01",
+      "seconds": 10.0,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 243,
+        "frames": 243,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 10.125
+      },
+      "prompt_chars": 5930,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG06-J01__POSE01_FULL_0.000-9.900.mp4",
+      "audio": [
+        "task/audio_cuts/seg06_01m17p00s-01m35p00s-seg06-j01.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG06-J01.mp4"
+    },
+    {
+      "id": "SEG06-J02",
+      "seconds": 8.0,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 192,
+        "frames": 192,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.0
+      },
+      "prompt_chars": 5141,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG06-J02__POSE01_D_7.867-10.017.mp4",
+      "audio": [
+        "task/audio_cuts/seg06_01m17p00s-01m35p00s-seg06-j02.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG06-J02.mp4"
+    },
+    {
+      "id": "SEG07-J01",
+      "seconds": 7.4,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 192,
+        "frames": 192,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.0
+      },
+      "prompt_chars": 5064,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG07-J01__POSE04_A_0.000-2.417.mp4",
+      "audio": [
+        "task/audio_cuts/seg07_01m35p00s-01m56p50s-seg07-j01.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG07-J01.mp4"
+    },
+    {
+      "id": "SEG07-J02",
+      "seconds": 6.6,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 175,
+        "frames": 175,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 7.292
+      },
+      "prompt_chars": 4335,
+      "ref_images": [
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG07-J02__POSE03_A_1.733-4.667.mp4",
+      "audio": [
+        "task/audio_cuts/seg07_01m35p00s-01m56p50s-seg07-j02.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG07-J02.mp4"
+    },
+    {
+      "id": "SEG07-J03",
+      "seconds": 7.5,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 192,
+        "frames": 192,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.0
+      },
+      "prompt_chars": 4917,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png",
+        "assets/images/银发金饰红衣幻境肖像.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG07-J03__POSE04_B_2.417-4.483.mp4",
+      "audio": [
+        "task/audio_cuts/seg07_01m35p00s-01m56p50s-seg07-j03.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG07-J03.mp4"
+    },
+    {
+      "id": "SEG08-J01",
+      "seconds": 8.4,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 209,
+        "frames": 209,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.708
+      },
+      "prompt_chars": 5580,
+      "ref_images": [
+        "assets/images/银发金饰红衣幻境肖像.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG08-J01__POSE03_A_1.733-4.667.mp4",
+      "audio": [
+        "task/audio_cuts/seg08_01m56p50s-02m04p90s.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG08-J01.mp4"
+    },
+    {
+      "id": "SEG09-J01",
+      "seconds": 8.3,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 209,
+        "frames": 209,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.708
+      },
+      "prompt_chars": 5274,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG09-J01__POSE01_B_4.950-7.867.mp4",
+      "audio": [
+        "task/audio_cuts/seg09_02m04p90s-02m23p60s-seg09-j01.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG09-J01.mp4"
+    },
+    {
+      "id": "SEG09-J02",
+      "seconds": 7.9,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 192,
+        "frames": 192,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.0
+      },
+      "prompt_chars": 4417,
+      "ref_images": [
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG09-J02__POSE03_B_3.400-5.900.mp4",
+      "audio": [
+        "task/audio_cuts/seg09_02m04p90s-02m23p60s-seg09-j02.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG09-J02.mp4"
+    },
+    {
+      "id": "SEG09-J03",
+      "seconds": 2.5,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 73,
+        "frames": 73,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 3.042
+      },
+      "prompt_chars": 3681,
+      "ref_images": [
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG09-J03__POSE02_A_0.000-2.983.mp4",
+      "audio": [
+        "task/audio_cuts/seg09_02m04p90s-02m23p60s-seg09-j03.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG09-J03.mp4"
+    },
+    {
+      "id": "SEG10-J01",
+      "seconds": 7.8,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 192,
+        "frames": 192,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.0
+      },
+      "prompt_chars": 4519,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png",
+        "assets/images/银发金饰红衣幻境肖像.png",
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG10-J01__POSE03_B_3.400-5.900.mp4",
+      "audio": [
+        "task/audio_cuts/seg10_02m23p60s-02m39p50s-seg10-j01.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG10-J01.mp4"
+    },
+    {
+      "id": "SEG10-J02",
+      "seconds": 8.1,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 209,
+        "frames": 209,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.708
+      },
+      "prompt_chars": 4999,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png",
+        "assets/images/银发金饰红衣幻境肖像.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG10-J02__POSE04_C_4.483-6.817.mp4",
+      "audio": [
+        "task/audio_cuts/seg10_02m23p60s-02m39p50s-seg10-j02.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG10-J02.mp4"
+    },
+    {
+      "id": "SEG11-J01",
+      "seconds": 7.3,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 192,
+        "frames": 192,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.0
+      },
+      "prompt_chars": 4829,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG11-J01__POSE01_C_6.000-8.400.mp4",
+      "audio": [
+        "task/audio_cuts/seg11_02m39p50s-02m53p20s-seg11-j01.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG11-J01.mp4"
+    },
+    {
+      "id": "SEG11-J02",
+      "seconds": 6.4,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 158,
+        "frames": 158,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 6.583
+      },
+      "prompt_chars": 4148,
+      "ref_images": [
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG11-J02__POSE03_C_5.900-8.017.mp4",
+      "audio": [
+        "task/audio_cuts/seg11_02m39p50s-02m53p20s-seg11-j02.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG11-J02.mp4"
+    },
+    {
+      "id": "SEG12-J01",
+      "seconds": 7.8,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 192,
+        "frames": 192,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.0
+      },
+      "prompt_chars": 4846,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG12-J01__POSE01_A_2.320-4.950.mp4",
+      "audio": [
+        "task/audio_cuts/seg12_02m53p20s-03m09p30s-seg12-j01.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG12-J01.mp4"
+    },
+    {
+      "id": "SEG12-J02",
+      "seconds": 8.3,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 209,
+        "frames": 209,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.708
+      },
+      "prompt_chars": 4767,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG12-J02__POSE04_B_2.417-4.483.mp4",
+      "audio": [
+        "task/audio_cuts/seg12_02m53p20s-03m09p30s-seg12-j02.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG12-J02.mp4"
+    },
+    {
+      "id": "SEG13-J01",
+      "seconds": 6.0,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 158,
+        "frames": 158,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 6.583
+      },
+      "prompt_chars": 4049,
+      "ref_images": [
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG13-J01__POSE03_FULL_0.000-8.000.mp4",
+      "audio": [
+        "task/audio_cuts/seg13_03m09p30s-03m20p55s-seg13-j01.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG13-J01.mp4"
+    },
+    {
+      "id": "SEG13-J02",
+      "seconds": 5.25,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 141,
+        "frames": 141,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 5.875
+      },
+      "prompt_chars": 4236,
+      "ref_images": [
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG13-J02__POSE04_C_4.483-6.817.mp4",
+      "audio": [
+        "task/audio_cuts/seg13_03m09p30s-03m20p55s-seg13-j02.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG13-J02.mp4"
+    },
+    {
+      "id": "SEG14-J01",
+      "seconds": 10.0,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 243,
+        "frames": 243,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 10.125
+      },
+      "prompt_chars": 5611,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG14-J01__POSE01_A_2.320-4.950.mp4",
+      "audio": [
+        "task/audio_cuts/seg14_03m20p55s-03m35p00s-seg14-j01.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG14-J01.mp4"
+    },
+    {
+      "id": "SEG14-J02",
+      "seconds": 4.45,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 107,
+        "frames": 107,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 4.458
+      },
+      "prompt_chars": 3924,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png",
+        "assets/images/银发金饰红衣幻境肖像.png",
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG14-J02__POSE02_C_6.533-10.017.mp4",
+      "audio": [
+        "task/audio_cuts/seg14_03m20p55s-03m35p00s-seg14-j02.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG14-J02.mp4"
+    },
+    {
+      "id": "SEG15-J01",
+      "seconds": 9.0,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 226,
+        "frames": 226,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 9.417
+      },
+      "prompt_chars": 5337,
+      "ref_images": [
+        "assets/images/红金流焰幻想礼服少女.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG15-J01__POSE04_C_4.483-6.817.mp4",
+      "audio": [
+        "task/audio_cuts/seg15_03m35p00s-03m52p50s-seg15-j01.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG15-J01.mp4"
+    },
+    {
+      "id": "SEG15-J02",
+      "seconds": 8.5,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 209,
+        "frames": 209,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.708
+      },
+      "prompt_chars": 4589,
+      "ref_images": [
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG15-J02__POSE03_A_1.733-4.667.mp4",
+      "audio": [
+        "task/audio_cuts/seg15_03m35p00s-03m52p50s-seg15-j02.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG15-J02.mp4"
+    },
+    {
+      "id": "SEG16-J01",
+      "seconds": 7.5,
+      "render_strategy": "single_pass",
+      "window_plan": {
+        "schema": "tela-window-plan/v1",
+        "render_strategy": "single_pass",
+        "total_frames": 192,
+        "frames": 192,
+        "overlap": 0,
+        "blend": null,
+        "rope": "global",
+        "expected_windows": 1,
+        "duration_seconds": 8.0
+      },
+      "prompt_chars": 4725,
+      "ref_images": [
+        "assets/images/ref_face_huo.png"
+      ],
+      "ref_video": "reference/clips_v5/SEG16-J01__POSE02_C_6.533-10.017.mp4",
+      "audio": [
+        "task/audio_cuts/seg16_03m52p50s-04m00p00s.mp3"
+      ],
+      "seed": null,
+      "output": "segments/SEG16-J01.mp4"
+    }
+  ],
+  "engines": {
+    "comfyui": {
+      "config": "project.json",
+      "workflow": "workflow.api.json"
+    },
+    "tela": {
+      "config": "project.json",
+      "workflow": "workflow.api.json",
+      "checkpoint": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "quant": "dit=int8,vae-video-dec=int8",
+      "vram_budget": null
+    }
+  }
+}

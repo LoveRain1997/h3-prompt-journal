@@ -1,0 +1,554 @@
+[
+ {
+  "start": 0,
+  "end": 158,
+  "source": "cut\\openingHQ.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 158
+ },
+ {
+  "start": 158,
+  "end": 350,
+  "source": "cut\\silkHQ.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 192
+ },
+ {
+  "start": 350,
+  "end": 518,
+  "source": "cut\\brow.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 168
+ },
+ {
+  "start": 518,
+  "end": 562,
+  "source": "segments\\SEG05-J02.mp4",
+  "first": 59,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 44
+ },
+ {
+  "start": 562,
+  "end": 754,
+  "source": "cut\\laughHQ.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 192
+ },
+ {
+  "start": 754,
+  "end": 856,
+  "source": "segments\\SEG03-J01.mp4",
+  "first": 52,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 102
+ },
+ {
+  "start": 856,
+  "end": 1025,
+  "source": "cut\\orchid.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 169
+ },
+ {
+  "start": 1025,
+  "end": 1193,
+  "source": "cut\\fanHD.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 168
+ },
+ {
+  "start": 1193,
+  "end": 1362,
+  "source": "cut\\fold.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 169
+ },
+ {
+  "start": 1362,
+  "end": 1604,
+  "source": "cut\\dreamHQ.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 242
+ },
+ {
+  "start": 1604,
+  "end": 1660,
+  "source": "segments\\SEG01-J02.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 56
+ },
+ {
+  "start": 1660,
+  "end": 1771,
+  "source": "cut\\overHQ.mp4",
+  "first": 10,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 111
+ },
+ {
+  "start": 1771,
+  "end": 1793,
+  "source": "segments\\SEG07-J02.mp4",
+  "first": 74,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 22
+ },
+ {
+  "start": 1793,
+  "end": 1951,
+  "source": "cut\\petals.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 158
+ },
+ {
+  "start": 1951,
+  "end": 2119,
+  "source": "cut\\heels.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 168
+ },
+ {
+  "start": 2119,
+  "end": 2245,
+  "source": "cut\\chaseHQ.mp4",
+  "first": 31,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 126
+ },
+ {
+  "start": 2245,
+  "end": 2287,
+  "source": "segments\\SEG07-J03.mp4",
+  "first": 7,
+  "crop": [
+   1.2,
+   0.5,
+   0.1
+  ],
+  "frames_used": 42
+ },
+ {
+  "start": 2287,
+  "end": 2455,
+  "source": "cut\\skip.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 168
+ },
+ {
+  "start": 2455,
+  "end": 2519,
+  "source": "cut\\brookHQ.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 64
+ },
+ {
+  "start": 2519,
+  "end": 2571,
+  "source": "segments\\SEG07-J02.mp4",
+  "first": 121,
+  "crop": [
+   1.02,
+   0.5,
+   0.5
+  ],
+  "frames_used": 52
+ },
+ {
+  "start": 2571,
+  "end": 2655,
+  "source": "segments\\SEG07-J03.mp4",
+  "first": 104,
+  "crop": [
+   1.06,
+   0.5,
+   0.2
+  ],
+  "frames_used": 84
+ },
+ {
+  "start": 2655,
+  "end": 2698,
+  "source": "segments\\SEG07-J02.mp4",
+  "first": 0,
+  "crop": [
+   1.12,
+   0.5,
+   0.5
+  ],
+  "frames_used": 43
+ },
+ {
+  "start": 2698,
+  "end": 2855,
+  "source": "cut\\reachHQ.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 157
+ },
+ {
+  "start": 2855,
+  "end": 3001,
+  "source": "cut\\threadHQ.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 146
+ },
+ {
+  "start": 3001,
+  "end": 3098,
+  "source": "cut\\threadHQ.mp4",
+  "first": 146,
+  "crop": [
+   1.18,
+   0.48,
+   0.36
+  ],
+  "frames_used": 97
+ },
+ {
+  "start": 3098,
+  "end": 3245,
+  "source": "cut\\silverHQ.mp4",
+  "first": 7,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 147
+ },
+ {
+  "start": 3245,
+  "end": 3413,
+  "source": "cut\\frost.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 168
+ },
+ {
+  "start": 3413,
+  "end": 3500,
+  "source": "cut\\veilHQ.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 87
+ },
+ {
+  "start": 3500,
+  "end": 3675,
+  "source": "cut\\moonHQ.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 175
+ },
+ {
+  "start": 3675,
+  "end": 3739,
+  "source": "cut\\nightHQ.mp4",
+  "first": 8,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 64
+ },
+ {
+  "start": 3739,
+  "end": 3907,
+  "source": "cut\\turnHQ.mp4",
+  "first": 4,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 168
+ },
+ {
+  "start": 3907,
+  "end": 4075,
+  "source": "cut\\heroHD.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 168
+ },
+ {
+  "start": 4075,
+  "end": 4220,
+  "source": "cut\\chime.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 145
+ },
+ {
+  "start": 4220,
+  "end": 4390,
+  "source": "cut\\returning.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 170
+ },
+ {
+  "start": 4390,
+  "end": 4582,
+  "source": "cut\\againHQ.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 192
+ },
+ {
+  "start": 4582,
+  "end": 4726,
+  "source": "segments\\SEG14-J01.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 144
+ },
+ {
+  "start": 4726,
+  "end": 4811,
+  "source": "segments\\SEG14-J02.mp4",
+  "first": 8,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 85
+ },
+ {
+  "start": 4811,
+  "end": 4900,
+  "source": "segments\\SEG14-J01.mp4",
+  "first": 149,
+  "crop": [
+   1.15,
+   0.5,
+   0.16
+  ],
+  "frames_used": 89
+ },
+ {
+  "start": 4900,
+  "end": 5063,
+  "source": "cut\\farewellHQ.mp4",
+  "first": 4,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 163
+ },
+ {
+  "start": 5063,
+  "end": 5232,
+  "source": "cut\\duskHQ.mp4",
+  "first": 1,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 169
+ },
+ {
+  "start": 5232,
+  "end": 5317,
+  "source": "cut\\flowerHQ.mp4",
+  "first": 11,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 85
+ },
+ {
+  "start": 5317,
+  "end": 5401,
+  "source": "cut\\lampHQ.mp4",
+  "first": 0,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 84
+ },
+ {
+  "start": 5401,
+  "end": 5549,
+  "source": "cut\\coda.mp4",
+  "first": 15,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 148
+ },
+ {
+  "start": 5549,
+  "end": 5598,
+  "source": "segments\\SEG16-J01.mp4",
+  "first": 141,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 49
+ },
+ {
+  "start": 5598,
+  "end": 5716,
+  "source": "cut\\sleepHQ.mp4",
+  "first": 4,
+  "crop": [
+   1.14,
+   0.62,
+   0.51
+  ],
+  "frames_used": 118
+ },
+ {
+  "start": 5716,
+  "end": 5760,
+  "source": "cut\\flowerHQ.mp4",
+  "first": 96,
+  "crop": [
+   1,
+   0.5,
+   0.5
+  ],
+  "frames_used": 44
+ }
+]

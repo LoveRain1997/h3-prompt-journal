@@ -1,0 +1,439 @@
+{
+  "schema_version": "creative-context/v2",
+  "task": {
+    "route": "dance",
+    "unit": "whole_music_work",
+    "task_type": "full_music_mv",
+    "source_mode": "create_from_image"
+  },
+  "participation": {
+    "audio": {
+      "participation": "creative_basis"
+    },
+    "lyrics": {
+      "participation": "creative_basis"
+    }
+  },
+  "user_requirements": [
+    {
+      "requirement_id": "R01_OPEN_REMAKE",
+      "kind": "require_reference_fusion",
+      "statement": "开头严格按原视频翻拍：只是躺着休息，不惊醒、不坐起、不加惊醒剧情；镜序与镜距跟原片，全部绑定真实引导切片。",
+      "evidence_excerpt": "开头按 房夫人提前看了剧本后~ - Trim.mp4 原视频翻拍：只是普通的睡觉、躺着休息，不是“午夜惊醒”，不突然坐起，不加惊醒剧情。",
+      "source_ids": [
+        "SRC_OPEN"
+      ]
+    },
+    {
+      "requirement_id": "R02_POSE_REMAKE",
+      "kind": "require_reference_fusion",
+      "statement": "四条福利参考视频全部用于中后段摆拍/福利翻拍，姿势、视角、运镜按参考片，并全部真实绑定引导视频；不用它们的背景音乐。",
+      "evidence_excerpt": "其余 4 条视频是人物福利特写参考，用在合适段落并接上翻拍效果；姿势、视角、运镜要按参考视频来，不能用它们的背景 BGM。",
+      "source_ids": [
+        "SRC_POSE01",
+        "SRC_POSE02",
+        "SRC_POSE03",
+        "SRC_POSE04"
+      ]
+    },
+    {
+      "requirement_id": "R03_LINGER_VFX",
+      "kind": "require_causal_vfx",
+      "statement": "特效只能是火灵儿自己的火系语汇（火桑花瓣、流焰光丝、余烬、火焰弧、火凰虚影），由她的动作触发，不搬参考片的冰爆、水花、青色风与闪光粒子。",
+      "evidence_excerpt": "涉及到对应的特效的时候，你应该要懂吧？火灵儿，懂吧？不要发直接那个",
+      "source_ids": [
+        "SRC_POSE01",
+        "SRC_POSE02",
+        "SRC_POSE03",
+        "SRC_POSE04"
+      ]
+    },
+    {
+      "requirement_id": "R04_LYRIC_MOOD",
+      "kind": "require_lyrics_semantics",
+      "statement": "按歌词安排情绪，主要在卖萌、淡淡的忧伤、甜蜜之间；表情要轻，不做大哭大笑与夸张眉眼。",
+      "evidence_excerpt": "按歌词安排情绪，主要在卖萌、淡淡的忧伤、甜蜜之间；所有表情都要轻，H3 容易放大表情。"
+    },
+    {
+      "requirement_id": "R05_FRAME_AND_TONE",
+      "kind": "other",
+      "statement": "4:3 画幅、写实真人质感、室外火桑林；镜头贴近平身，紧全身到脚，不拍大片地板，不接受远景站桩。",
+      "evidence_excerpt": "4:3 的画面设计…写实风格…镜头距离要近，紧全身拉到脚即可，不要把大片地板拍进去"
+    },
+    {
+      "requirement_id": "R06_ART_FIRST_OUTSIDE_REMAKE",
+      "kind": "other",
+      "statement": "除开头翻拍与四条福利摆拍之外，其余段落以艺术性为先（歌词情绪、舞蹈编排、光影与特效），不逐帧照抄参考片。",
+      "evidence_excerpt": "所有东西一切以艺术性的，除了我明确要求的摆拍和福利的翻拍。之外，其他的都是以艺术性为主"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC_OPEN",
+      "kind": "video",
+      "path": "assets/videos/midnight_awakening_source.mp4",
+      "content_class": "binary",
+      "role": "opening_remake",
+      "notes": "开头翻拍原片：躺卧休息，足踝→腿→双手按胸→面部→头侧转，不惊醒。"
+    },
+    {
+      "source_id": "SRC_POSE01",
+      "kind": "video",
+      "path": "assets/videos/pose01_source.mp4",
+      "content_class": "binary",
+      "role": "pose_and_camera_reference",
+      "notes": "福利摆拍参考：全身舞姿、旋身、急停与特效触发节奏；不继承冰水特效、服装、白底与 BGM。"
+    },
+    {
+      "source_id": "SRC_POSE02",
+      "kind": "video",
+      "path": "assets/videos/pose02_source.mp4",
+      "content_class": "binary",
+      "role": "pose_and_camera_reference",
+      "notes": "福利摆拍参考：胸上/面部极近景，摸发、指尖近唇、抬眸；不继承白底、二次元五官与服装。"
+    },
+    {
+      "source_id": "SRC_POSE03",
+      "kind": "video",
+      "path": "assets/videos/pose03_source.mp4",
+      "content_class": "binary",
+      "role": "pose_and_camera_reference",
+      "notes": "福利摆拍参考：掩口轻笑、点唇、掌心向镜、侧眼、足踝插入镜；不继承泳装与青绿发色。"
+    },
+    {
+      "source_id": "SRC_POSE04",
+      "kind": "video",
+      "path": "assets/videos/pose04_source.mp4",
+      "content_class": "binary",
+      "role": "pose_and_camera_reference",
+      "notes": "福利摆拍参考：踝部步法特写、背身甩发、腰肩对拉、回眸与近景笑；不继承水面倒影与厚底凉鞋。"
+    },
+    {
+      "source_id": "yunshangyao",
+      "kind": "audio",
+      "path": "assets/audio/云裳谣 (1).wav",
+      "content_class": "binary",
+      "role": "target_soundtrack",
+      "notes": "240 秒目标歌曲，全片唯一音乐来源；139.5 BPM，4/4。"
+    },
+    {
+      "source_id": "lyrics_yunshangyao",
+      "kind": "lyrics",
+      "path": "task/music/lyrics.txt",
+      "content_class": "text",
+      "declared_coverage": "full",
+      "read_ranges": [
+        {
+          "start_line": 1,
+          "end_line": 62,
+          "range_sha256": "592932e5e5f69b84b98b1f6c3662ea119e1da68af78a6d0f2e1abf3255a53c9d",
+          "char_count": 585,
+          "source_sha256": "44e237242ace984759aec39b7242b7956e92241d28c6bc7d2c31283b51228251"
+        }
+      ],
+      "role": "lyric_semantics",
+      "notes": "整首歌词全文，用于情绪与句意分镜。"
+    },
+    {
+      "source_id": "huo_redgold_full",
+      "kind": "image",
+      "path": "assets/images/红金流焰幻想礼服少女.png",
+      "content_class": "binary",
+      "role": "identity_costume_authority",
+      "notes": "黑发状态火灵儿唯一全身权威：身份、发型、红金礼服结构、鞋履与配色。"
+    },
+    {
+      "source_id": "huo_face_chest",
+      "kind": "image",
+      "path": "assets/images/ref_face_huo.png",
+      "content_class": "binary",
+      "role": "face_authority_chest_up",
+      "notes": "黑发胸上/面部身份锚点，用于不露腰以下的近景与特写。"
+    },
+    {
+      "source_id": "huo_silver",
+      "kind": "image",
+      "path": "assets/images/银发金饰红衣幻境肖像.png",
+      "content_class": "binary",
+      "role": "face_authority_silver",
+      "notes": "白发状态只用腰上/胸上，永不出全身；青丝熬成白头段落使用。"
+    }
+  ],
+  "computed": {
+    "resolver_version": "c1-rev1",
+    "contract_resolution": {
+      "state": "RESOLVED",
+      "required_sources": [
+        {
+          "source_id": "yunshangyao",
+          "required_by_contract": true,
+          "reason_codes": [
+            "ROUTE_MATERIAL"
+          ],
+          "scope_state": "IN_SCOPE",
+          "requirement_state": "REQUIRED",
+          "availability": "PRESENT"
+        },
+        {
+          "source_id": "lyrics_yunshangyao",
+          "required_by_contract": true,
+          "reason_codes": [
+            "ROUTE_MATERIAL"
+          ],
+          "scope_state": "IN_SCOPE",
+          "requirement_state": "REQUIRED",
+          "availability": "PRESENT"
+        }
+      ],
+      "unresolved_reasons": []
+    },
+    "source_integrity": [
+      {
+        "source_id": "SRC_OPEN",
+        "locked_snapshot": {
+          "resolved_path": "assets/videos/midnight_awakening_source.mp4",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 1477414,
+          "total_lines": null,
+          "source_sha256": "0cfc6457d9bed50da88ce2a2cb8ca1a00bc994675ec9b2981d33760bafa746fd"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2027-01-02T06:27:50+08:00",
+          "observed": {
+            "resolved_path": "assets/videos/midnight_awakening_source.mp4",
+            "byte_length": 1477414,
+            "total_lines": null,
+            "source_sha256": "0cfc6457d9bed50da88ce2a2cb8ca1a00bc994675ec9b2981d33760bafa746fd"
+          }
+        }
+      },
+      {
+        "source_id": "SRC_POSE01",
+        "locked_snapshot": {
+          "resolved_path": "assets/videos/pose01_source.mp4",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 13389213,
+          "total_lines": null,
+          "source_sha256": "8dcd0917c70ecf5b4734ff3078c4f848525a33a5fc5e9b65b7420ef34ef6a378"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2027-01-02T06:27:50+08:00",
+          "observed": {
+            "resolved_path": "assets/videos/pose01_source.mp4",
+            "byte_length": 13389213,
+            "total_lines": null,
+            "source_sha256": "8dcd0917c70ecf5b4734ff3078c4f848525a33a5fc5e9b65b7420ef34ef6a378"
+          }
+        }
+      },
+      {
+        "source_id": "SRC_POSE02",
+        "locked_snapshot": {
+          "resolved_path": "assets/videos/pose02_source.mp4",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 9339269,
+          "total_lines": null,
+          "source_sha256": "7876cf480ab8a4dbe77c5b90ef752e4b8350a20e883af6d03ce44aab94a34486"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2027-01-02T06:27:50+08:00",
+          "observed": {
+            "resolved_path": "assets/videos/pose02_source.mp4",
+            "byte_length": 9339269,
+            "total_lines": null,
+            "source_sha256": "7876cf480ab8a4dbe77c5b90ef752e4b8350a20e883af6d03ce44aab94a34486"
+          }
+        }
+      },
+      {
+        "source_id": "SRC_POSE03",
+        "locked_snapshot": {
+          "resolved_path": "assets/videos/pose03_source.mp4",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 10662950,
+          "total_lines": null,
+          "source_sha256": "0eaecd538a401e355f6f186d3eb28d99f226a935de27248d13075dd7e5afbb8f"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2027-01-02T06:27:50+08:00",
+          "observed": {
+            "resolved_path": "assets/videos/pose03_source.mp4",
+            "byte_length": 10662950,
+            "total_lines": null,
+            "source_sha256": "0eaecd538a401e355f6f186d3eb28d99f226a935de27248d13075dd7e5afbb8f"
+          }
+        }
+      },
+      {
+        "source_id": "SRC_POSE04",
+        "locked_snapshot": {
+          "resolved_path": "assets/videos/pose04_source.mp4",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 10320296,
+          "total_lines": null,
+          "source_sha256": "afc5c0fa98eff26fbe32c1c6129df2627a8e04fbbc6c2c11d2fea3ba92ac3b4f"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2027-01-02T06:27:50+08:00",
+          "observed": {
+            "resolved_path": "assets/videos/pose04_source.mp4",
+            "byte_length": 10320296,
+            "total_lines": null,
+            "source_sha256": "afc5c0fa98eff26fbe32c1c6129df2627a8e04fbbc6c2c11d2fea3ba92ac3b4f"
+          }
+        }
+      },
+      {
+        "source_id": "yunshangyao",
+        "locked_snapshot": {
+          "resolved_path": "assets/audio/云裳谣 (1).wav",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 46093822,
+          "total_lines": null,
+          "source_sha256": "fa2d642daa52128cf287ea2f1296649020b610e03922708ac7d6cee1f02e751b"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2027-01-02T06:27:50+08:00",
+          "observed": {
+            "resolved_path": "assets/audio/云裳谣 (1).wav",
+            "byte_length": 46093822,
+            "total_lines": null,
+            "source_sha256": "fa2d642daa52128cf287ea2f1296649020b610e03922708ac7d6cee1f02e751b"
+          }
+        }
+      },
+      {
+        "source_id": "lyrics_yunshangyao",
+        "locked_snapshot": {
+          "resolved_path": "task/music/lyrics.txt",
+          "hash_mode": "normalized_text_sha256",
+          "byte_length": 1634,
+          "total_lines": 62,
+          "source_sha256": "44e237242ace984759aec39b7242b7956e92241d28c6bc7d2c31283b51228251"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2027-01-02T06:27:50+08:00",
+          "observed": {
+            "resolved_path": "task/music/lyrics.txt",
+            "byte_length": 1634,
+            "total_lines": 62,
+            "source_sha256": "44e237242ace984759aec39b7242b7956e92241d28c6bc7d2c31283b51228251"
+          }
+        }
+      },
+      {
+        "source_id": "huo_redgold_full",
+        "locked_snapshot": {
+          "resolved_path": "assets/images/红金流焰幻想礼服少女.png",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 2009422,
+          "total_lines": null,
+          "source_sha256": "94c0277921a8e49abad59d0855129687d7855e7781f66e74feceec6a95790eb4"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2027-01-02T06:27:50+08:00",
+          "observed": {
+            "resolved_path": "assets/images/红金流焰幻想礼服少女.png",
+            "byte_length": 2009422,
+            "total_lines": null,
+            "source_sha256": "94c0277921a8e49abad59d0855129687d7855e7781f66e74feceec6a95790eb4"
+          }
+        }
+      },
+      {
+        "source_id": "huo_face_chest",
+        "locked_snapshot": {
+          "resolved_path": "assets/images/ref_face_huo.png",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 1187537,
+          "total_lines": null,
+          "source_sha256": "fdfe8e34c91ed4941fa613710dd0627570ee49ad21e9be53e62c8fa54c429408"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2027-01-02T06:27:50+08:00",
+          "observed": {
+            "resolved_path": "assets/images/ref_face_huo.png",
+            "byte_length": 1187537,
+            "total_lines": null,
+            "source_sha256": "fdfe8e34c91ed4941fa613710dd0627570ee49ad21e9be53e62c8fa54c429408"
+          }
+        }
+      },
+      {
+        "source_id": "huo_silver",
+        "locked_snapshot": {
+          "resolved_path": "assets/images/银发金饰红衣幻境肖像.png",
+          "hash_mode": "raw_bytes_sha256",
+          "byte_length": 2447339,
+          "total_lines": null,
+          "source_sha256": "6c4662dd49dbac7e5ec3ca1f29424c9d71334380845e0e12f2e02eb519765fe5"
+        },
+        "verification": {
+          "integrity_state": "INTACT",
+          "checked_at": "2027-01-02T06:27:50+08:00",
+          "observed": {
+            "resolved_path": "assets/images/银发金饰红衣幻境肖像.png",
+            "byte_length": 2447339,
+            "total_lines": null,
+            "source_sha256": "6c4662dd49dbac7e5ec3ca1f29424c9d71334380845e0e12f2e02eb519765fe5"
+          }
+        }
+      }
+    ],
+    "composition": {
+      "composition_origin": "UNRESOLVED",
+      "trace_state": "UNRESOLVED",
+      "action_count": 0,
+      "conflicts": []
+    },
+    "lock": {
+      "state": "LOCKED",
+      "attempted_at": "2027-01-02T06:27:50+08:00",
+      "locked_at": "2027-01-02T06:27:50+08:00",
+      "input_fingerprint": "20a1ddef38f8eea311f08ab799587acee6db31c869b3a0df228bfc84dca6e05a",
+      "current_fingerprint": "20a1ddef38f8eea311f08ab799587acee6db31c869b3a0df228bfc84dca6e05a"
+    }
+  },
+  "execution": {
+    "engine": "tela",
+    "engine_locked": true,
+    "engine_selected_by": "explicit",
+    "capability_snapshot_sha256": "35db5b82f89257c4ee7fcfbe1ba83cd2e72242d0d508137851b4e82221531d44",
+    "workflow_sha256": null,
+    "engine_lock": {
+      "schema": "engine-lock/v2",
+      "policy_version": "engine-lock-policy/v2",
+      "engine": "tela",
+      "locked": true,
+      "selected_by": "explicit",
+      "selected_at": "2027-01-02T06:20:17+08:00",
+      "reason": "用户显式指定 tela",
+      "capability_snapshot_sha256": "35db5b82f89257c4ee7fcfbe1ba83cd2e72242d0d508137851b4e82221531d44",
+      "workflow_sha256": null,
+      "engine_version": "documented-only",
+      "status": "CONFIRMED",
+      "authority": "USER_EXPLICIT",
+      "protected": true,
+      "probe": {
+        "state": "NOT_RUN",
+        "checked_at": null,
+        "result": null,
+        "evidence": [],
+        "engine_version": "documented-only",
+        "capability_snapshot_sha256": "35db5b82f89257c4ee7fcfbe1ba83cd2e72242d0d508137851b4e82221531d44"
+      },
+      "previous_engine": null,
+      "decision_reason": null,
+      "history": []
+    }
+  }
+}

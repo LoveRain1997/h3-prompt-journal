@@ -1,0 +1,1656 @@
+{
+  "schema": "reference-resolution/v1",
+  "engine": "tela",
+  "slot_limit": 8,
+  "reference_assist": {
+    "enabled": false
+  },
+  "segments": {
+    "SEG01-J01": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        },
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 2>",
+          "input_slot": "ref_image_1",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG01-J02": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG01-J03": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG02-J01": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG02-J02": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG03-J01": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG03-J02": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG04-J01": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG04-J02": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG05-J01": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG05-J02": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        },
+        {
+          "asset_id": "img_003",
+          "file": "assets/images/银发金饰红衣幻境肖像.png",
+          "source": "assets/images/银发金饰红衣幻境肖像.png",
+          "role": "identity_costume",
+          "controls": [
+            "白发状态火灵儿的脸、神态与同一岁数感",
+            "银白长发、半扎发髻与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金色层叠颈饰与红宝石坠",
+            "红金抹胸礼服上半身、金线绣纹与半透红纱袖",
+            "金镯与红色手指甲"
+          ],
+          "preserve": [
+            "白发为同一人物的时间/记忆状态，不是衰老、第二人物或人格改变",
+            "只保留画面上半身可见的抹胸轮廓、金线绣纹、红金配饰与红纱袖"
+          ],
+          "forbid": [
+            "不继承灰色背景、半身裁切、静止站姿或垂直画幅",
+            "不把白发画成灰暗、衰弱、增龄或另一张脸",
+            "不得补出参考图未显示的裙摆、开衩、鞋履与下半身结构",
+            "不改动发饰、领口、主色与上半身服装结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 2>",
+          "input_slot": "ref_image_1",
+          "inherited_from": "project"
+        },
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 3>",
+          "input_slot": "ref_image_2"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG05-J03": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        },
+        {
+          "asset_id": "img_003",
+          "file": "assets/images/银发金饰红衣幻境肖像.png",
+          "source": "assets/images/银发金饰红衣幻境肖像.png",
+          "role": "identity_costume",
+          "controls": [
+            "白发状态火灵儿的脸、神态与同一岁数感",
+            "银白长发、半扎发髻与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金色层叠颈饰与红宝石坠",
+            "红金抹胸礼服上半身、金线绣纹与半透红纱袖",
+            "金镯与红色手指甲"
+          ],
+          "preserve": [
+            "白发为同一人物的时间/记忆状态，不是衰老、第二人物或人格改变",
+            "只保留画面上半身可见的抹胸轮廓、金线绣纹、红金配饰与红纱袖"
+          ],
+          "forbid": [
+            "不继承灰色背景、半身裁切、静止站姿或垂直画幅",
+            "不把白发画成灰暗、衰弱、增龄或另一张脸",
+            "不得补出参考图未显示的裙摆、开衩、鞋履与下半身结构",
+            "不改动发饰、领口、主色与上半身服装结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 2>",
+          "input_slot": "ref_image_1",
+          "inherited_from": "project"
+        },
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 3>",
+          "input_slot": "ref_image_2"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG06-J01": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG06-J02": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG07-J01": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG07-J02": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG07-J03": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        },
+        {
+          "asset_id": "img_003",
+          "file": "assets/images/银发金饰红衣幻境肖像.png",
+          "source": "assets/images/银发金饰红衣幻境肖像.png",
+          "role": "identity_costume",
+          "controls": [
+            "白发状态火灵儿的脸、神态与同一岁数感",
+            "银白长发、半扎发髻与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金色层叠颈饰与红宝石坠",
+            "红金抹胸礼服上半身、金线绣纹与半透红纱袖",
+            "金镯与红色手指甲"
+          ],
+          "preserve": [
+            "白发为同一人物的时间/记忆状态，不是衰老、第二人物或人格改变",
+            "只保留画面上半身可见的抹胸轮廓、金线绣纹、红金配饰与红纱袖"
+          ],
+          "forbid": [
+            "不继承灰色背景、半身裁切、静止站姿或垂直画幅",
+            "不把白发画成灰暗、衰弱、增龄或另一张脸",
+            "不得补出参考图未显示的裙摆、开衩、鞋履与下半身结构",
+            "不改动发饰、领口、主色与上半身服装结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 2>",
+          "input_slot": "ref_image_1",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG08-J01": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_003",
+          "file": "assets/images/银发金饰红衣幻境肖像.png",
+          "source": "assets/images/银发金饰红衣幻境肖像.png",
+          "role": "identity_costume",
+          "controls": [
+            "白发状态火灵儿的脸、神态与同一岁数感",
+            "银白长发、半扎发髻与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金色层叠颈饰与红宝石坠",
+            "红金抹胸礼服上半身、金线绣纹与半透红纱袖",
+            "金镯与红色手指甲"
+          ],
+          "preserve": [
+            "白发为同一人物的时间/记忆状态，不是衰老、第二人物或人格改变",
+            "只保留画面上半身可见的抹胸轮廓、金线绣纹、红金配饰与红纱袖"
+          ],
+          "forbid": [
+            "不继承灰色背景、半身裁切、静止站姿或垂直画幅",
+            "不把白发画成灰暗、衰弱、增龄或另一张脸",
+            "不得补出参考图未显示的裙摆、开衩、鞋履与下半身结构",
+            "不改动发饰、领口、主色与上半身服装结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG09-J01": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG09-J02": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG09-J03": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG10-J01": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        },
+        {
+          "asset_id": "img_003",
+          "file": "assets/images/银发金饰红衣幻境肖像.png",
+          "source": "assets/images/银发金饰红衣幻境肖像.png",
+          "role": "identity_costume",
+          "controls": [
+            "白发状态火灵儿的脸、神态与同一岁数感",
+            "银白长发、半扎发髻与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金色层叠颈饰与红宝石坠",
+            "红金抹胸礼服上半身、金线绣纹与半透红纱袖",
+            "金镯与红色手指甲"
+          ],
+          "preserve": [
+            "白发为同一人物的时间/记忆状态，不是衰老、第二人物或人格改变",
+            "只保留画面上半身可见的抹胸轮廓、金线绣纹、红金配饰与红纱袖"
+          ],
+          "forbid": [
+            "不继承灰色背景、半身裁切、静止站姿或垂直画幅",
+            "不把白发画成灰暗、衰弱、增龄或另一张脸",
+            "不得补出参考图未显示的裙摆、开衩、鞋履与下半身结构",
+            "不改动发饰、领口、主色与上半身服装结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 2>",
+          "input_slot": "ref_image_1",
+          "inherited_from": "project"
+        },
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 3>",
+          "input_slot": "ref_image_2"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG10-J02": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        },
+        {
+          "asset_id": "img_003",
+          "file": "assets/images/银发金饰红衣幻境肖像.png",
+          "source": "assets/images/银发金饰红衣幻境肖像.png",
+          "role": "identity_costume",
+          "controls": [
+            "白发状态火灵儿的脸、神态与同一岁数感",
+            "银白长发、半扎发髻与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金色层叠颈饰与红宝石坠",
+            "红金抹胸礼服上半身、金线绣纹与半透红纱袖",
+            "金镯与红色手指甲"
+          ],
+          "preserve": [
+            "白发为同一人物的时间/记忆状态，不是衰老、第二人物或人格改变",
+            "只保留画面上半身可见的抹胸轮廓、金线绣纹、红金配饰与红纱袖"
+          ],
+          "forbid": [
+            "不继承灰色背景、半身裁切、静止站姿或垂直画幅",
+            "不把白发画成灰暗、衰弱、增龄或另一张脸",
+            "不得补出参考图未显示的裙摆、开衩、鞋履与下半身结构",
+            "不改动发饰、领口、主色与上半身服装结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 2>",
+          "input_slot": "ref_image_1",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG11-J01": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG11-J02": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG12-J01": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG12-J02": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG13-J01": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG13-J02": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG14-J01": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG14-J02": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        },
+        {
+          "asset_id": "img_003",
+          "file": "assets/images/银发金饰红衣幻境肖像.png",
+          "source": "assets/images/银发金饰红衣幻境肖像.png",
+          "role": "identity_costume",
+          "controls": [
+            "白发状态火灵儿的脸、神态与同一岁数感",
+            "银白长发、半扎发髻与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金色层叠颈饰与红宝石坠",
+            "红金抹胸礼服上半身、金线绣纹与半透红纱袖",
+            "金镯与红色手指甲"
+          ],
+          "preserve": [
+            "白发为同一人物的时间/记忆状态，不是衰老、第二人物或人格改变",
+            "只保留画面上半身可见的抹胸轮廓、金线绣纹、红金配饰与红纱袖"
+          ],
+          "forbid": [
+            "不继承灰色背景、半身裁切、静止站姿或垂直画幅",
+            "不把白发画成灰暗、衰弱、增龄或另一张脸",
+            "不得补出参考图未显示的裙摆、开衩、鞋履与下半身结构",
+            "不改动发饰、领口、主色与上半身服装结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 2>",
+          "input_slot": "ref_image_1",
+          "inherited_from": "project"
+        },
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 3>",
+          "input_slot": "ref_image_2"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG15-J01": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_002",
+          "file": "assets/images/红金流焰幻想礼服少女.png",
+          "source": "assets/images/红金流焰幻想礼服少女.png",
+          "role": "identity_costume",
+          "controls": [
+            "火灵儿黑发状态身份与面部",
+            "半挽长发与火焰形红金发饰",
+            "红金流苏耳坠",
+            "金线绣纹红金抹胸高开衩长裙",
+            "半透层叠裙摆与火焰形袖纱",
+            "金镯与红色手指甲",
+            "金饰凉鞋与脚踝金环"
+          ],
+          "preserve": [
+            "黑发状态的身份、发型发饰、红金礼服结构与配色完整一致",
+            "完整服装从肩胸到鞋履与裙摆为同一套设计"
+          ],
+          "forbid": [
+            "不把白色背景当作世界或光源",
+            "不继承正面站姿、全身居中构图或竖幅画幅",
+            "不改变礼服主色、发饰结构与红色指甲"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG15-J02": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    },
+    "SEG16-J01": {
+      "inherit_chain": [],
+      "shot_execution": {
+        "mode": "normal",
+        "source": "default",
+        "injected": false
+      },
+      "references": [
+        {
+          "asset_id": "img_005",
+          "file": "assets/images/ref_face_huo.png",
+          "source": "assets/images/ref_face_huo.png",
+          "role": "identity_costume",
+          "controls": [
+            "黑发状态脸部、眼神与表情载体",
+            "半挽长发、火焰形发饰与耳坠",
+            "颈饰、肩部金绣与红金礼服上半身结构",
+            "红色手指甲"
+          ],
+          "preserve": [
+            "与 huo_redgold 为同一人物同一套服装",
+            "仅以面部、发饰与上半身服装锁身份，不改五官比例"
+          ],
+          "forbid": [
+            "不继承灰色背景、正面对称站姿、静止表情或竖幅裁切",
+            "不设定场景、摄影机、动作或下半身姿态",
+            "不得用本图推断裙摆、鞋履和下半身结构"
+          ],
+          "character_id": "",
+          "picture_label": "<Picture 1>",
+          "input_slot": "ref_image_0",
+          "inherited_from": "project"
+        }
+      ],
+      "frame_conditions": [],
+      "media_refs": [],
+      "keyframe_groups": []
+    }
+  }
+}

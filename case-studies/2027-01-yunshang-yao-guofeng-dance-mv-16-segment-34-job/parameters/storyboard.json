@@ -1,0 +1,950 @@
+{
+  "schema": "storyboard/v2",
+  "singing": "none",
+  "segments": [
+    {
+      "id": "SEG01",
+      "seconds": 13.0,
+      "shots": [
+        {
+          "id": "SEG01-SH01",
+          "start": 0.0,
+          "end": 4.43,
+          "shot_type": "dance",
+          "transition_kind": null,
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG01-SH02",
+          "start": 4.43,
+          "end": 6.76,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG01-SH03",
+          "start": 6.76,
+          "end": 13.0,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG01-J01",
+          "shots": [
+            "SEG01-SH01"
+          ],
+          "seconds": 4.43,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按房夫人原片翻拍首帧、景别与摄影机；<Video 1> 绑定 SRC_OPEN 切片，保留其足踝→腿→双手按胸→面部→头侧转的镜序与镜距；换到室外火桑林落花床，写实真人质感，躺着休息不惊醒。",
+            "target_state": "火桑古树南坡的落花床，黑发红金全身躺卧；低机位极近：金饰凉鞋与脚踝金环→小腿→双腿→双手交叠按在胸口；她只是躺着休息，睫毛与呼吸极轻，不惊醒、不坐起、咯咯笑。"
+          }
+        },
+        {
+          "id": "SEG01-J02",
+          "shots": [
+            "SEG01-SH02"
+          ],
+          "seconds": 2.33,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按房夫人原片翻拍首帧、景别与摄影机；<Video 1> 绑定 SRC_OPEN 切片，保留其足踝→腿→双手按胸→面部→头侧转的镜序与镜距；换到室外火桑林落花床，写实真人质感，躺着休息不惊醒。",
+            "target_state": "落花床面颊近景：唇微启、眼睫轻动、头缓慢侧转，几片火桑花瓣落在发与颊边；仍躺卧，不起身。"
+          }
+        },
+        {
+          "id": "SEG01-J03",
+          "shots": [
+            "SEG01-SH03"
+          ],
+          "seconds": 6.24,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "从躺卧平滑起身进舞，<Video 1> 绑定 POSE01 切片借站起后的臂线与旋身能量；不继承二次元画风与冰水特效。",
+            "target_state": "从躺卧平滑起身：单肘撑起→坐起→立起接第一步碎步与斜上开臂，低机位贴身升起，收在紧全身脆停。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG02",
+      "seconds": 15.4,
+      "shots": [
+        {
+          "id": "SEG02-SH01",
+          "start": 0.0,
+          "end": 7.4,
+          "shot_type": "dance",
+          "transition_kind": null,
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG02-SH02",
+          "start": 7.4,
+          "end": 15.4,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG02-J01",
+          "shots": [
+            "SEG02-SH01"
+          ],
+          "seconds": 7.4,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑花坡晨光，黑发紧全身；青绿 Anemo 风带绕腕、旋身卷花瓣；交叉步接点跳→绕环展开→小旋，明快好奇。"
+          }
+        },
+        {
+          "id": "SEG02-J02",
+          "shots": [
+            "SEG02-SH02"
+          ],
+          "seconds": 8.0,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑花坡晨光，黑发胸上近景；风丝从指尖牵花瓣；掩口轻笑→指腹点唇→掌心向镜轻推，甜而俏。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG03",
+      "seconds": 13.6,
+      "shots": [
+        {
+          "id": "SEG03-SH01",
+          "start": 0.0,
+          "end": 6.5,
+          "shot_type": "dance",
+          "transition_kind": null,
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG03-SH02",
+          "start": 6.5,
+          "end": 13.6,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG03-J01",
+          "shots": [
+            "SEG03-SH01"
+          ],
+          "seconds": 6.5,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑花坡晨光，黑发胸上极近；侧眼→点唇→低眸一笑→抬眼望远，甜里微酸。"
+          }
+        },
+        {
+          "id": "SEG03-J02",
+          "shots": [
+            "SEG03-SH02"
+          ],
+          "seconds": 7.1,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑花坡晨光，黑发紧全身，人物占88%，脚贴底边少地面；交叉步→反旋→开臂脆停→望古树，不舍。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG04",
+      "seconds": 16.9,
+      "shots": [
+        {
+          "id": "SEG04-SH01",
+          "start": 0.0,
+          "end": 8.2,
+          "shot_type": "dance",
+          "transition_kind": null,
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG04-SH02",
+          "start": 8.2,
+          "end": 16.9,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG04-J01",
+          "shots": [
+            "SEG04-SH01"
+          ],
+          "seconds": 8.2,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑古树脚下午后，黑发紧全身，贴近侧前低机位；小跳横移开臂→旋身急停，花瓣凝停一拍再释放。"
+          }
+        },
+        {
+          "id": "SEG04-J02",
+          "shots": [
+            "SEG04-SH02"
+          ],
+          "seconds": 8.7,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑古树脚下午后，黑发紧全身，侧前跟拍不拉远；反旋大展开→沉髋脆停，火丝延迟，温柔坚定。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG05",
+      "seconds": 18.1,
+      "shots": [
+        {
+          "id": "SEG05-SH01",
+          "start": 0.0,
+          "end": 4.8,
+          "shot_type": "dance",
+          "transition_kind": null,
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG05-SH02",
+          "start": 4.8,
+          "end": 11.6,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG05-SH03",
+          "start": 11.6,
+          "end": 18.1,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG05-J01",
+          "shots": [
+            "SEG05-SH01"
+          ],
+          "seconds": 4.8,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑古树脚下，黑发胸上近景；指尖从锁骨点唇→向镜头伸手又轻收，小委屈不哭。"
+          }
+        },
+        {
+          "id": "SEG05-J02",
+          "shots": [
+            "SEG05-SH02"
+          ],
+          "seconds": 6.8,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑古树脚下，白发胸上极近；拢鬓发→指尖近耳→抬眼浅笑，月光细风。"
+          }
+        },
+        {
+          "id": "SEG05-J03",
+          "shots": [
+            "SEG05-SH03"
+          ],
+          "seconds": 6.5,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑古树脚下，白发胸上极近；肩轻弹→指尖近唇→侧脸回眸，俏皮一点。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG06",
+      "seconds": 18.0,
+      "shots": [
+        {
+          "id": "SEG06-SH01",
+          "start": 0.0,
+          "end": 10.0,
+          "shot_type": "dance",
+          "transition_kind": null,
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG06-SH02",
+          "start": 10.0,
+          "end": 18.0,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG06-J01",
+          "shots": [
+            "SEG06-SH01"
+          ],
+          "seconds": 10.0,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑花溪暮金，黑发紧全身；碎步→交叉步→连续反旋→低位脆停，踏水真实水花，纯舞俏皮。"
+          }
+        },
+        {
+          "id": "SEG06-J02",
+          "shots": [
+            "SEG06-SH02"
+          ],
+          "seconds": 8.0,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑花溪暮金，黑发紧全身；侧点步→旋身→沉髋→开臂，水花与花瓣，元气。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG07",
+      "seconds": 21.5,
+      "shots": [
+        {
+          "id": "SEG07-SH01",
+          "start": 0.0,
+          "end": 7.4,
+          "shot_type": "dance",
+          "transition_kind": null,
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG07-SH02",
+          "start": 7.4,
+          "end": 14.0,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG07-SH03",
+          "start": 14.0,
+          "end": 21.5,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG07-J01",
+          "shots": [
+            "SEG07-SH01"
+          ],
+          "seconds": 7.4,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑花溪暮金，黑发紧全身，低机位贴身；踝部点步→背身甩发→回眸，甜。"
+          }
+        },
+        {
+          "id": "SEG07-J02",
+          "shots": [
+            "SEG07-SH02"
+          ],
+          "seconds": 6.6,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑花溪暮金，黑发胸上近景；掩口轻笑→手到锁骨→侧眼看镜，俏。"
+          }
+        },
+        {
+          "id": "SEG07-J03",
+          "shots": [
+            "SEG07-SH03"
+          ],
+          "seconds": 7.5,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑花溪暮金，白发胸上近景；背身甩发→回眸浅笑→指尖点唇，甜蜜回忆。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG08",
+      "seconds": 8.4,
+      "shots": [
+        {
+          "id": "SEG08-SH01",
+          "start": 0.0,
+          "end": 8.4,
+          "shot_type": "dance",
+          "transition_kind": null,
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG08-J01",
+          "shots": [
+            "SEG08-SH01"
+          ],
+          "seconds": 8.4,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "月下火桑林，白发胸上近景；碎步逼镜→掌心向镜→指尖点唇，小期待，风聚花瓣月光边。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG09",
+      "seconds": 18.7,
+      "shots": [
+        {
+          "id": "SEG09-SH01",
+          "start": 0.0,
+          "end": 8.3,
+          "shot_type": "dance",
+          "transition_kind": null,
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG09-SH02",
+          "start": 8.3,
+          "end": 16.2,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG09-SH03",
+          "start": 16.2,
+          "end": 18.7,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG09-J01",
+          "shots": [
+            "SEG09-SH01"
+          ],
+          "seconds": 8.3,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "月下火桑林，黑发紧全身；侧移→旋身→双臂迎接式打开→脆停，花瓣旋涡火丝，温暖邀请。"
+          }
+        },
+        {
+          "id": "SEG09-J02",
+          "shots": [
+            "SEG09-SH02"
+          ],
+          "seconds": 7.9,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "月下火桑林，黑发胸上近景；绕环→掌心贴胸→向镜伸手，眼尾轻弯。"
+          }
+        },
+        {
+          "id": "SEG09-J03",
+          "shots": [
+            "SEG09-SH03"
+          ],
+          "seconds": 2.5,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "月下火桑林，黑发胸上极近；侧脸转正→抬眸→指尖近唇，甜。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG10",
+      "seconds": 15.9,
+      "shots": [
+        {
+          "id": "SEG10-SH01",
+          "start": 0.0,
+          "end": 7.8,
+          "shot_type": "dance",
+          "transition_kind": null,
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG10-SH02",
+          "start": 7.8,
+          "end": 15.9,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG10-J01",
+          "shots": [
+            "SEG10-SH01"
+          ],
+          "seconds": 7.8,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "月下火桑林，白发胸上近景；肩胯轻摆→手到锁骨→低眸再抬眼，脆弱克制，少萤火光点。"
+          }
+        },
+        {
+          "id": "SEG10-J02",
+          "shots": [
+            "SEG10-SH02"
+          ],
+          "seconds": 8.1,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "月下火桑林，白发胸上近景；背身→四分之三侧→回眸，不舍，花瓣缓落。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG11",
+      "seconds": 13.7,
+      "shots": [
+        {
+          "id": "SEG11-SH01",
+          "start": 0.0,
+          "end": 7.3,
+          "shot_type": "dance",
+          "transition_kind": null,
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG11-SH02",
+          "start": 7.3,
+          "end": 13.7,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG11-J01",
+          "shots": [
+            "SEG11-SH01"
+          ],
+          "seconds": 7.3,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "月下火桑林，黑发紧全身；低位起身→旋身→一臂向远山打开，温柔坚定，红叶逆升火丝。"
+          }
+        },
+        {
+          "id": "SEG11-J02",
+          "shots": [
+            "SEG11-SH02"
+          ],
+          "seconds": 6.4,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "月下火桑林，黑发胸上近景；指腹沿颊→掌心向镜→收指浅笑，忍住不舍。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG12",
+      "seconds": 16.1,
+      "shots": [
+        {
+          "id": "SEG12-SH01",
+          "start": 0.0,
+          "end": 7.8,
+          "shot_type": "dance",
+          "transition_kind": null,
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG12-SH02",
+          "start": 7.8,
+          "end": 16.1,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG12-J01",
+          "shots": [
+            "SEG12-SH01"
+          ],
+          "seconds": 7.8,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "月下火桑林，黑发紧全身；点跳→横移→大展开→脆停，明亮勇敢，火丝花瓣弧。"
+          }
+        },
+        {
+          "id": "SEG12-J02",
+          "shots": [
+            "SEG12-SH02"
+          ],
+          "seconds": 8.3,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "月下火桑林，黑发紧全身；背身→转体甩发→回眸开臂，甜而有力。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG13",
+      "seconds": 11.25,
+      "shots": [
+        {
+          "id": "SEG13-SH01",
+          "start": 0.0,
+          "end": 6.0,
+          "shot_type": "dance",
+          "transition_kind": null,
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG13-SH02",
+          "start": 6.0,
+          "end": 11.25,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG13-J01",
+          "shots": [
+            "SEG13-SH01"
+          ],
+          "seconds": 6.0,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "月下火桑林，黑发胸上近景；快速双转→指尖点唇→向远景伸手，俏皮不舍。"
+          }
+        },
+        {
+          "id": "SEG13-J02",
+          "shots": [
+            "SEG13-SH02"
+          ],
+          "seconds": 5.25,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "月下火桑林，黑发胸上近景；背身→四分之三回眸→点唇→肩轻弹，俏皮不舍。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG14",
+      "seconds": 14.45,
+      "shots": [
+        {
+          "id": "SEG14-SH01",
+          "start": 0.0,
+          "end": 10.0,
+          "shot_type": "dance",
+          "transition_kind": null,
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG14-SH02",
+          "start": 10.0,
+          "end": 14.45,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG14-J01",
+          "shots": [
+            "SEG14-SH01"
+          ],
+          "seconds": 10.0,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑山脊云海夕阳，黑发紧全身；最大幅度跃步→反旋→仰头开臂→脆停，抽象火焰弧与花瓣旋涡，倾尽温柔的峰值。"
+          }
+        },
+        {
+          "id": "SEG14-J02",
+          "shots": [
+            "SEG14-SH02"
+          ],
+          "seconds": 4.45,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑山脊云海，白发胸上极近；双手斜上打开→收在胸前→抬眼轻微笑意，暖金余光。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG15",
+      "seconds": 17.5,
+      "shots": [
+        {
+          "id": "SEG15-SH01",
+          "start": 0.0,
+          "end": 9.0,
+          "shot_type": "dance",
+          "transition_kind": null,
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        },
+        {
+          "id": "SEG15-SH02",
+          "start": 9.0,
+          "end": 17.5,
+          "shot_type": "dance",
+          "transition_kind": "hard_cut",
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG15-J01",
+          "shots": [
+            "SEG15-SH01"
+          ],
+          "seconds": 9.0,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑山脊云海，黑发紧全身；轻快交叉步→小跳→回眸，俏皮回甜，花瓣缓落。"
+          }
+        },
+        {
+          "id": "SEG15-J02",
+          "shots": [
+            "SEG15-SH02"
+          ],
+          "seconds": 8.5,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑山脊云海，黑发胸上近景；指尖点唇→歪头→掩口轻笑，卖萌。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEG16",
+      "seconds": 7.5,
+      "shots": [
+        {
+          "id": "SEG16-SH01",
+          "start": 0.0,
+          "end": 7.5,
+          "shot_type": "dance",
+          "transition_kind": null,
+          "generation_strategy": {
+            "mode": "ref2va",
+            "motion_bridge": "none"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "id": "SEG16-J01",
+          "shots": [
+            "SEG16-SH01"
+          ],
+          "seconds": 7.5,
+          "entry_preparation": {
+            "method": "inline_recomposition",
+            "source_fit": "mismatch",
+            "reason": "按火桑林室外母稿翻拍式重建首帧、景别与摄影机；<Video 1> 绑定已登记源片切片，保留其福利视角、手势/脚步顺序、拍摄手法与特效节奏，不继承白底二次元角色、服装、水印与音轨。",
+            "target_state": "火桑山脊云海星夜，黑发胸上极近；伸手接逆升红叶→望远→回镜头浅笑，淡淡思念与守候。"
+          }
+        }
+      ]
+    }
+  ]
+}

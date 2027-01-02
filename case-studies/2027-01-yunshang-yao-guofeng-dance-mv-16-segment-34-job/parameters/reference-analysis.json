@@ -1,0 +1,984 @@
+{
+  "schema": "reference-analysis/v1",
+  "references": [
+    {
+      "reference_id": "SRC_OPEN",
+      "source_type": "video",
+      "source": {
+        "path": "D:\\Users\\Administrator\\Downloads\\房夫人提前看了剧本后~ - Trim.mp4",
+        "sha256": "0cfc6457d9bed50da88ce2a2cb8ca1a00bc994675ec9b2981d33760bafa746fd",
+        "duration_seconds": 4.737,
+        "width": 1440,
+        "height": 1080,
+        "fps": 30.097,
+        "video_codec": "h264",
+        "has_audio": true,
+        "audio_codec": "aac"
+      },
+      "analysis_status": "director_reviewed",
+      "authority_note": "参考分析仅为证据；采信范围、适配状态与拒绝理由由 reference-map.creative_direction.reference_inputs 声明，不自动覆盖人物/服装/场景权威。",
+      "analysis": {
+        "cut_map": [
+          {
+            "cut_id": "C001",
+            "start_time": 0.0,
+            "end_time": 4.737,
+            "duration": 4.737,
+            "review_status": "unreviewed_candidate",
+            "evidence_refs": [
+              "reference start boundary 0.0s"
+            ]
+          }
+        ],
+        "motion_events": [
+          {
+            "start": 0.0,
+            "end": 1.2,
+            "observation": "从足踝到膝盖是一次连续的慢升，没有任何内部硬切。"
+          },
+          {
+            "start": 1.2,
+            "end": 1.8,
+            "observation": "胸部停住，双手一直按在胸口，躯干不抬起。"
+          },
+          {
+            "start": 3.55,
+            "end": 4.73,
+            "observation": "只有头在转，身体保持躺卧不动。"
+          }
+        ],
+        "camera_grammar": [
+          {
+            "start": 0.0,
+            "end": 0.6,
+            "observation": "极近低机位，裸足与脚踝红绳占满画幅，镜头在落花高度缓慢上摇，无环境 estab 镜头。"
+          },
+          {
+            "start": 0.6,
+            "end": 1.2,
+            "observation": "沿双小腿上摇至膝盖，裙裾在腿侧翻开；同一镜头连续运动，不切。"
+          },
+          {
+            "start": 1.2,
+            "end": 1.8,
+            "observation": "升到胸口高度：双手并拢按在胸衣上，手指张开，镜头轻微前推。"
+          },
+          {
+            "start": 1.8,
+            "end": 3.55,
+            "observation": "面部近景约 40cm，眼半闭、唇微启，薄纱边缘入画；镜头几乎静止，只随呼吸微动。"
+          },
+          {
+            "start": 3.55,
+            "end": 4.73,
+            "observation": "头缓慢侧转成四分之三再转开，肩随动；镜头保持同一距离收尾。"
+          }
+        ],
+        "performance_events": [
+          {
+            "start": 0.0,
+            "end": 4.73,
+            "observation": "躺卧休息的微呼吸状态：眼半闭、唇微启，没有惊醒、没有坐起、没有睁大眼。"
+          }
+        ],
+        "visual_rhythm": [
+          {
+            "start": 0.0,
+            "end": 4.73,
+            "observation": "整条只有一个 4.7 秒的慢板乐句，内部在 1.2s 与 1.8s 两次改景别，无节拍快切。"
+          }
+        ]
+      },
+      "sampling": {
+        "grid_fps": 1.0,
+        "frame_width": 640,
+        "grid_frames": [
+          {
+            "time": 0.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_OPEN/frames/grid_0001.jpg"
+          },
+          {
+            "time": 1.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_OPEN/frames/grid_0002.jpg"
+          },
+          {
+            "time": 2.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_OPEN/frames/grid_0003.jpg"
+          },
+          {
+            "time": 3.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_OPEN/frames/grid_0004.jpg"
+          },
+          {
+            "time": 4.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_OPEN/frames/grid_0005.jpg"
+          }
+        ],
+        "boundary_frames": [
+          {
+            "time": 0.1,
+            "kind": "cut_after",
+            "cut_id": "C001",
+            "path": "reference_assets/SRC_OPEN/frames/boundary_0001_0.100s.jpg"
+          }
+        ]
+      },
+      "audio": null,
+      "gaps": []
+    },
+    {
+      "reference_id": "SRC_POSE01",
+      "source_type": "video",
+      "source": {
+        "path": "D:\\Users\\Administrator\\Downloads\\cCYi5MdlSiUxidKs (1).mp4",
+        "sha256": "8dcd0917c70ecf5b4734ff3078c4f848525a33a5fc5e9b65b7420ef34ef6a378",
+        "duration_seconds": 10.017,
+        "width": 1080,
+        "height": 1620,
+        "fps": 60.0,
+        "video_codec": "h264",
+        "has_audio": true,
+        "audio_codec": "aac"
+      },
+      "analysis_status": "director_reviewed",
+      "authority_note": "参考分析仅为证据；采信范围、适配状态与拒绝理由由 reference-map.creative_direction.reference_inputs 声明，不自动覆盖人物/服装/场景权威。",
+      "analysis": {
+        "cut_map": [
+          {
+            "cut_id": "C001",
+            "start_time": 0.0,
+            "end_time": 0.783,
+            "duration": 0.783,
+            "review_status": "unreviewed_candidate",
+            "evidence_refs": [
+              "reference start boundary 0.0s"
+            ]
+          },
+          {
+            "cut_id": "C002",
+            "start_time": 0.783,
+            "end_time": 1.7,
+            "duration": 0.917,
+            "review_status": "unreviewed_candidate",
+            "evidence_refs": [
+              "ffmpeg scene_score=0.6217 > 0.3 at 0.783s"
+            ],
+            "scene_score": 0.621715
+          },
+          {
+            "cut_id": "C003",
+            "start_time": 1.7,
+            "end_time": 4.95,
+            "duration": 3.25,
+            "review_status": "unreviewed_candidate",
+            "evidence_refs": [
+              "ffmpeg scene_score=0.8367 > 0.3 at 1.7s"
+            ],
+            "scene_score": 0.836685
+          },
+          {
+            "cut_id": "C004",
+            "start_time": 4.95,
+            "end_time": 5.867,
+            "duration": 0.917,
+            "review_status": "unreviewed_candidate",
+            "evidence_refs": [
+              "ffmpeg scene_score=0.4666 > 0.3 at 4.95s"
+            ],
+            "scene_score": 0.466596
+          },
+          {
+            "cut_id": "C005",
+            "start_time": 5.867,
+            "end_time": 7.867,
+            "duration": 2.0,
+            "review_status": "unreviewed_candidate",
+            "evidence_refs": [
+              "ffmpeg scene_score=0.6438 > 0.3 at 5.867s"
+            ],
+            "scene_score": 0.643763
+          },
+          {
+            "cut_id": "C006",
+            "start_time": 7.867,
+            "end_time": 10.017,
+            "duration": 2.15,
+            "review_status": "unreviewed_candidate",
+            "evidence_refs": [
+              "ffmpeg scene_score=0.3184 > 0.3 at 7.867s"
+            ],
+            "scene_score": 0.318443
+          }
+        ],
+        "motion_events": [
+          {
+            "start": 3.75,
+            "end": 5.0,
+            "observation": "原地旋身两圈半，重心压在脚掌，头发与裙摆延迟半拍。"
+          },
+          {
+            "start": 5.0,
+            "end": 6.2,
+            "observation": "腾空劈叉：起跳—空中开腿—落点，全片最大幅度动作。"
+          },
+          {
+            "start": 6.2,
+            "end": 7.5,
+            "observation": "落地后 0.3 秒内急停，肩胯先定、发梢后到。"
+          }
+        ],
+        "camera_grammar": [
+          {
+            "start": 0.0,
+            "end": 1.25,
+            "observation": "正面近景，白底空场；抬手打招呼、侧头笑，人物居中偏右。"
+          },
+          {
+            "start": 1.25,
+            "end": 2.4,
+            "observation": "插入镜：胸前领结与发光挂饰的极近特写，人物身体只作背景。"
+          },
+          {
+            "start": 2.4,
+            "end": 3.75,
+            "observation": "切到远景小人站在冰原上，随即旋身卷成冰涡。"
+          },
+          {
+            "start": 3.75,
+            "end": 5.0,
+            "observation": "中景：人在冰晶团里旋转，中间一次光爆。"
+          },
+          {
+            "start": 5.0,
+            "end": 6.2,
+            "observation": "正面全景：腾空劈叉大跳，脚下冰晶炸开成放射状花瓣。"
+          },
+          {
+            "start": 6.2,
+            "end": 7.5,
+            "observation": "中景落地，水花四溅，头发与裙摆外扬，随即制动。"
+          },
+          {
+            "start": 7.5,
+            "end": 8.7,
+            "observation": "极近面部特写，直视镜头、眼半垂，收在近距离。"
+          },
+          {
+            "start": 8.7,
+            "end": 10.012,
+            "observation": "保持近景不动，人物轻微呼吸与眼神回落。"
+          }
+        ],
+        "performance_events": [
+          {
+            "start": 0.0,
+            "end": 1.25,
+            "observation": "元气、笃定的招手与浅笑，眼神直接给镜头。"
+          },
+          {
+            "start": 7.5,
+            "end": 8.7,
+            "observation": "表情收成半垂眼的自信浅笑，不夸张。"
+          }
+        ],
+        "visual_rhythm": [
+          {
+            "start": 0.0,
+            "end": 10.012,
+            "observation": "照片剪辑式硬切，约每 1.0–1.5 秒一切；特效爆发都落在切点上。"
+          }
+        ]
+      },
+      "sampling": {
+        "grid_fps": 1.0,
+        "frame_width": 640,
+        "grid_frames": [
+          {
+            "time": 0.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE01/frames/grid_0001.jpg"
+          },
+          {
+            "time": 1.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE01/frames/grid_0002.jpg"
+          },
+          {
+            "time": 2.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE01/frames/grid_0003.jpg"
+          },
+          {
+            "time": 3.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE01/frames/grid_0004.jpg"
+          },
+          {
+            "time": 4.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE01/frames/grid_0005.jpg"
+          },
+          {
+            "time": 5.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE01/frames/grid_0006.jpg"
+          },
+          {
+            "time": 6.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE01/frames/grid_0007.jpg"
+          },
+          {
+            "time": 7.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE01/frames/grid_0008.jpg"
+          },
+          {
+            "time": 8.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE01/frames/grid_0009.jpg"
+          },
+          {
+            "time": 9.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE01/frames/grid_0010.jpg"
+          }
+        ],
+        "boundary_frames": [
+          {
+            "time": 0.1,
+            "kind": "cut_after",
+            "cut_id": "C001",
+            "path": "reference_assets/SRC_POSE01/frames/boundary_0001_0.100s.jpg"
+          },
+          {
+            "time": 0.683,
+            "kind": "cut_before",
+            "cut_id": "C002",
+            "path": "reference_assets/SRC_POSE01/frames/boundary_0002_0.683s.jpg"
+          },
+          {
+            "time": 0.883,
+            "kind": "cut_after",
+            "cut_id": "C002",
+            "path": "reference_assets/SRC_POSE01/frames/boundary_0003_0.883s.jpg"
+          },
+          {
+            "time": 1.6,
+            "kind": "cut_before",
+            "cut_id": "C003",
+            "path": "reference_assets/SRC_POSE01/frames/boundary_0004_1.600s.jpg"
+          },
+          {
+            "time": 1.8,
+            "kind": "cut_after",
+            "cut_id": "C003",
+            "path": "reference_assets/SRC_POSE01/frames/boundary_0005_1.800s.jpg"
+          },
+          {
+            "time": 4.85,
+            "kind": "cut_before",
+            "cut_id": "C004",
+            "path": "reference_assets/SRC_POSE01/frames/boundary_0006_4.850s.jpg"
+          },
+          {
+            "time": 5.05,
+            "kind": "cut_after",
+            "cut_id": "C004",
+            "path": "reference_assets/SRC_POSE01/frames/boundary_0007_5.050s.jpg"
+          },
+          {
+            "time": 5.767,
+            "kind": "cut_before",
+            "cut_id": "C005",
+            "path": "reference_assets/SRC_POSE01/frames/boundary_0008_5.767s.jpg"
+          },
+          {
+            "time": 5.967,
+            "kind": "cut_after",
+            "cut_id": "C005",
+            "path": "reference_assets/SRC_POSE01/frames/boundary_0009_5.967s.jpg"
+          },
+          {
+            "time": 7.767,
+            "kind": "cut_before",
+            "cut_id": "C006",
+            "path": "reference_assets/SRC_POSE01/frames/boundary_0010_7.767s.jpg"
+          },
+          {
+            "time": 7.967,
+            "kind": "cut_after",
+            "cut_id": "C006",
+            "path": "reference_assets/SRC_POSE01/frames/boundary_0011_7.967s.jpg"
+          }
+        ]
+      },
+      "audio": null,
+      "gaps": []
+    },
+    {
+      "reference_id": "SRC_POSE02",
+      "source_type": "video",
+      "source": {
+        "path": "D:\\Users\\Administrator\\Downloads\\zCkvWMKDbue_iPaC (1).mp4",
+        "sha256": "7876cf480ab8a4dbe77c5b90ef752e4b8350a20e883af6d03ce44aab94a34486",
+        "duration_seconds": 10.017,
+        "width": 1080,
+        "height": 1620,
+        "fps": 60.0,
+        "video_codec": "h264",
+        "has_audio": true,
+        "audio_codec": "aac"
+      },
+      "analysis_status": "director_reviewed",
+      "authority_note": "参考分析仅为证据；采信范围、适配状态与拒绝理由由 reference-map.creative_direction.reference_inputs 声明，不自动覆盖人物/服装/场景权威。",
+      "analysis": {
+        "cut_map": [
+          {
+            "cut_id": "C001",
+            "start_time": 0.0,
+            "end_time": 10.017,
+            "duration": 10.017,
+            "review_status": "unreviewed_candidate",
+            "evidence_refs": [
+              "reference start boundary 0.0s"
+            ]
+          }
+        ],
+        "motion_events": [
+          {
+            "start": 1.1,
+            "end": 2.3,
+            "observation": "手从胸前抬到耳后，指尖插入发缝，头微微低。"
+          },
+          {
+            "start": 6.0,
+            "end": 7.2,
+            "observation": "唇部只有一次轻开合，其余全部静止。"
+          }
+        ],
+        "camera_grammar": [
+          {
+            "start": 0.0,
+            "end": 1.1,
+            "observation": "胸上近景，正视镜头睁眼，白发垂落，白底柔光。"
+          },
+          {
+            "start": 1.1,
+            "end": 2.3,
+            "observation": "极近侧脸：耳后与发饰，手抬到耳侧，景深浅。"
+          },
+          {
+            "start": 2.3,
+            "end": 3.5,
+            "observation": "背身腰线与裙摆层次的特写，人物不露脸。"
+          },
+          {
+            "start": 3.5,
+            "end": 4.8,
+            "observation": "拉成中景全身站立，人物在画面中偏小，作为剪接呼吸。"
+          },
+          {
+            "start": 4.8,
+            "end": 6.0,
+            "observation": "回到胸上近景，双马尾垂在脸侧，手靠近嘴边。"
+          },
+          {
+            "start": 6.0,
+            "end": 7.2,
+            "observation": "嘴唇极近特写，只占画幅中一条线，随即切走。"
+          },
+          {
+            "start": 7.2,
+            "end": 8.4,
+            "observation": "耳与手再次同框，手指停在耳垂处。"
+          },
+          {
+            "start": 8.4,
+            "end": 10.012,
+            "observation": "回到面部近景，浅笑、光晕在发丝边缘。"
+          }
+        ],
+        "performance_events": [
+          {
+            "start": 0.0,
+            "end": 1.1,
+            "observation": "睁眼直视的安静好奇，无表情拉扯。"
+          },
+          {
+            "start": 8.4,
+            "end": 10.012,
+            "observation": "很浅的笑，只有嘴角抬一点、眼睛软下来。"
+          }
+        ],
+        "visual_rhythm": [
+          {
+            "start": 0.0,
+            "end": 10.012,
+            "observation": "极近景与中景交替的硬切节奏，切口密度约 1.2 秒一次。"
+          }
+        ]
+      },
+      "sampling": {
+        "grid_fps": 1.0,
+        "frame_width": 640,
+        "grid_frames": [
+          {
+            "time": 0.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE02/frames/grid_0001.jpg"
+          },
+          {
+            "time": 1.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE02/frames/grid_0002.jpg"
+          },
+          {
+            "time": 2.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE02/frames/grid_0003.jpg"
+          },
+          {
+            "time": 3.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE02/frames/grid_0004.jpg"
+          },
+          {
+            "time": 4.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE02/frames/grid_0005.jpg"
+          },
+          {
+            "time": 5.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE02/frames/grid_0006.jpg"
+          },
+          {
+            "time": 6.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE02/frames/grid_0007.jpg"
+          },
+          {
+            "time": 7.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE02/frames/grid_0008.jpg"
+          },
+          {
+            "time": 8.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE02/frames/grid_0009.jpg"
+          },
+          {
+            "time": 9.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE02/frames/grid_0010.jpg"
+          }
+        ],
+        "boundary_frames": [
+          {
+            "time": 0.1,
+            "kind": "cut_after",
+            "cut_id": "C001",
+            "path": "reference_assets/SRC_POSE02/frames/boundary_0001_0.100s.jpg"
+          }
+        ]
+      },
+      "audio": null,
+      "gaps": []
+    },
+    {
+      "reference_id": "SRC_POSE03",
+      "source_type": "video",
+      "source": {
+        "path": "D:\\Users\\Administrator\\Downloads\\MhB1qS7XuBv34eFq (1).mp4",
+        "sha256": "0eaecd538a401e355f6f186d3eb28d99f226a935de27248d13075dd7e5afbb8f",
+        "duration_seconds": 8.017,
+        "width": 1080,
+        "height": 1620,
+        "fps": 60.0,
+        "video_codec": "h264",
+        "has_audio": true,
+        "audio_codec": "aac"
+      },
+      "analysis_status": "director_reviewed",
+      "authority_note": "参考分析仅为证据；采信范围、适配状态与拒绝理由由 reference-map.creative_direction.reference_inputs 声明，不自动覆盖人物/服装/场景权威。",
+      "analysis": {
+        "cut_map": [
+          {
+            "cut_id": "C001",
+            "start_time": 0.0,
+            "end_time": 8.017,
+            "duration": 8.017,
+            "review_status": "unreviewed_candidate",
+            "evidence_refs": [
+              "reference start boundary 0.0s"
+            ]
+          }
+        ],
+        "motion_events": [
+          {
+            "start": 1.0,
+            "end": 2.0,
+            "observation": "抬手到耳后撩发一次，手腕外翻。"
+          },
+          {
+            "start": 4.0,
+            "end": 5.0,
+            "observation": "侧身重心从右胯换到左胯，髋部小幅推。"
+          }
+        ],
+        "camera_grammar": [
+          {
+            "start": 0.0,
+            "end": 1.0,
+            "observation": "胸上近景正面，微笑看镜头，肩线松弛。"
+          },
+          {
+            "start": 1.0,
+            "end": 2.0,
+            "observation": "极近侧脸：耳、发花与抬到耳侧的手，手链入画。"
+          },
+          {
+            "start": 2.0,
+            "end": 3.0,
+            "observation": "插入镜：脚踝与厚底凉鞋绑带的近景，腿线竖直。"
+          },
+          {
+            "start": 3.0,
+            "end": 4.0,
+            "observation": "背身腰部与腰绳特写，肩背线条为主。"
+          },
+          {
+            "start": 4.0,
+            "end": 5.0,
+            "observation": "侧面中景全身，重心在一侧胯上。"
+          },
+          {
+            "start": 5.0,
+            "end": 6.0,
+            "observation": "正面全景全身，双手垂在身前。"
+          },
+          {
+            "start": 6.0,
+            "end": 7.0,
+            "observation": "近景歪头看镜头，肩略缩。"
+          },
+          {
+            "start": 7.0,
+            "end": 8.012,
+            "observation": "闭眼浅笑、手抬到脸侧遮一点的极近景。"
+          }
+        ],
+        "performance_events": [
+          {
+            "start": 0.0,
+            "end": 1.0,
+            "observation": "俏皮的笑，眼睛先笑再抬嘴角。"
+          },
+          {
+            "start": 7.0,
+            "end": 8.012,
+            "observation": "闭眼轻笑、手挡半脸，甜而克制。"
+          }
+        ],
+        "visual_rhythm": [
+          {
+            "start": 0.0,
+            "end": 8.012,
+            "observation": "约 1 秒一刀的福利展示节奏，足踝与腰背插入镜打断全身。"
+          }
+        ]
+      },
+      "sampling": {
+        "grid_fps": 1.0,
+        "frame_width": 640,
+        "grid_frames": [
+          {
+            "time": 0.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE03/frames/grid_0001.jpg"
+          },
+          {
+            "time": 1.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE03/frames/grid_0002.jpg"
+          },
+          {
+            "time": 2.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE03/frames/grid_0003.jpg"
+          },
+          {
+            "time": 3.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE03/frames/grid_0004.jpg"
+          },
+          {
+            "time": 4.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE03/frames/grid_0005.jpg"
+          },
+          {
+            "time": 5.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE03/frames/grid_0006.jpg"
+          },
+          {
+            "time": 6.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE03/frames/grid_0007.jpg"
+          },
+          {
+            "time": 7.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE03/frames/grid_0008.jpg"
+          }
+        ],
+        "boundary_frames": [
+          {
+            "time": 0.1,
+            "kind": "cut_after",
+            "cut_id": "C001",
+            "path": "reference_assets/SRC_POSE03/frames/boundary_0001_0.100s.jpg"
+          }
+        ]
+      },
+      "audio": null,
+      "gaps": []
+    },
+    {
+      "reference_id": "SRC_POSE04",
+      "source_type": "video",
+      "source": {
+        "path": "D:\\Users\\Administrator\\Downloads\\M29BNMy_2z8bb58Z.mp4",
+        "sha256": "afc5c0fa98eff26fbe32c1c6129df2627a8e04fbbc6c2c11d2fea3ba92ac3b4f",
+        "duration_seconds": 8.017,
+        "width": 1080,
+        "height": 1620,
+        "fps": 60.0,
+        "video_codec": "h264",
+        "has_audio": true,
+        "audio_codec": "aac"
+      },
+      "analysis_status": "director_reviewed",
+      "authority_note": "参考分析仅为证据；采信范围、适配状态与拒绝理由由 reference-map.creative_direction.reference_inputs 声明，不自动覆盖人物/服装/场景权威。",
+      "analysis": {
+        "cut_map": [
+          {
+            "cut_id": "C001",
+            "start_time": 0.0,
+            "end_time": 1.783,
+            "duration": 1.783,
+            "review_status": "unreviewed_candidate",
+            "evidence_refs": [
+              "reference start boundary 0.0s"
+            ]
+          },
+          {
+            "cut_id": "C002",
+            "start_time": 1.783,
+            "end_time": 3.483,
+            "duration": 1.7,
+            "review_status": "unreviewed_candidate",
+            "evidence_refs": [
+              "ffmpeg scene_score=0.574 > 0.3 at 1.783s"
+            ],
+            "scene_score": 0.573971
+          },
+          {
+            "cut_id": "C003",
+            "start_time": 3.483,
+            "end_time": 4.5,
+            "duration": 1.017,
+            "review_status": "unreviewed_candidate",
+            "evidence_refs": [
+              "ffmpeg scene_score=0.3355 > 0.3 at 3.483s"
+            ],
+            "scene_score": 0.335475
+          },
+          {
+            "cut_id": "C004",
+            "start_time": 4.5,
+            "end_time": 8.017,
+            "duration": 3.517,
+            "review_status": "unreviewed_candidate",
+            "evidence_refs": [
+              "ffmpeg scene_score=0.3821 > 0.3 at 4.5s"
+            ],
+            "scene_score": 0.382055
+          }
+        ],
+        "motion_events": [
+          {
+            "start": 2.0,
+            "end": 3.0,
+            "observation": "脚尖点地一次，脚踝绷直，重心前移。"
+          },
+          {
+            "start": 3.0,
+            "end": 4.0,
+            "observation": "背身甩发：头带肩转过去，头发甩出弧线。"
+          }
+        ],
+        "camera_grammar": [
+          {
+            "start": 0.0,
+            "end": 1.0,
+            "observation": "正面近景，微笑看镜头，薄外套半敞。"
+          },
+          {
+            "start": 1.0,
+            "end": 2.0,
+            "observation": "极近侧脸：耳、发花与抬到耳侧的手，串珠手链入画。"
+          },
+          {
+            "start": 2.0,
+            "end": 3.0,
+            "observation": "插入镜：脚踝绑带高跟凉鞋的近景，脚尖点地。"
+          },
+          {
+            "start": 3.0,
+            "end": 4.0,
+            "observation": "背侧中景，肩背与腰线为主，头发遮住侧脸。"
+          },
+          {
+            "start": 4.0,
+            "end": 5.0,
+            "observation": "空镜插水：水面反光的抽象画面，作为节奏呼吸。"
+          },
+          {
+            "start": 5.0,
+            "end": 6.0,
+            "observation": "近景歪头笑，肩向镜头方向倾。"
+          },
+          {
+            "start": 6.0,
+            "end": 7.0,
+            "observation": "闭眼笑、手抬到脸侧，眼睛全闭。"
+          },
+          {
+            "start": 7.0,
+            "end": 8.012,
+            "observation": "斜侧近景，浅笑与眼神回落收尾。"
+          }
+        ],
+        "performance_events": [
+          {
+            "start": 0.0,
+            "end": 1.0,
+            "observation": "轻快的笑，眼神亮但不夸张。"
+          },
+          {
+            "start": 6.0,
+            "end": 7.0,
+            "observation": "闭眼笑、手挡脸，甜度最高但幅度仍小。"
+          }
+        ],
+        "visual_rhythm": [
+          {
+            "start": 0.0,
+            "end": 8.012,
+            "observation": "1 秒级硬切，中途插一条水面空镜做呼吸，再回近景。"
+          }
+        ]
+      },
+      "sampling": {
+        "grid_fps": 1.0,
+        "frame_width": 640,
+        "grid_frames": [
+          {
+            "time": 0.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE04/frames/grid_0001.jpg"
+          },
+          {
+            "time": 1.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE04/frames/grid_0002.jpg"
+          },
+          {
+            "time": 2.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE04/frames/grid_0003.jpg"
+          },
+          {
+            "time": 3.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE04/frames/grid_0004.jpg"
+          },
+          {
+            "time": 4.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE04/frames/grid_0005.jpg"
+          },
+          {
+            "time": 5.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE04/frames/grid_0006.jpg"
+          },
+          {
+            "time": 6.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE04/frames/grid_0007.jpg"
+          },
+          {
+            "time": 7.0,
+            "kind": "grid",
+            "path": "reference_assets/SRC_POSE04/frames/grid_0008.jpg"
+          }
+        ],
+        "boundary_frames": [
+          {
+            "time": 0.1,
+            "kind": "cut_after",
+            "cut_id": "C001",
+            "path": "reference_assets/SRC_POSE04/frames/boundary_0001_0.100s.jpg"
+          },
+          {
+            "time": 1.683,
+            "kind": "cut_before",
+            "cut_id": "C002",
+            "path": "reference_assets/SRC_POSE04/frames/boundary_0002_1.683s.jpg"
+          },
+          {
+            "time": 1.883,
+            "kind": "cut_after",
+            "cut_id": "C002",
+            "path": "reference_assets/SRC_POSE04/frames/boundary_0003_1.883s.jpg"
+          },
+          {
+            "time": 3.383,
+            "kind": "cut_before",
+            "cut_id": "C003",
+            "path": "reference_assets/SRC_POSE04/frames/boundary_0004_3.383s.jpg"
+          },
+          {
+            "time": 3.583,
+            "kind": "cut_after",
+            "cut_id": "C003",
+            "path": "reference_assets/SRC_POSE04/frames/boundary_0005_3.583s.jpg"
+          },
+          {
+            "time": 4.4,
+            "kind": "cut_before",
+            "cut_id": "C004",
+            "path": "reference_assets/SRC_POSE04/frames/boundary_0006_4.400s.jpg"
+          },
+          {
+            "time": 4.6,
+            "kind": "cut_after",
+            "cut_id": "C004",
+            "path": "reference_assets/SRC_POSE04/frames/boundary_0007_4.600s.jpg"
+          }
+        ]
+      },
+      "audio": null,
+      "gaps": []
+    }
+  ]
+}

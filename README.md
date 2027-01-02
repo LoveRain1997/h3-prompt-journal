@@ -4,9 +4,9 @@
 
 # 🎬 H3 Prompt Journal
 
-**MiniMax H3 视频/舞蹈提示词案例日记 —— 41 篇真实反推与实测，每篇附可直接粘贴的完整提示词。核心资产是[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)。**
+**MiniMax H3 视频/舞蹈提示词案例日记 —— 42 篇真实反推与实测，每篇附可直接粘贴的完整提示词。核心资产是[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)。**
 
-[![Cases](https://img.shields.io/badge/case_studies-41-blue)](./case-studies)
+[![Cases](https://img.shields.io/badge/case_studies-42-blue)](./case-studies)
 [![Upgraded](https://img.shields.io/badge/⬆️_已升级-H3_AutoVideo_Skillpack-2ea44f)](https://github.com/LoveRain1997/H3-AutoVideo-Skillpack)
 [![Library](https://img.shields.io/badge/🎯_首选入口-舞蹈动链_H3_库_518+_链-orange)](./case-studies/2026-10-dance-motion-chain-library/)
 [![Platform](https://img.shields.io/badge/model-MiniMax_H3-red)](https://github.com/MiniMax-AI/MiniMax-H3)
@@ -21,7 +21,7 @@
 本仓库的内容已并入并升级为 **[H3 AutoVideo Skillpack](https://github.com/LoveRain1997/H3-AutoVideo-Skillpack)** —— 一个面向 MiniMax H3 的完整创作编译工具链，从 Skill 总入口一直打通到执行记录与验收。
 
 - **新仓库负责执行链路**：Skill 总入口 → 意图识别与任务分流 → 导演与专业知识 Skill → 创作设计与能力需求 → 执行能力判定（缺失 → 寻找替代实现 / 需要授权 → 用户裁决 / 满足 → 生成执行方案）→ 统一能力解析 → 展示配置与可修改参数 → 统一执行前检查 → 执行引擎（ComfyUI / Tela）→ 执行记录与验收。
-- **本仓库保留为案例档案**：41 篇反推与实测、舞蹈动链 H3 库、拉片研究继续可读可检索；新的提示词工程、Skill 与执行链维护全部在新仓库进行。
+- **本仓库保留为案例档案**：42 篇反推与实测、舞蹈动链 H3 库、拉片研究继续可读可检索；新的提示词工程、Skill 与执行链维护全部在新仓库进行。
 
 <p align="center">
   <img src="docs/images/architecture-overview.png" width="880" alt="H3 AutoVideo Skillpack 业务链路：用户需求 → Skill 总入口 → 意图识别与任务分流 → 导演与专业知识 Skill → 创作设计与能力需求 → 统一能力解析 → 生成执行方案 → 统一执行前检查 → ComfyUI / Tela → 执行记录与验收">
@@ -51,7 +51,7 @@ H3 提示词工程的难点不在调参数，而在**教会模型一种关于"�
   </a>
 </p>
 
-案例是**结果**，这座库是**原料**。41 篇案例里的每一次编舞，几乎都从这座库里取链、拼舞、再回写；它不是某一支视频的提示词，而是把动作拆成了**可以像积木一样首尾相接的标准件**——每条链一个 2–8 拍的完整编舞单元，带明确的**入态 / 出态**，英文描述可直接粘进 H3，拍位用**相对拍**因此能挂到任何 BPM 网格上。
+案例是**结果**，这座库是**原料**。42 篇案例里的每一次编舞，几乎都从这座库里取链、拼舞、再回写；它不是某一支视频的提示词，而是把动作拆成了**可以像积木一样首尾相接的标准件**——每条链一个 2–8 拍的完整编舞单元，带明确的**入态 / 出态**，英文描述可直接粘进 H3，拍位用**相对拍**因此能挂到任何 BPM 网格上。
 
 | 库里有什么 | 规模 |
 |---|---|
@@ -102,7 +102,7 @@ case-studies/YYYY-MM-short-name/
 
 ## 🧭 案例导航
 
-> 先看核心资产 → **[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)**（518+ 条标准动作链，案例编舞的原料）；下面是按月份与主题展开的 41 篇案例。
+> 先看核心资产 → **[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)**（518+ 条标准动作链，案例编舞的原料）；下面是按月份与主题展开的 42 篇案例。
 
 ### 2026-08 · 基础篇：运镜、结构与多主体
 
@@ -169,6 +169,11 @@ case-studies/YYYY-MM-short-name/
 | <img src="case-studies/2026-12-moonlit-christmas-ballroom-duet-36-job/images/picture-1-misaka-rose-gown.png" width="160"> | [040 · 月夜圣诞舞厅 · 双人舞 (25 Segments / 36 Jobs)](./case-studies/2026-12-moonlit-christmas-ballroom-duet-36-job/) | 月夜圣诞舞厅 292.16s（7012 帧）全曲双人舞（100 BPM · 9:16 · ComfyUI Ref2VA 768×1376 · 24fps · 25 段 / 36 Job）：美琴金橙玫瑰礼服 × 黑子红白金格兔耳裙，两张 `<Picture 1>/<Picture 2>` 身份服装权威；开灯全彩盛装、关灯暖金逆光黑胴体轮廓（8 个暗场 Job 硬切同轴）；胸高 50mm 近身全身 90% 画面；每 Job 独立自包含、预切 `<Audio 1>` fully_copy、不共享首帧；Job 级 DTW 36/36 aligned、速度 0.9936–1.0116×、原始母带连续合成 292.167s；SEG23-J02 删去“看表”手势并以 bare wrists + 格纹腕套正向锚定，密帧复核无腕表；附 36 份完整提示词、2 张参考图、9 个输入参数文件与低清成片。🎬 [成片（低清晰度）](./case-studies/2026-12-moonlit-christmas-ballroom-duet-36-job/result-video-lowres.mp4) |
 | <img src="case-studies/2026-12-mari-eva-cyber-remake-9-segment/images/picture-1-mari-pink02-plugsuit.png" width="160"> | [041 · 真希波 · EVA 赛博三幕翻拍 × V01 屋顶写真 + V02 机库长舞 + V03 超快剪 (Nine Segments)](./case-studies/2026-12-mari-eva-cyber-remake-9-segment/) | 真希波 50.667s（1216 帧）三幕 EVA 赛博翻拍（9:16 · Tela Ref2VA 1.2MP 832×1472 · 24fps · 9 段独立生成）：`<Picture 1>` 全片唯一身份/棕红长卷发/蓝发箍/红框眼镜/战损粉色 02 插入服权威，`<Picture 2>` 仅 SEG01 由本地图生图派生的高位俯拍跪坐软参考；SEG01 本人开口说“前辈你在干嘛？”→ 镜头外前辈画外音“拍照啊。”她闭唇不动 → 静默停拍 → 静默吐舌约 0.65s → 收舌微笑（无音乐）；SEG02/03 NERV 屋顶逆光喝水与白墙四连拍 H3 原生配乐；SEG04/05 V02 两段长舞沿 8.640s 拍点独立分段，各绑预切 `<Video 1>` 动作与 `<Audio 1>` 源曲 fully_copy，段内三机位硬切；SEG06–09 V03 23 个微镜收成 4 个快剪 Job，A.T. 光纹/全息膜/MAGI 代码雨/力场翼/亮粉箔/RGB/故障色块/紫色驾驶舱，末段握拳逼近张掌遮镜压黑；各 Job 段界硬切、不共享首帧。附 9 段完整提示词、2 张参考图、14 个输入参数文件与低清成片。🎬 [成片（低清晰度）](./case-studies/2026-12-mari-eva-cyber-remake-9-segment/result-video-lowres.mp4) |
 
+### 2027-01 · 古风宅舞长曲与 34-Job 三参考分权篇
+
+| 预览 | 案例 | 简介 |
+|:---:|---|---|
+| <img src="case-studies/2027-01-yunshang-yao-guofeng-dance-mv-16-segment-34-job/images/picture-1-huoling-black-hair-redgold-gown.png" width="160"> | [042 · 云裳谣 · 古风宅舞 MV × 火桑林等归 (16 Segments / 34 Jobs)](./case-studies/2027-01-yunshang-yao-guofeng-dance-mv-16-segment-34-job/) | 《云裳谣》240.000s（5760 帧）单人古风宅舞 MV（139.5 BPM · 4:3 · 1408×1056 · 24fps · Tela Ref2VA · 16 段 / 34 Job）：三张火灵儿参考按景别切换——黑发红金全身权威 15 Job、黑发胸上面部参考 12 Job、白发腰上参考仅 SEG08-J01；五个室外空间从落花坡晨雾、树下午后、溪畔金色黄昏、月夜火桑林到云海山脊落日星夜；34 Job 各自绑定预切 `<Audio 1>` `fully_copy` 与 2.3–10.0s 参考切片 `<Video 1>`（房夫人原片躺卧五拍 + 四条福利片动作词），逐条写「拿走什么 / 不继承什么」，火系特效只用花瓣、余烬、焰丝与火焰弧；最终成片《云裳谣·云袖》按舞蹈落点重剪为 46 段 / 5760 帧。附 34 条完整提示词、5 张参考图、10 个输入参数文件与低清成片，并如实记录景别偏近、动作模板重复、6 个 Job 实际多绑白发图等实测问题。 🎬 [成片（低清晰度）](./case-studies/2027-01-yunshang-yao-guofeng-dance-mv-16-segment-34-job/result-video-lowres.mp4) |
 ### 摄影机语言工具箱 · 双系统标准 ＋ 舞蹈动链 H3 库（★ 第一顺位）
 
 > 本节第一行就是本仓库的**核心资产**——[舞蹈动链 H3 库](./case-studies/2026-10-dance-motion-chain-library/)，先看它，再看摄影机双系统。

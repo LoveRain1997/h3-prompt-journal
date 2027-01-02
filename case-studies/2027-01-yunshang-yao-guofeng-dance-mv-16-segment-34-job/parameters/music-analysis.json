@@ -1,0 +1,364 @@
+{
+  "schema_version": "music-analysis/v2",
+  "audio_source_id": "yunshangyao",
+  "analysis_scope": "full",
+  "analysis_status": "complete",
+  "summary": "《云裳谣》母带 240.0 秒，古风旋律融合现代流行舞曲节奏的轻快女声歌曲，按用户意图与听感判断为古风宅舞（Guofeng Wutao）而非慢板古典舞。实测 BPM 139.5、拍长 0.430s、4/4，主拍取 139.5（69.75 仅为半速候选）。0–13s 器乐序章；13–42s 主歌一；42–64s 副歌插段；约 74.7s 句尾“别走”留白；77–88s 纯器乐间奏；88–117s 主歌二；117–144s 预副歌与副歌一；144–173s 桥段先收后升；173–215s 终副歌峰值；215–240s 尾声回轻。歌词是等待、思念与甜美回忆，全片情绪只在卖萌、淡淡的忧伤与甜蜜之间轻轻摆动：表情一律轻，不演苦情、不哭、不对口型。",
+  "full_analysis": {
+    "tempo": {
+      "bpm": 139.5,
+      "confidence": 0.85,
+      "candidates": [
+        69.75,
+        139.5
+      ],
+      "selected": "139.5",
+      "basis": "4/4 舞曲脉冲；自动估算存在半速候选，按舞蹈用途、底鼓/反拍与实际听感取 139.5 为主拍"
+    },
+    "meter": "4/4（139.5 BPM；1 拍约 0.430s，1 小节约 1.721s，8 拍乐句约 3.44s）",
+    "rhythmic_character": "轻快古风宅舞 / 国风流流行舞曲：139.5 BPM，4/4，连续脉冲清晰，底鼓与反拍推动弹性律动；旋律带古风线条，节奏组织偏宅舞/偶像舞台。动作以碎步、交叉步、快速换重心、翻腕绕臂、回眸、短促制动与母题变奏为主；不按 69.75 慢板抒情处理。",
+    "section_readings": [
+      {
+        "id": "SEC01",
+        "label": "器乐序章（0–13s）躺卧守候",
+        "interpretation": "无唱句器乐序章，脉冲已建立；开头是安静的守候——她只是躺在落花上休息，镜头贴身从足踝到手到脸，绝不惊醒、不坐起；随后平滑起身进舞，第一句动作落在起身后。",
+        "energy": "medium",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG01",
+            "local_start": 0.0,
+            "local_end": 13.0
+          }
+        ]
+      },
+      {
+        "id": "SEC02",
+        "label": "主歌一（13.0–42.0s）",
+        "interpretation": "第一段主歌，旋律明快但歌词有等待的惆怅；情绪从俏皮卖萌滑向淡淡思念，动作保持轻快，只在眼神与句尾收势里带一点软。",
+        "energy": "medium",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG02",
+            "local_start": 0.0,
+            "local_end": 15.4
+          },
+          {
+            "segment_id": "SEG03",
+            "local_start": 0.0,
+            "local_end": 13.6
+          }
+        ]
+      },
+      {
+        "id": "SEC03",
+        "label": "副歌插段（42.0–63.65s）",
+        "interpretation": "副歌插段，能量上抬；温柔而勇敢的展开，小跳、旋身与大幅开臂，重拍短促脆停，笑意只在眼尾，不欢呼大笑。",
+        "energy": "high",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG04",
+            "local_start": 0.0,
+            "local_end": 16.9
+          },
+          {
+            "segment_id": "SEG05",
+            "local_start": 0.0,
+            "local_end": 4.75
+          }
+        ]
+      },
+      {
+        "id": "SEC04",
+        "label": "句尾留白（63.65–77.0s）",
+        "interpretation": "句尾“别走”留白与收束；轻轻的小委屈与舍不得，向镜头伸手又收指，短促制动后马上回到轻快弹性，不长时间站桩。",
+        "energy": "medium",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG05",
+            "local_start": 4.75,
+            "local_end": 18.1
+          }
+        ]
+      },
+      {
+        "id": "SEC05",
+        "label": "纯器乐间奏（77.0–87.5s）",
+        "interpretation": "无人声器乐间奏，节奏仍推动；纯舞的俏皮释放，脚法、交叉步、低位沉髋与连续转体，摄影机低位贴身跟随，不演情绪戏。",
+        "energy": "high",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG06",
+            "local_start": 0.0,
+            "local_end": 10.5
+          }
+        ]
+      },
+      {
+        "id": "SEC06",
+        "label": "主歌二（87.5–116.5s）",
+        "interpretation": "主歌二“火桑花又开满山腰”带来甜蜜回忆；娇俏的小跳、掩口轻笑与背身回眸，动作轻快，含一点年少回忆的软。",
+        "energy": "medium",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG06",
+            "local_start": 10.5,
+            "local_end": 18.0
+          },
+          {
+            "segment_id": "SEG07",
+            "local_start": 0.0,
+            "local_end": 21.5
+          }
+        ]
+      },
+      {
+        "id": "SEC07",
+        "label": "预副歌（116.5–124.9s）",
+        "interpretation": "预副歌短句蓄势；小期待与勇敢，碎步逼镜、手腕翻花与掌心向镜，为副歌打开蓄能。",
+        "energy": "medium",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG08",
+            "local_start": 0.0,
+            "local_end": 8.4
+          }
+        ]
+      },
+      {
+        "id": "SEC08",
+        "label": "副歌一（124.9–143.6s）",
+        "interpretation": "第一次副歌“回到我身边歇歇脚”；温暖、邀请与甜甜的勇敢，大幅横移、连续旋转、抬臂展开，眼神柔和。",
+        "energy": "high",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG09",
+            "local_start": 0.0,
+            "local_end": 18.7
+          }
+        ]
+      },
+      {
+        "id": "SEC09",
+        "label": "桥段上半（143.6–159.5s）",
+        "interpretation": "桥段上半“其实我也没有那么勇敢”；安静、脆弱、怕夜太长，胸上近景的肩胯轻摆、手指靠近锁骨又放下，低眸再抬眼，克制不哭。",
+        "energy": "medium",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG10",
+            "local_start": 0.0,
+            "local_end": 15.9
+          }
+        ]
+      },
+      {
+        "id": "SEC10",
+        "label": "桥段下半（159.5–173.2s）",
+        "interpretation": "桥段下半“可我知道你有你的远方”；把不舍收起来，温柔而坚定，从低位起身向远山打开手臂，含泪不落。",
+        "energy": "rising",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG11",
+            "local_start": 0.0,
+            "local_end": 13.7
+          }
+        ]
+      },
+      {
+        "id": "SEC11",
+        "label": "终副歌前半（173.2–200.55s）",
+        "interpretation": "终副歌前半；明亮饱满、勇敢，快速横移、连跳与连续旋身，笑容仍浅，不狂喜。",
+        "energy": "high",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG12",
+            "local_start": 0.0,
+            "local_end": 16.1
+          },
+          {
+            "segment_id": "SEG13",
+            "local_start": 0.0,
+            "local_end": 11.25
+          }
+        ]
+      },
+      {
+        "id": "SEC12",
+        "label": "终副歌最高潮（200.55–215.0s）",
+        "interpretation": "终副歌最高点“只要你还好好地活着／就足够”；全片峰值是倾尽力气后的温柔，最大幅度跃步、开臂、仰头接光，不是兴奋大笑。",
+        "energy": "high",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG14",
+            "local_start": 0.0,
+            "local_end": 14.45
+          }
+        ]
+      },
+      {
+        "id": "SEC13",
+        "label": "尾声（215.0–240.0s）",
+        "interpretation": "尾声“火桑花开了又落…我还等着你呢”；轻快回甜、俏皮期待，母题回归、小跳、点唇歪头，最后是淡淡思念与甜甜守候，不慢板苦情。",
+        "energy": "medium",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG15",
+            "local_start": 0.0,
+            "local_end": 17.5
+          },
+          {
+            "segment_id": "SEG16",
+            "local_start": 0.0,
+            "local_end": 7.5
+          }
+        ]
+      }
+    ],
+    "phrase_readings": [
+      {
+        "id": "PHR01",
+        "label": "晚风吹过红色衣角（13.0–28.4s）",
+        "interpretation": "晚风吹红衣与落花铺陈；明快里带一点好奇与甜，适合建立连续碎步与手位母题，风元素托起花瓣，不逐字对嘴。",
+        "energy": "medium",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG02",
+            "local_start": 1.62,
+            "local_end": 11.72
+          }
+        ]
+      },
+      {
+        "id": "PHR02",
+        "label": "故人何时归／落花随风飞／等到满山春色都枯萎（35.68–41.44s）",
+        "interpretation": "三短句递进，情绪从卖萌滑向淡淡惆怅；近景指尖点唇后眼神飘向远处，全身旋身收在望树的一眼，不哭不演戏。",
+        "energy": "falling",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG03",
+            "local_start": 7.28,
+            "local_end": 13.04
+          }
+        ]
+      },
+      {
+        "id": "PHR03",
+        "label": "若此去无归舟…愿为你守候到最后（46.16–58.89s）",
+        "interpretation": "排比长句展开，温柔而坚定；动作放大到横移与旋身，副歌插段重拍脆停，笑意很浅。",
+        "energy": "high",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG04",
+            "local_start": 4.16,
+            "local_end": 16.88
+          }
+        ]
+      },
+      {
+        "id": "PHR04",
+        "label": "别走（74.27–74.75s）",
+        "interpretation": "“别走”短句落在留白前；轻轻的小委屈与舍不得，指尖向镜头伸出又收回，短促制动后立即接间奏，不长定格。",
+        "energy": "low",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG05",
+            "local_start": 15.37,
+            "local_end": 15.85
+          }
+        ]
+      },
+      {
+        "id": "PHR05",
+        "label": "还有好多话没说完…怕你回头又舍不得飞（106.17–115.07s）",
+        "interpretation": "短句气口密，甜蜜回忆与娇俏；碎步、点跳与手腕翻花连续推进，背身回眸带一点不舍。",
+        "energy": "low",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG07",
+            "local_start": 10.77,
+            "local_end": 20.07
+          }
+        ]
+      },
+      {
+        "id": "PHR06",
+        "label": "若有一天你也厌倦了世间的纷扰…像当年初见那般好（125.15–137.79s）",
+        "interpretation": "副歌宽旋律展开，温暖邀请与甜甜的勇敢；保持高密度步伐与大幅手位，掌心贴胸、向镜伸手，眼尾轻弯。",
+        "energy": "high",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG09",
+            "local_start": 0.25,
+            "local_end": 16.67
+          }
+        ]
+      },
+      {
+        "id": "PHR07",
+        "label": "其实我也没有那么勇敢…为何偏要你去承担（145.91–158.67s）",
+        "interpretation": "桥段低语感，脆弱但克制；胸上中近景，肩胯轻摆与手指靠近锁骨，低眸再抬眼，不演苦情、不落泪。",
+        "energy": "low",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG10",
+            "local_start": 2.31,
+            "local_end": 15.07
+          }
+        ]
+      },
+      {
+        "id": "PHR08",
+        "label": "只要你还好好地活着／就足够（210.74–215.0s）",
+        "interpretation": "终副歌最高点结句，倾尽全力后的温柔；全片最大幅度动作与同拍急停收束，仰头接光而非兴奋大笑。",
+        "energy": "high",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG14",
+            "local_start": 10.19,
+            "local_end": 14.45
+          }
+        ]
+      },
+      {
+        "id": "PHR09",
+        "label": "火桑花开了又落…我还等着你呢（218.0–232.12s）",
+        "interpretation": "尾声轻松回环，俏皮回甜与淡淡思念；母题回归、点唇歪头与俏皮回眸，最后手指接逆升红叶、浅笑收束。",
+        "energy": "low",
+        "manifest_ranges": [
+          {
+            "segment_id": "SEG15",
+            "local_start": 3.0,
+            "local_end": 17.12
+          }
+        ]
+      }
+    ],
+    "instrumentation": [
+      "持续女声主旋律（人声分离轨可证：序章与间奏无人声）",
+      "现代流行舞曲节奏组与中低频律动（粗粒度能量与节拍分析可证）；古风旋律线条与配器细节仍待逐轨实听核实"
+    ],
+    "dynamic_arc": [
+      "0–13s 器乐序章，脉冲建立、节能起势",
+      "13–42s 主歌一，轻快中能",
+      "42–64s 副歌插段，能量上抬",
+      "64–77s 句尾留白，短促制动后收束",
+      "77–88s 纯器乐间奏，节奏推动、身体段落",
+      "88–117s 主歌二，能量回升",
+      "117–144s 预副歌与副歌一，逐步上抬",
+      "144–173s 桥段，先收后升",
+      "173–215s 终副歌持续高位，200–215s 达峰值",
+      "215–240s 尾声回轻并器乐收束"
+    ],
+    "creative_consequences": [
+      "全片为古风宅舞纯舞 MV：不演剧情、不睡觉、不读信、不做苦情表演。",
+      "主拍采用 139.5 BPM；动作与镜头按真实拍点与乐句组织，可逐拍写具体动作，不再把拍点交给 LoRA 或一句‘慢悠悠’带过。",
+      "歌词只作情绪与气质参考，全片口型范围 none，不做逐字对嘴。",
+      "0–13s、77–88s、232–240s 无唱句段为纯舞蹈/器乐收束位，仍保持轻快弹性动作与镜头运动。",
+      "终副歌 200–215s 安排全片最大幅度 Hero 舞句与 Killing Part 脆停；尾声用母题回归和俏皮 Ending 收束，不转慢板苦情。",
+      "情绪基调：卖萌与淡淡的忧伤、甜蜜之间轻摆；所有表情必须轻，H3 容易放大表情，因此不写大笑、痛哭、惊惧、夸张挑眉。",
+      "全部空间为室外火桑林／古桑古树／花溪／月林／山脊云海；不进入宫殿、长廊、室内大厅或庭院。",
+      "四条 POSE 视频用于翻拍式融合：一条（POSE01）放开头做普通福利视角，其余三条胸上／回眸福利特写融入相应段落；保留拍摄手法与特效节奏，不继承白底二次元与源 BGM。"
+    ],
+    "cuts_manifest_path": "task/cuts_manifest.json",
+    "cuts_manifest_sha256": "c926a2658bb1bc07e230857939be04f6a03872671b95f8eec53d15af7191d61b"
+  }
+}
